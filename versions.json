@@ -1,6 +1,6 @@
 {
  "schema": 1,
- "updated": "2026-12-01T21:10:57+08:00",
+ "updated": "2026-12-01T21:40:00+08:00",
  "hub": "https://podcatcher962.github.io/versions.json",
  "doc": "客户端按 builds[].urls 顺序尝试，第一个成功的即用；sha256 用于校验完整性。",
  "mirrors": {
@@ -12,8 +12,8 @@
  },
  "stats": {
   "tools": 40,
-  "builds": 94,
-  "bytes": 1518705512
+  "builds": 92,
+  "bytes": 1507254513
  },
  "tools": [
   {
@@ -1217,90 +1217,37 @@
    "name": "MindMirror",
    "repo": "podcatcher962/MindMirror",
    "group": "tool",
-   "blurb": "思维导图",
+   "blurb": "八道题，照见此刻的你",
    "featured": false,
-   "version": "1.1",
-   "tag": "v1.1",
-   "released": "2026-08-09",
+   "version": "1.2",
+   "tag": "v1.2",
+   "released": "2026-12-01",
    "hub": "https://podcatcher962.github.io/MindMirror/",
    "builds": [
     {
      "file": "MindMirror.apk",
      "os": "android",
      "arch": "universal",
-     "size": 45924,
-     "sha256": "d1834c1314ae292ecf7fc81d79b4c0e6b9031eb74c73422056c72bc9ee6d0519",
+     "size": 66404,
+     "sha256": "df8b14050f001b07ad4e152d0645638437d3b0274a0c694f528d15956e66f1a7",
      "urls": [
       {
        "m": "ghproxy",
-       "u": "https://gh-proxy.com/https://github.com/podcatcher962/MindMirror/releases/download/v1.1/MindMirror.apk"
+       "u": "https://gh-proxy.com/https://github.com/podcatcher962/MindMirror/releases/download/v1.2/MindMirror.apk"
       },
       {
        "m": "ghfast",
-       "u": "https://ghfast.top/https://github.com/podcatcher962/MindMirror/releases/download/v1.1/MindMirror.apk"
+       "u": "https://ghfast.top/https://github.com/podcatcher962/MindMirror/releases/download/v1.2/MindMirror.apk"
       },
       {
        "m": "ghnet",
-       "u": "https://ghproxy.net/https://github.com/podcatcher962/MindMirror/releases/download/v1.1/MindMirror.apk"
+       "u": "https://ghproxy.net/https://github.com/podcatcher962/MindMirror/releases/download/v1.2/MindMirror.apk"
       },
       {
        "m": "release",
-       "u": "https://github.com/podcatcher962/MindMirror/releases/download/v1.1/MindMirror.apk"
+       "u": "https://github.com/podcatcher962/MindMirror/releases/download/v1.2/MindMirror.apk"
       }
-     ],
-     "reused": true
-    },
-    {
-     "file": "MindMirror.exe",
-     "os": "windows",
-     "arch": "x64",
-     "size": 11428749,
-     "sha256": "c78e19ff7793d3c72e9e6e3a334bbd97ebb44179e3efd9034a2940ce38c91cd2",
-     "urls": [
-      {
-       "m": "ghproxy",
-       "u": "https://gh-proxy.com/https://github.com/podcatcher962/MindMirror/releases/download/v1.1/MindMirror.exe"
-      },
-      {
-       "m": "ghfast",
-       "u": "https://ghfast.top/https://github.com/podcatcher962/MindMirror/releases/download/v1.1/MindMirror.exe"
-      },
-      {
-       "m": "ghnet",
-       "u": "https://ghproxy.net/https://github.com/podcatcher962/MindMirror/releases/download/v1.1/MindMirror.exe"
-      },
-      {
-       "m": "release",
-       "u": "https://github.com/podcatcher962/MindMirror/releases/download/v1.1/MindMirror.exe"
-      }
-     ],
-     "reused": true
-    },
-    {
-     "file": "mindmirror.html",
-     "os": "web",
-     "arch": null,
-     "size": 42730,
-     "sha256": "22c6d114bccc4979ffc33e109265611cc01948d6956e8153e6576c8cf525c336",
-     "urls": [
-      {
-       "m": "ghproxy",
-       "u": "https://gh-proxy.com/https://github.com/podcatcher962/MindMirror/releases/download/v1.1/mindmirror.html"
-      },
-      {
-       "m": "ghfast",
-       "u": "https://ghfast.top/https://github.com/podcatcher962/MindMirror/releases/download/v1.1/mindmirror.html"
-      },
-      {
-       "m": "ghnet",
-       "u": "https://ghproxy.net/https://github.com/podcatcher962/MindMirror/releases/download/v1.1/mindmirror.html"
-      },
-      {
-       "m": "release",
-       "u": "https://github.com/podcatcher962/MindMirror/releases/download/v1.1/mindmirror.html"
-      }
-     ],
-     "reused": true
+     ]
     }
    ]
   },
