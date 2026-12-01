@@ -1,6 +1,6 @@
 {
  "schema": 1,
- "updated": "2026-12-01T21:40:00+08:00",
+ "updated": "2026-12-01T22:17:08+08:00",
  "hub": "https://podcatcher962.github.io/versions.json",
  "doc": "客户端按 builds[].urls 顺序尝试，第一个成功的即用；sha256 用于校验完整性。",
  "mirrors": {
@@ -13,7 +13,7 @@
  "stats": {
   "tools": 40,
   "builds": 92,
-  "bytes": 1507254513
+  "bytes": 1509022981
  },
  "tools": [
   {
@@ -23,13 +23,13 @@
    "group": "reading",
    "blurb": "全离线七种格式阅读 + 187 声线听书",
    "featured": true,
-   "version": "1.14.41",
-   "tag": "v1.14.41",
-   "released": "2026-11-14",
+   "version": "1.14.42",
+   "tag": "v1.14.42",
+   "released": "2026-12-01",
    "hub": "https://podcatcher962.github.io/moyin-reader/",
    "builds": [
     {
-     "file": "moyin-reader_1.14.41_amd64.deb",
+     "file": "moyin-reader_1.14.42_amd64.deb",
      "os": "linux",
      "arch": "amd64",
      "size": 744516,
@@ -37,25 +37,24 @@
      "urls": [
       {
        "m": "ghproxy",
-       "u": "https://gh-proxy.com/https://github.com/podcatcher962/moyin-reader/releases/download/v1.14.41/moyin-reader_1.14.41_amd64.deb"
+       "u": "https://gh-proxy.com/https://github.com/podcatcher962/moyin-reader/releases/download/v1.14.42/moyin-reader_1.14.42_amd64.deb"
       },
       {
        "m": "ghfast",
-       "u": "https://ghfast.top/https://github.com/podcatcher962/moyin-reader/releases/download/v1.14.41/moyin-reader_1.14.41_amd64.deb"
+       "u": "https://ghfast.top/https://github.com/podcatcher962/moyin-reader/releases/download/v1.14.42/moyin-reader_1.14.42_amd64.deb"
       },
       {
        "m": "ghnet",
-       "u": "https://ghproxy.net/https://github.com/podcatcher962/moyin-reader/releases/download/v1.14.41/moyin-reader_1.14.41_amd64.deb"
+       "u": "https://ghproxy.net/https://github.com/podcatcher962/moyin-reader/releases/download/v1.14.42/moyin-reader_1.14.42_amd64.deb"
       },
       {
        "m": "release",
-       "u": "https://github.com/podcatcher962/moyin-reader/releases/download/v1.14.41/moyin-reader_1.14.41_amd64.deb"
+       "u": "https://github.com/podcatcher962/moyin-reader/releases/download/v1.14.42/moyin-reader_1.14.42_amd64.deb"
       }
-     ],
-     "reused": true
+     ]
     },
     {
-     "file": "MoYinReader-Linux-1.14.41.tar.gz",
+     "file": "MoYinReader-Linux-1.14.42.tar.gz",
      "os": "linux",
      "arch": "x64",
      "size": 721964,
@@ -63,25 +62,24 @@
      "urls": [
       {
        "m": "ghproxy",
-       "u": "https://gh-proxy.com/https://github.com/podcatcher962/moyin-reader/releases/download/v1.14.41/MoYinReader-Linux-1.14.41.tar.gz"
+       "u": "https://gh-proxy.com/https://github.com/podcatcher962/moyin-reader/releases/download/v1.14.42/MoYinReader-Linux-1.14.42.tar.gz"
       },
       {
        "m": "ghfast",
-       "u": "https://ghfast.top/https://github.com/podcatcher962/moyin-reader/releases/download/v1.14.41/MoYinReader-Linux-1.14.41.tar.gz"
+       "u": "https://ghfast.top/https://github.com/podcatcher962/moyin-reader/releases/download/v1.14.42/MoYinReader-Linux-1.14.42.tar.gz"
       },
       {
        "m": "ghnet",
-       "u": "https://ghproxy.net/https://github.com/podcatcher962/moyin-reader/releases/download/v1.14.41/MoYinReader-Linux-1.14.41.tar.gz"
+       "u": "https://ghproxy.net/https://github.com/podcatcher962/moyin-reader/releases/download/v1.14.42/MoYinReader-Linux-1.14.42.tar.gz"
       },
       {
        "m": "release",
-       "u": "https://github.com/podcatcher962/moyin-reader/releases/download/v1.14.41/MoYinReader-Linux-1.14.41.tar.gz"
+       "u": "https://github.com/podcatcher962/moyin-reader/releases/download/v1.14.42/MoYinReader-Linux-1.14.42.tar.gz"
       }
-     ],
-     "reused": true
+     ]
     },
     {
-     "file": "MoYinReader-macOS-1.14.41.zip",
+     "file": "MoYinReader-macOS-1.14.42.zip",
      "os": "macos",
      "arch": "universal",
      "size": 717259,
@@ -89,25 +87,24 @@
      "urls": [
       {
        "m": "ghproxy",
-       "u": "https://gh-proxy.com/https://github.com/podcatcher962/moyin-reader/releases/download/v1.14.41/MoYinReader-macOS-1.14.41.zip"
+       "u": "https://gh-proxy.com/https://github.com/podcatcher962/moyin-reader/releases/download/v1.14.42/MoYinReader-macOS-1.14.42.zip"
       },
       {
        "m": "ghfast",
-       "u": "https://ghfast.top/https://github.com/podcatcher962/moyin-reader/releases/download/v1.14.41/MoYinReader-macOS-1.14.41.zip"
+       "u": "https://ghfast.top/https://github.com/podcatcher962/moyin-reader/releases/download/v1.14.42/MoYinReader-macOS-1.14.42.zip"
       },
       {
        "m": "ghnet",
-       "u": "https://ghproxy.net/https://github.com/podcatcher962/moyin-reader/releases/download/v1.14.41/MoYinReader-macOS-1.14.41.zip"
+       "u": "https://ghproxy.net/https://github.com/podcatcher962/moyin-reader/releases/download/v1.14.42/MoYinReader-macOS-1.14.42.zip"
       },
       {
        "m": "release",
-       "u": "https://github.com/podcatcher962/moyin-reader/releases/download/v1.14.41/MoYinReader-macOS-1.14.41.zip"
+       "u": "https://github.com/podcatcher962/moyin-reader/releases/download/v1.14.42/MoYinReader-macOS-1.14.42.zip"
       }
-     ],
-     "reused": true
+     ]
     },
     {
-     "file": "MoYinReader-macOS-arm64-1.14.41.zip",
+     "file": "MoYinReader-macOS-arm64-1.14.42.zip",
      "os": "macos",
      "arch": "universal",
      "size": 15253365,
@@ -115,24 +112,24 @@
      "urls": [
       {
        "m": "ghproxy",
-       "u": "https://gh-proxy.com/https://github.com/podcatcher962/moyin-reader/releases/download/v1.14.41/MoYinReader-macOS-arm64-1.14.41.zip"
+       "u": "https://gh-proxy.com/https://github.com/podcatcher962/moyin-reader/releases/download/v1.14.42/MoYinReader-macOS-arm64-1.14.42.zip"
       },
       {
        "m": "ghfast",
-       "u": "https://ghfast.top/https://github.com/podcatcher962/moyin-reader/releases/download/v1.14.41/MoYinReader-macOS-arm64-1.14.41.zip"
+       "u": "https://ghfast.top/https://github.com/podcatcher962/moyin-reader/releases/download/v1.14.42/MoYinReader-macOS-arm64-1.14.42.zip"
       },
       {
        "m": "ghnet",
-       "u": "https://ghproxy.net/https://github.com/podcatcher962/moyin-reader/releases/download/v1.14.41/MoYinReader-macOS-arm64-1.14.41.zip"
+       "u": "https://ghproxy.net/https://github.com/podcatcher962/moyin-reader/releases/download/v1.14.42/MoYinReader-macOS-arm64-1.14.42.zip"
       },
       {
        "m": "release",
-       "u": "https://github.com/podcatcher962/moyin-reader/releases/download/v1.14.41/MoYinReader-macOS-arm64-1.14.41.zip"
+       "u": "https://github.com/podcatcher962/moyin-reader/releases/download/v1.14.42/MoYinReader-macOS-arm64-1.14.42.zip"
       }
      ]
     },
     {
-     "file": "MoYinReader-macOS-x86_64-1.14.41.zip",
+     "file": "MoYinReader-macOS-x86_64-1.14.42.zip",
      "os": "macos",
      "arch": "universal",
      "size": 16042943,
@@ -140,19 +137,19 @@
      "urls": [
       {
        "m": "ghproxy",
-       "u": "https://gh-proxy.com/https://github.com/podcatcher962/moyin-reader/releases/download/v1.14.41/MoYinReader-macOS-x86_64-1.14.41.zip"
+       "u": "https://gh-proxy.com/https://github.com/podcatcher962/moyin-reader/releases/download/v1.14.42/MoYinReader-macOS-x86_64-1.14.42.zip"
       },
       {
        "m": "ghfast",
-       "u": "https://ghfast.top/https://github.com/podcatcher962/moyin-reader/releases/download/v1.14.41/MoYinReader-macOS-x86_64-1.14.41.zip"
+       "u": "https://ghfast.top/https://github.com/podcatcher962/moyin-reader/releases/download/v1.14.42/MoYinReader-macOS-x86_64-1.14.42.zip"
       },
       {
        "m": "ghnet",
-       "u": "https://ghproxy.net/https://github.com/podcatcher962/moyin-reader/releases/download/v1.14.41/MoYinReader-macOS-x86_64-1.14.41.zip"
+       "u": "https://ghproxy.net/https://github.com/podcatcher962/moyin-reader/releases/download/v1.14.42/MoYinReader-macOS-x86_64-1.14.42.zip"
       },
       {
        "m": "release",
-       "u": "https://github.com/podcatcher962/moyin-reader/releases/download/v1.14.41/MoYinReader-macOS-x86_64-1.14.41.zip"
+       "u": "https://github.com/podcatcher962/moyin-reader/releases/download/v1.14.42/MoYinReader-macOS-x86_64-1.14.42.zip"
       }
      ]
     },
@@ -160,105 +157,101 @@
      "file": "MoYinReader.apk",
      "os": "android",
      "arch": "universal",
-     "size": 107444223,
-     "sha256": "f42b8173700e940ceae77e693439befc85671cecfbf073ba5d4cab16eb732267",
+     "size": 107456511,
+     "sha256": "5820d5d87572dcf2f66ad6da64f8e6639fea657cf2d6ea04d2348b8a913ececb",
      "urls": [
       {
        "m": "ghproxy",
-       "u": "https://gh-proxy.com/https://github.com/podcatcher962/moyin-reader/releases/download/v1.14.41/MoYinReader.apk"
+       "u": "https://gh-proxy.com/https://github.com/podcatcher962/moyin-reader/releases/download/v1.14.42/MoYinReader.apk"
       },
       {
        "m": "ghfast",
-       "u": "https://ghfast.top/https://github.com/podcatcher962/moyin-reader/releases/download/v1.14.41/MoYinReader.apk"
+       "u": "https://ghfast.top/https://github.com/podcatcher962/moyin-reader/releases/download/v1.14.42/MoYinReader.apk"
       },
       {
        "m": "ghnet",
-       "u": "https://ghproxy.net/https://github.com/podcatcher962/moyin-reader/releases/download/v1.14.41/MoYinReader.apk"
+       "u": "https://ghproxy.net/https://github.com/podcatcher962/moyin-reader/releases/download/v1.14.42/MoYinReader.apk"
       },
       {
        "m": "release",
-       "u": "https://github.com/podcatcher962/moyin-reader/releases/download/v1.14.41/MoYinReader.apk"
+       "u": "https://github.com/podcatcher962/moyin-reader/releases/download/v1.14.42/MoYinReader.apk"
       }
-     ],
-     "reused": true
+     ]
     },
     {
      "file": "MoYinReader.exe",
      "os": "windows",
      "arch": "x64",
-     "size": 132007825,
-     "sha256": "5e55a83f2506a261a3567107ca6c6fda652c7eb19b9afe0180b4d654dcbaceb1",
+     "size": 132869947,
+     "sha256": "7daea7bb2270f84b0b26c42091d8457ccb5425420a0b66169f4b46a197572a78",
      "urls": [
       {
        "m": "ghproxy",
-       "u": "https://gh-proxy.com/https://github.com/podcatcher962/moyin-reader/releases/download/v1.14.41/MoYinReader.exe"
+       "u": "https://gh-proxy.com/https://github.com/podcatcher962/moyin-reader/releases/download/v1.14.42/MoYinReader.exe"
       },
       {
        "m": "ghfast",
-       "u": "https://ghfast.top/https://github.com/podcatcher962/moyin-reader/releases/download/v1.14.41/MoYinReader.exe"
+       "u": "https://ghfast.top/https://github.com/podcatcher962/moyin-reader/releases/download/v1.14.42/MoYinReader.exe"
       },
       {
        "m": "ghnet",
-       "u": "https://ghproxy.net/https://github.com/podcatcher962/moyin-reader/releases/download/v1.14.41/MoYinReader.exe"
+       "u": "https://ghproxy.net/https://github.com/podcatcher962/moyin-reader/releases/download/v1.14.42/MoYinReader.exe"
       },
       {
        "m": "release",
-       "u": "https://github.com/podcatcher962/moyin-reader/releases/download/v1.14.41/MoYinReader.exe"
+       "u": "https://github.com/podcatcher962/moyin-reader/releases/download/v1.14.42/MoYinReader.exe"
       }
-     ],
-     "reused": true
+     ]
     },
     {
      "file": "MoYinReader.html",
      "os": "web",
      "arch": null,
-     "size": 2241332,
-     "sha256": "01d6f20420ef23b62fc719d060ca0ae1b465158e680c35470a2f3125ddae1461",
+     "size": 2273268,
+     "sha256": "111197ff375ef81d309ee8d87e12e6eb5c20f1c8abf0231ff7e78efddd011576",
      "urls": [
       {
        "m": "ghproxy",
-       "u": "https://gh-proxy.com/https://github.com/podcatcher962/moyin-reader/releases/download/v1.14.41/MoYinReader.html"
+       "u": "https://gh-proxy.com/https://github.com/podcatcher962/moyin-reader/releases/download/v1.14.42/MoYinReader.html"
       },
       {
        "m": "ghfast",
-       "u": "https://ghfast.top/https://github.com/podcatcher962/moyin-reader/releases/download/v1.14.41/MoYinReader.html"
+       "u": "https://ghfast.top/https://github.com/podcatcher962/moyin-reader/releases/download/v1.14.42/MoYinReader.html"
       },
       {
        "m": "ghnet",
-       "u": "https://ghproxy.net/https://github.com/podcatcher962/moyin-reader/releases/download/v1.14.41/MoYinReader.html"
+       "u": "https://ghproxy.net/https://github.com/podcatcher962/moyin-reader/releases/download/v1.14.42/MoYinReader.html"
       },
       {
        "m": "release",
-       "u": "https://github.com/podcatcher962/moyin-reader/releases/download/v1.14.41/MoYinReader.html"
+       "u": "https://github.com/podcatcher962/moyin-reader/releases/download/v1.14.42/MoYinReader.html"
       }
-     ],
-     "reused": true
+     ]
     },
     {
      "file": "MoYinReader_Lite.exe",
      "os": "windows",
      "arch": "x64",
-     "size": 40245365,
-     "sha256": "f2de5b8d6aeeff2ef18600a9e70359c047e29ecf7a8c591cd986153d578ea0ea",
+     "size": 41107487,
+     "sha256": "0b8c67e6bd3c6b3b3d206176d28226b614200410822de78c7cd186a2cadc4fd8",
      "urls": [
       {
        "m": "ghproxy",
-       "u": "https://gh-proxy.com/https://github.com/podcatcher962/moyin-reader/releases/download/v1.14.41/MoYinReader_Lite.exe"
+       "u": "https://gh-proxy.com/https://github.com/podcatcher962/moyin-reader/releases/download/v1.14.42/MoYinReader_Lite.exe"
       },
       {
        "m": "ghfast",
-       "u": "https://ghfast.top/https://github.com/podcatcher962/moyin-reader/releases/download/v1.14.41/MoYinReader_Lite.exe"
+       "u": "https://ghfast.top/https://github.com/podcatcher962/moyin-reader/releases/download/v1.14.42/MoYinReader_Lite.exe"
       },
       {
        "m": "ghnet",
-       "u": "https://ghproxy.net/https://github.com/podcatcher962/moyin-reader/releases/download/v1.14.41/MoYinReader_Lite.exe"
+       "u": "https://ghproxy.net/https://github.com/podcatcher962/moyin-reader/releases/download/v1.14.42/MoYinReader_Lite.exe"
       },
       {
        "m": "release",
-       "u": "https://github.com/podcatcher962/moyin-reader/releases/download/v1.14.41/MoYinReader_Lite.exe"
+       "u": "https://github.com/podcatcher962/moyin-reader/releases/download/v1.14.42/MoYinReader_Lite.exe"
       }
-     ],
-     "reused": true
+     ]
     }
    ]
   },
