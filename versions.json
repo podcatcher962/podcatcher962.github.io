@@ -1,6 +1,6 @@
 {
  "schema": 1,
- "updated": "2026-11-27T20:52:39+08:00",
+ "updated": "2026-12-01T21:10:57+08:00",
  "hub": "https://podcatcher962.github.io/versions.json",
  "doc": "客户端按 builds[].urls 顺序尝试，第一个成功的即用；sha256 用于校验完整性。",
  "mirrors": {
@@ -13,7 +13,7 @@
  "stats": {
   "tools": 40,
   "builds": 94,
-  "bytes": 1518701416
+  "bytes": 1518705512
  },
  "tools": [
   {
@@ -1403,36 +1403,35 @@
    "group": "other",
    "blurb": "",
    "featured": false,
-   "version": "1.0",
-   "tag": "v1.0",
-   "released": "2026-08-24",
+   "version": "1.1.0",
+   "tag": "v1.1.0",
+   "released": "2026-12-01",
    "hub": "https://podcatcher962.github.io/PetalVerse/",
    "builds": [
     {
      "file": "PetalVerse.apk",
      "os": "android",
      "arch": "universal",
-     "size": 1594285,
-     "sha256": "7a159c6992f58bde63275c33a6cd96d246ee48ecd250887a71ffc7a76471ecdc",
+     "size": 1598381,
+     "sha256": "9eda4a8b1d1f55a8195d437e083bdea93b4cd7cbe5ab2c2b5b716dbe93a8215c",
      "urls": [
       {
        "m": "ghproxy",
-       "u": "https://gh-proxy.com/https://github.com/podcatcher962/PetalVerse/releases/download/v1.0/PetalVerse.apk"
+       "u": "https://gh-proxy.com/https://github.com/podcatcher962/PetalVerse/releases/download/v1.1.0/PetalVerse.apk"
       },
       {
        "m": "ghfast",
-       "u": "https://ghfast.top/https://github.com/podcatcher962/PetalVerse/releases/download/v1.0/PetalVerse.apk"
+       "u": "https://ghfast.top/https://github.com/podcatcher962/PetalVerse/releases/download/v1.1.0/PetalVerse.apk"
       },
       {
        "m": "ghnet",
-       "u": "https://ghproxy.net/https://github.com/podcatcher962/PetalVerse/releases/download/v1.0/PetalVerse.apk"
+       "u": "https://ghproxy.net/https://github.com/podcatcher962/PetalVerse/releases/download/v1.1.0/PetalVerse.apk"
       },
       {
        "m": "release",
-       "u": "https://github.com/podcatcher962/PetalVerse/releases/download/v1.0/PetalVerse.apk"
+       "u": "https://github.com/podcatcher962/PetalVerse/releases/download/v1.1.0/PetalVerse.apk"
       }
-     ],
-     "reused": true
+     ]
     }
    ]
   },
