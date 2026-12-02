@@ -1,6 +1,6 @@
 {
  "schema": 1,
- "updated": "2026-12-01T22:17:08+08:00",
+ "updated": "2026-12-02T22:17:57+08:00",
  "hub": "https://podcatcher962.github.io/versions.json",
  "doc": "客户端按 builds[].urls 顺序尝试，第一个成功的即用；sha256 用于校验完整性。",
  "mirrors": {
@@ -12,8 +12,8 @@
  },
  "stats": {
   "tools": 40,
-  "builds": 92,
-  "bytes": 1509022981
+  "builds": 91,
+  "bytes": 1506341564
  },
  "tools": [
   {
@@ -1120,88 +1120,60 @@
    "group": "tool",
    "blurb": "局域网拼接",
    "featured": false,
-   "version": "2.1.1",
-   "tag": "v2.1.1",
-   "released": "2026-11-09",
+   "version": "2.1.2",
+   "tag": "v2.1.2",
+   "released": "2026-12-02",
    "hub": null,
    "builds": [
     {
-     "file": "LanSplice-1.9.2.apk",
+     "file": "LanSplice-1.10.3.apk",
      "os": "android",
      "arch": "universal",
-     "size": 54053,
-     "sha256": "551efa45121bab32b3417a73e9c1e5f98a01bfdfeb38ae82374576f428f14c70",
+     "size": 70437,
+     "sha256": "1f17db758a2622713d9f3817f13f5c758d7f114516b916872a3390a39d9bb3de",
      "urls": [
       {
        "m": "ghproxy",
-       "u": "https://gh-proxy.com/https://github.com/podcatcher962/LanSplice/releases/download/v2.1.1/LanSplice-1.9.2.apk"
+       "u": "https://gh-proxy.com/https://github.com/podcatcher962/LanSplice/releases/download/v2.1.2/LanSplice-1.10.3.apk"
       },
       {
        "m": "ghfast",
-       "u": "https://ghfast.top/https://github.com/podcatcher962/LanSplice/releases/download/v2.1.1/LanSplice-1.9.2.apk"
+       "u": "https://ghfast.top/https://github.com/podcatcher962/LanSplice/releases/download/v2.1.2/LanSplice-1.10.3.apk"
       },
       {
        "m": "ghnet",
-       "u": "https://ghproxy.net/https://github.com/podcatcher962/LanSplice/releases/download/v2.1.1/LanSplice-1.9.2.apk"
+       "u": "https://ghproxy.net/https://github.com/podcatcher962/LanSplice/releases/download/v2.1.2/LanSplice-1.10.3.apk"
       },
       {
        "m": "release",
-       "u": "https://github.com/podcatcher962/LanSplice/releases/download/v2.1.1/LanSplice-1.9.2.apk"
+       "u": "https://github.com/podcatcher962/LanSplice/releases/download/v2.1.2/LanSplice-1.10.3.apk"
       }
-     ],
-     "reused": true
+     ]
     },
     {
-     "file": "LanSplice-2.1.1-linux-kit.tar.gz",
-     "os": "linux",
-     "arch": "x64",
-     "size": 3398724,
-     "sha256": "8e1f5de5b34bcf48d463b9c2f4ef318d5298910944db1042cef3ee645a3af26f",
-     "urls": [
-      {
-       "m": "ghproxy",
-       "u": "https://gh-proxy.com/https://github.com/podcatcher962/LanSplice/releases/download/v2.1.1/LanSplice-2.1.1-linux-kit.tar.gz"
-      },
-      {
-       "m": "ghfast",
-       "u": "https://ghfast.top/https://github.com/podcatcher962/LanSplice/releases/download/v2.1.1/LanSplice-2.1.1-linux-kit.tar.gz"
-      },
-      {
-       "m": "ghnet",
-       "u": "https://ghproxy.net/https://github.com/podcatcher962/LanSplice/releases/download/v2.1.1/LanSplice-2.1.1-linux-kit.tar.gz"
-      },
-      {
-       "m": "release",
-       "u": "https://github.com/podcatcher962/LanSplice/releases/download/v2.1.1/LanSplice-2.1.1-linux-kit.tar.gz"
-      }
-     ],
-     "reused": true
-    },
-    {
-     "file": "LanSplice-v2.1.1.exe",
+     "file": "LanSplice-v2.1.2.exe",
      "os": "windows",
      "arch": "x64",
-     "size": 13803036,
-     "sha256": "0e4e4e29351451e3e537e1aaebc5430fd99ccc294dbdd88a3973d90469231a87",
+     "size": 14503959,
+     "sha256": "bfb5abf4ab4331b2bf8bf2e39a690a9f064c1a9c4c29b93386e3db4a1d1a5cd4",
      "urls": [
       {
        "m": "ghproxy",
-       "u": "https://gh-proxy.com/https://github.com/podcatcher962/LanSplice/releases/download/v2.1.1/LanSplice-v2.1.1.exe"
+       "u": "https://gh-proxy.com/https://github.com/podcatcher962/LanSplice/releases/download/v2.1.2/LanSplice-v2.1.2.exe"
       },
       {
        "m": "ghfast",
-       "u": "https://ghfast.top/https://github.com/podcatcher962/LanSplice/releases/download/v2.1.1/LanSplice-v2.1.1.exe"
+       "u": "https://ghfast.top/https://github.com/podcatcher962/LanSplice/releases/download/v2.1.2/LanSplice-v2.1.2.exe"
       },
       {
        "m": "ghnet",
-       "u": "https://ghproxy.net/https://github.com/podcatcher962/LanSplice/releases/download/v2.1.1/LanSplice-v2.1.1.exe"
+       "u": "https://ghproxy.net/https://github.com/podcatcher962/LanSplice/releases/download/v2.1.2/LanSplice-v2.1.2.exe"
       },
       {
        "m": "release",
-       "u": "https://github.com/podcatcher962/LanSplice/releases/download/v2.1.1/LanSplice-v2.1.1.exe"
+       "u": "https://github.com/podcatcher962/LanSplice/releases/download/v2.1.2/LanSplice-v2.1.2.exe"
       }
-     ],
-     "reused": true
+     ]
     }
    ]
   },
