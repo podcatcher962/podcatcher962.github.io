@@ -4,7 +4,7 @@
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
 <meta name="robots" content="noindex">
-<title>选择下载源 · 兰斋丛编</title>
+<title>下载 · 兰斋丛编</title>
 <meta name="theme-color" content="#f2e6cd">
 <link rel="apple-touch-icon" href="/icon-192.png">
 <link rel="stylesheet" href="/assets/site.css?v=20261122b">
@@ -23,6 +23,19 @@
 .fn{margin:10px 0 0;font-size:14px;line-height:1.9;opacity:.85;word-break:break-all}
 h2{font-size:18px;margin:40px 0 0;letter-spacing:.06em}
 ul.tips{margin:14px 0 0;padding-left:20px;font-size:14.5px;line-height:2}
+/* 列表模式 */
+.search{width:100%;box-sizing:border-box;margin:22px 0 0;padding:13px 16px;font-size:16px;
+  border:1px solid var(--bdr);border-radius:8px;background:var(--card);color:var(--text);
+  font-family:inherit}
+.search:focus{outline:none;border-color:var(--accent)}
+.tool{padding:16px 20px;border:1px solid var(--bdr);border-radius:8px;background:var(--card)}
+.th{display:flex;align-items:baseline;gap:10px;flex-wrap:wrap}
+.tname{font-size:17px;font-weight:600}
+.ver{font-size:13px;opacity:.6}
+.tb{font-size:14px;opacity:.75;margin-top:3px;line-height:1.6}
+.btns{display:flex;flex-wrap:wrap;gap:8px;margin-top:12px}
+.dl a.mir.b{padding:9px 14px;font-size:14.5px;line-height:1.3}
+.empty{font-size:15px;opacity:.7;padding:18px 0}
 </style>
 </head>
 <body>
@@ -40,10 +53,12 @@ ul.tips{margin:14px 0 0;padding-left:20px;font-size:14.5px;line-height:2}
 <div class="wrap">
 <div class="doc">
 
-  <div class="kicker">选 择 下 载 源 · MIRROR</div>
-  <h1>哪个快用哪个</h1>
+  <div class="kicker" id="kicker">下 载 · DOWNLOADS</div>
+  <h1 id="h1">挑一个下</h1>
   <div class="lead" id="lead">同一个文件，四个源。</div>
   <p class="fn" id="fn"></p>
+
+  <input id="q" class="search" type="search" placeholder="搜名字，例如 LanSplice、墨吟、言札" style="display:none">
 
   <div class="warn">
     <b>在微信 / QQ 里点下载没反应，是这两个 App 自己拦的。</b>
@@ -80,27 +95,120 @@ ul.tips{margin:14px 0 0;padding-left:20px;font-size:14.5px;line-height:2}
     ['https://cors.isteed.cc/',  '加速 ③'],
     ['https://ghfast.top/',      '加速 ④']
   ];
+  var OS = {windows:'Windows', win:'Windows', linux:'Linux', android:'安卓',
+            macos:'macOS', mac:'macOS', all:'通用', universal:'通用'};
   var q = new URLSearchParams(location.search);
   var u = q.get('u') || '';
   var ok = /^https:\/\/github\.com\/[\w.-]+\/[\w.-]+\/releases\/(download|latest\/download)\//.test(u);
   var box = document.getElementById('dl');
-  if(!ok){
-    document.getElementById('lead').textContent = '链接不完整';
-    document.getElementById('fn').textContent = '请从首页点对应工具的下载按钮，会自动跳到本页。';
-    return;
-  }
+
+  if(!ok){ renderList(); return; }
+
+  document.getElementById('lead').textContent = '同一个文件，四个源，哪个快用哪个。';
   var name = decodeURIComponent((u.split('?')[0].split('/').pop()) || '文件');
   var size = q.get('s') || '';
-  var lead = document.getElementById('lead');
   var fn = document.getElementById('fn');
   fn.textContent = name + (size ? '　·　' + size : '');
   var html = '';
-  MIRRORS.forEach(function(m, i){
+  MIRRORS.forEach(function(m){
     html += '<a class="mir" rel="nofollow noopener" href="' + m[0] + u + '">' + m[1]
          +  '<small>点下去就开始下，浏览器说「不安全 / 未知」时选继续，这是中转站</small></a>';
   });
   html += '<a class="mir orig" rel="nofollow noopener" href="' + u + '">GitHub 原始链接（国内直连通常只有几十 KB/s，只作备用）</a>';
   box.innerHTML = html;
+  // 选源模式：把「挑一个下」换成「哪个快用哪个」
+  document.getElementById('h1').textContent = '哪个快用哪个';
+  document.getElementById('kicker').textContent = '选 择 下 载 源 · MIRROR';
+
+  /* ---------- 列表模式：没带 u 参数 ---------- */
+
+  function esc(s){
+    return String(s == null ? '' : s).replace(/[&<>"]/g, function(c){
+      return {'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;'}[c];
+    });
+  }
+  function human(n){
+    if(!n) return '';
+    if(n >= 1048576) return (n / 1048576).toFixed(1) + ' MB';
+    return Math.round(n / 1024) + ' KB';
+  }
+  function origOf(b){
+    var urls = b.urls || [], i;
+    for(i = 0; i < urls.length; i++){
+      if(urls[i] && urls[i].m === 'release') return urls[i].u;
+    }
+    for(i = 0; i < urls.length; i++){
+      var s = (urls[i] && urls[i].u) || '';
+      var k = s.indexOf('https://github.com/');
+      if(k >= 0) return s.slice(k);
+    }
+    return '';
+  }
+
+  function renderList(){
+    document.getElementById('lead').textContent = '所有工具的最新构建都在这里，点一个进去选加速源。';
+    document.getElementById('h1').textContent = '挑一个下';
+    document.getElementById('q').style.display = '';
+
+    fetch('/versions.json', {cache: 'no-cache'}).then(function(r){
+      return r.json();
+    }).then(function(d){
+      var tools = (d && d.tools) || [];
+      var cards = [], files = 0;
+      tools.sort(function(a, b){ return String(b.released || '').localeCompare(String(a.released || '')); });
+      tools.forEach(function(t){
+        var bs = (t.builds || []).filter(function(b){ return b && b.file && origOf(b); });
+        if(!bs.length) return;
+        files += bs.length;
+        var d1 = document.createElement('div');
+        d1.className = 'tool';
+        d1.setAttribute('data-k', (t.name + ' ' + (t.id || '') + ' ' + (t.blurb || '')).toLowerCase());
+        var h = '<div class="th"><span class="tname">' + esc(t.name) + '</span>'
+              + '<span class="ver">v' + esc(t.version || '') + '</span></div>';
+        if(t.blurb) h += '<div class="tb">' + esc(t.blurb) + '</div>';
+        h += '<div class="btns">';
+        // 同一工具里 平台+架构 重复时，补一行文件名，免得两个按钮长得一样
+        var cnt = {};
+        bs.forEach(function(b){ var k = (b.os || '') + '|' + (b.arch || ''); cnt[k] = (cnt[k] || 0) + 1; });
+        bs.forEach(function(b){
+          var ou = origOf(b);
+          var sz = human(b.size);
+          var osn = OS[b.os] || b.os || '文件';
+          var arch = (b.arch && b.arch !== 'universal' && b.arch !== 'all') ? ' · ' + b.arch : '';
+          var k = (b.os || '') + '|' + (b.arch || '');
+          var sub = cnt[k] > 1 ? '<small>' + esc(b.file) + '</small>' : '';
+          h += '<a class="mir b" href="?u=' + encodeURIComponent(ou) + (sz ? '&s=' + encodeURIComponent(sz) : '')
+             + '" title="' + esc(b.file) + '">' + esc(osn + arch) + (sz ? '　' + sz : '') + sub + '</a>';
+        });
+        h += '</div>';
+        d1.innerHTML = h;
+        cards.push(d1);
+      });
+      if(!cards.length){
+        box.innerHTML = '<div class="empty">版本清单还没生成好，稍后再试，或直接去 GitHub 仓库 Releases。</div>';
+        return;
+      }
+      box.innerHTML = '';
+      cards.forEach(function(c){ box.appendChild(c); });
+      document.getElementById('fn').textContent =
+        '共 ' + cards.length + ' 个工具 · ' + files + ' 个构建 · 清单更新于 ' + (d.updated || '').slice(0, 10);
+
+      var input = document.getElementById('q');
+      input.addEventListener('input', function(){
+        var k = input.value.trim().toLowerCase(), shown = 0;
+        cards.forEach(function(c){
+          var hit = !k || c.getAttribute('data-k').indexOf(k) >= 0;
+          c.style.display = hit ? '' : 'none';
+          if(hit) shown++;
+        });
+        document.getElementById('lead').textContent = k
+          ? (shown ? '找到 ' + shown + ' 个' : '没有匹配的工具，换个词试试')
+          : '所有工具的最新构建都在这里，点一个进去选加速源。';
+      });
+    }).catch(function(){
+      box.innerHTML = '<div class="empty">清单没加载出来（可能是网络），刷新一次或直接去 GitHub 仓库 Releases。</div>';
+    });
+  }
 })();
 </script>
 </body>
