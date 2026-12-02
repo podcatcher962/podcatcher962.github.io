@@ -55,7 +55,7 @@ ul.tips{margin:14px 0 0;padding-left:20px;font-size:14.5px;line-height:2}
 
   <div class="kicker" id="kicker">下 载 · DOWNLOADS</div>
   <h1 id="h1">挑一个下</h1>
-  <div class="lead" id="lead">同一个文件，四个源。</div>
+  <div class="lead" id="lead">同一个文件，三个源，按实测从快到慢。</div>
   <p class="fn" id="fn"></p>
 
   <input id="q" class="search" type="search" placeholder="搜名字，例如 LanSplice、墨吟、言札" style="display:none">
@@ -69,7 +69,7 @@ ul.tips{margin:14px 0 0;padding-left:20px;font-size:14.5px;line-height:2}
 
   <h2>下不动 / 装不上</h2>
   <ul class="tips">
-    <li>四个源都慢，多半是你这边的网络在限速，换 WiFi 或等一会儿再试。</li>
+    <li>三个源都慢，多半是你这边的网络在限速，换 WiFi 或等一会儿再试。</li>
     <li>Windows 上如果是 exe：下载完右键「属性」看有没有「解除锁定」，有就勾上，双击运行。杀软报毒先看数字签名与来源，不确定就别装。</li>
     <li>安卓 apk：下完在通知栏点开，弹出「禁止安装未知应用」时去设置里允许当前浏览器安装，再返回点安装。</li>
     <li>下到一半断了要重下——安卓和 Windows 自带的下载器都不续传。</li>
@@ -90,10 +90,9 @@ ul.tips{margin:14px 0 0;padding-left:20px;font-size:14.5px;line-height:2}
 <script>
 (function(){
   var MIRRORS = [
-    ['https://hk.gh-proxy.com/', '加速 ①　先试这个'],
-    ['https://gh-proxy.com/',    '加速 ②'],
-    ['https://cors.isteed.cc/',  '加速 ③'],
-    ['https://ghfast.top/',      '加速 ④']
+    ['https://hk.gh-proxy.com/', '加速 ①　最快，先试这个'],
+    ['https://ghfast.top/',      '加速 ②　还行的备选'],
+    ['https://gh-proxy.com/',    '加速 ③　慢，最后试']
   ];
   var OS = {windows:'Windows', win:'Windows', linux:'Linux', android:'安卓',
             macos:'macOS', mac:'macOS', all:'通用', universal:'通用'};
@@ -104,7 +103,7 @@ ul.tips{margin:14px 0 0;padding-left:20px;font-size:14.5px;line-height:2}
 
   if(!ok){ renderList(); return; }
 
-  document.getElementById('lead').textContent = '同一个文件，四个源，哪个快用哪个。';
+  document.getElementById('lead').textContent = '同一个文件，三个源，按实测从快到慢，哪个快用哪个。';
   var name = decodeURIComponent((u.split('?')[0].split('/').pop()) || '文件');
   var size = q.get('s') || '';
   var fn = document.getElementById('fn');
@@ -191,7 +190,7 @@ ul.tips{margin:14px 0 0;padding-left:20px;font-size:14.5px;line-height:2}
       box.innerHTML = '';
       cards.forEach(function(c){ box.appendChild(c); });
       document.getElementById('fn').textContent =
-        '共 ' + cards.length + ' 个工具 · ' + files + ' 个构建 · 清单更新于 ' + (d.updated || '').slice(0, 10);
+        '共 ' + cards.length + ' 个工具可下 · ' + files + ' 个文件 · 清单更新于 ' + (d.updated || '').slice(0, 10);
 
       var input = document.getElementById('q');
       input.addEventListener('input', function(){
@@ -206,7 +205,16 @@ ul.tips{margin:14px 0 0;padding-left:20px;font-size:14.5px;line-height:2}
           : '所有工具的最新构建都在这里，点一个进去选加速源。';
       });
     }).catch(function(){
-      box.innerHTML = '<div class="empty">清单没加载出来（可能是网络），刷新一次或直接去 GitHub 仓库 Releases。</div>';
+      /* 清单挂了也要能下：这两条跟着最新版走，发新版时记得改 */
+      var exe = 'https://github.com/podcatcher962/LanSplice/releases/download/v2.1.2/LanSplice-v2.1.2.exe';
+      var apk = 'https://github.com/podcatcher962/LanSplice/releases/download/v2.1.2/LanSplice-1.10.3.apk';
+      box.innerHTML =
+        '<div class="empty">清单没加载出来（网络问题）。直接下 LanSplice：</div>'
+        + '<a class="mir" href="?u=' + encodeURIComponent(exe) + '&s=13.8%20MB">LanSplice 桌面版 · Windows · 13.8 MB'
+        + '<small>点下去再选加速源</small></a>'
+        + '<a class="mir" href="?u=' + encodeURIComponent(apk) + '&s=69%20KB">LanSplice 安卓版 · 69 KB'
+        + '<small>Android 7.0 以上</small></a>'
+        + '<div class="empty">别的工具刷新一次重试，或去 <a href="https://github.com/podcatcher962">GitHub 仓库</a>。</div>';
     });
   }
 })();
