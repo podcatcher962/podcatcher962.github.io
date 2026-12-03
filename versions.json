@@ -1126,27 +1126,27 @@
    "hub": null,
    "builds": [
     {
-     "file": "LanSplice-1.10.3.apk",
+     "file": "LanSplice-1.10.4.apk",
      "os": "android",
      "arch": "universal",
      "size": 70437,
-     "sha256": "1f17db758a2622713d9f3817f13f5c758d7f114516b916872a3390a39d9bb3de",
+     "sha256": "b1b493c7b1565a78273670c4d5d6dc508e54feae7f751ca70f12e49f3ada35ef",
      "urls": [
       {
        "m": "ghproxy",
-       "u": "https://gh-proxy.com/https://github.com/podcatcher962/LanSplice/releases/download/v2.1.2/LanSplice-1.10.3.apk"
+       "u": "https://gh-proxy.com/https://github.com/podcatcher962/LanSplice/releases/download/v2.1.2/LanSplice-1.10.4.apk"
       },
       {
        "m": "ghfast",
-       "u": "https://ghfast.top/https://github.com/podcatcher962/LanSplice/releases/download/v2.1.2/LanSplice-1.10.3.apk"
+       "u": "https://ghfast.top/https://github.com/podcatcher962/LanSplice/releases/download/v2.1.2/LanSplice-1.10.4.apk"
       },
       {
        "m": "ghnet",
-       "u": "https://ghproxy.net/https://github.com/podcatcher962/LanSplice/releases/download/v2.1.2/LanSplice-1.10.3.apk"
+       "u": "https://ghproxy.net/https://github.com/podcatcher962/LanSplice/releases/download/v2.1.2/LanSplice-1.10.4.apk"
       },
       {
        "m": "release",
-       "u": "https://github.com/podcatcher962/LanSplice/releases/download/v2.1.2/LanSplice-1.10.3.apk"
+       "u": "https://github.com/podcatcher962/LanSplice/releases/download/v2.1.2/LanSplice-1.10.4.apk"
       }
      ]
     },
