@@ -115,6 +115,7 @@ header .lead{
   transition:.18s;
 }
 .panel .act:hover{border-color:var(--gold);color:var(--gold)}
+.panel a.act{text-decoration:none}
 .panel .act.solid{background:var(--gold);border-color:var(--gold);color:var(--bg)}
 
 /* 折叠 */
@@ -242,6 +243,12 @@ footer a:hover{color:var(--gold)}
     <input type="file" id="pick" accept="audio/*" multiple hidden>
   </section>
 
+  <section class="panel">
+    <h3 data-t="apk_t">装到手机</h3>
+    <p data-t="apk_d">网页版只能开着页面听。想要锁屏播放、定时淡出、断点续听，装安卓版：十六段就在包里，装上不用联网。</p>
+    <a class="act solid" id="dlApk" href="../dl/" data-t="apk_b">下载安卓版 · 89 MB</a>
+  </section>
+
   <div class="panel" style="border-top:1px solid var(--line)">
     <details>
       <summary data-t="d1">怎么用</summary>
@@ -341,6 +348,9 @@ var TXT = {
     f1:"夜车厢 · 兰斋丛编",
     f2:"© 2026 永远的兰兰 / Lanlan Eternal",
     f3:"回到兰斋丛编",
+    apk_t:"装到手机",
+    apk_d:"网页版只能开着页面听。想要锁屏播放、定时淡出、断点续听，装安卓版：十六段就在包里，装上不用联网。",
+    apk_b:"下载安卓版 · 89 MB",
     toast_mine:"已加入「我的录音」",
     toast_clear:"清掉了",
     toast_loop_on:"单条循环：开",
@@ -373,6 +383,9 @@ var TXT = {
     f1:"Night Carriage · Lanzhai Congbian",
     f2:"© 2026 Lanlan Eternal / 永远的兰兰",
     f3:"Back to Lanzhai",
+    apk_t:"Get the app",
+    apk_d:"This page only plays while the tab stays open. The Android build keeps playing with the screen off, fades out on a timer and picks up where you stopped. All sixteen recordings are inside, no network needed.",
+    apk_b:"Android version · 89 MB",
     toast_mine:"Added to my recordings",
     toast_clear:"Cleared",
     toast_loop_on:"Loop: on",
@@ -857,6 +870,10 @@ $("next").addEventListener("click", next);
   applyTheme();
   paintPlayBtn();
   applyLang();
+  // 安卓版下载：换版本只改这一行
+  var APKURL = "https://github.com/podcatcher962/NightCarriage/releases/download/v1.2.1/YeCheXiang-v1.2.1.apk";
+  var dl = $("dlApk");
+  if (dl) dl.href = "../dl/?u=" + encodeURIComponent(APKURL) + "&s=89%20MB";
   loadCredits();
   var qp = qs("p");
   if (qp){ var qi = indexOfSlug(qp); if (qi >= 0) selectOnly(qi); }
