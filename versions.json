@@ -1,6 +1,6 @@
 {
  "schema": 1,
- "updated": "2026-12-04T20:04:17+08:00",
+ "updated": "2026-12-04T21:00:01+08:00",
  "hub": "https://podcatcher962.github.io/versions.json",
  "doc": "客户端按 builds[].urls 顺序尝试，第一个成功的即用；sha256 用于校验完整性。",
  "mirrors": {
@@ -2655,33 +2655,33 @@
    "group": "tool",
    "blurb": "长录音播放器 · 20 分钟环境声，循环到天亮",
    "featured": false,
-   "version": "1.2.0",
-   "tag": "v1.2.0",
+   "version": "1.2.1",
+   "tag": "v1.2.1",
    "released": "2026-12-04",
    "hub": "https://podcatcher962.github.io/nightcarriage/",
    "builds": [
     {
-     "file": "YeCheXiang-v1.2.0.apk",
+     "file": "YeCheXiang-v1.2.1.apk",
      "os": "android",
      "arch": "universal",
      "size": 93776183,
-     "sha256": "310c230282c8dc1684fa3d430eb3aae423e69243e2c538b8648296a29ff8e0f6",
+     "sha256": "06470c169bf0d4a417e84b6700a0b1a4eea5b430b167cf05d9aab233f2a3749f",
      "urls": [
       {
        "m": "ghproxy",
-       "u": "https://gh-proxy.com/https://github.com/podcatcher962/NightCarriage/releases/download/v1.2.0/YeCheXiang-v1.2.0.apk"
+       "u": "https://gh-proxy.com/https://github.com/podcatcher962/NightCarriage/releases/download/v1.2.1/YeCheXiang-v1.2.1.apk"
       },
       {
        "m": "ghfast",
-       "u": "https://ghfast.top/https://github.com/podcatcher962/NightCarriage/releases/download/v1.2.0/YeCheXiang-v1.2.0.apk"
+       "u": "https://ghfast.top/https://github.com/podcatcher962/NightCarriage/releases/download/v1.2.1/YeCheXiang-v1.2.1.apk"
       },
       {
        "m": "ghnet",
-       "u": "https://ghproxy.net/https://github.com/podcatcher962/NightCarriage/releases/download/v1.2.0/YeCheXiang-v1.2.0.apk"
+       "u": "https://ghproxy.net/https://github.com/podcatcher962/NightCarriage/releases/download/v1.2.1/YeCheXiang-v1.2.1.apk"
       },
       {
        "m": "release",
-       "u": "https://github.com/podcatcher962/NightCarriage/releases/download/v1.2.0/YeCheXiang-v1.2.0.apk"
+       "u": "https://github.com/podcatcher962/NightCarriage/releases/download/v1.2.1/YeCheXiang-v1.2.1.apk"
       }
      ]
     }
