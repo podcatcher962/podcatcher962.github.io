@@ -1,6 +1,6 @@
 {
  "schema": 1,
- "updated": "2026-12-02T22:17:57+08:00",
+ "updated": "2026-12-04T20:04:17+08:00",
  "hub": "https://podcatcher962.github.io/versions.json",
  "doc": "客户端按 builds[].urls 顺序尝试，第一个成功的即用；sha256 用于校验完整性。",
  "mirrors": {
@@ -11,9 +11,9 @@
   "release": "GitHub Release（官方原始）"
  },
  "stats": {
-  "tools": 40,
-  "builds": 91,
-  "bytes": 1506341564
+  "tools": 41,
+  "builds": 92,
+  "bytes": 1600117747
  },
  "tools": [
   {
@@ -2645,6 +2645,45 @@
       }
      ],
      "reused": true
+    }
+   ]
+  },
+  {
+   "id": "nightcarriage",
+   "name": "夜车厢",
+   "repo": "podcatcher962/NightCarriage",
+   "group": "tool",
+   "blurb": "长录音播放器 · 20 分钟环境声，循环到天亮",
+   "featured": false,
+   "version": "1.2.0",
+   "tag": "v1.2.0",
+   "released": "2026-12-04",
+   "hub": "https://podcatcher962.github.io/nightcarriage/",
+   "builds": [
+    {
+     "file": "YeCheXiang-v1.2.0.apk",
+     "os": "android",
+     "arch": "universal",
+     "size": 93776183,
+     "sha256": "310c230282c8dc1684fa3d430eb3aae423e69243e2c538b8648296a29ff8e0f6",
+     "urls": [
+      {
+       "m": "ghproxy",
+       "u": "https://gh-proxy.com/https://github.com/podcatcher962/NightCarriage/releases/download/v1.2.0/YeCheXiang-v1.2.0.apk"
+      },
+      {
+       "m": "ghfast",
+       "u": "https://ghfast.top/https://github.com/podcatcher962/NightCarriage/releases/download/v1.2.0/YeCheXiang-v1.2.0.apk"
+      },
+      {
+       "m": "ghnet",
+       "u": "https://ghproxy.net/https://github.com/podcatcher962/NightCarriage/releases/download/v1.2.0/YeCheXiang-v1.2.0.apk"
+      },
+      {
+       "m": "release",
+       "u": "https://github.com/podcatcher962/NightCarriage/releases/download/v1.2.0/YeCheXiang-v1.2.0.apk"
+      }
+     ]
     }
    ]
   },
