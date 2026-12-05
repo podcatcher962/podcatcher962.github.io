@@ -1,6 +1,6 @@
 {
  "schema": 1,
- "updated": "2026-12-05T15:14:12+08:00",
+ "updated": "2026-12-05T15:24:48+08:00",
  "hub": "https://podcatcher962.github.io/versions.json",
  "doc": "客户端按 builds[].urls 顺序尝试，第一个成功的即用；sha256 用于校验完整性。",
  "mirrors": {
@@ -13,7 +13,7 @@
  "stats": {
   "tools": 41,
   "builds": 92,
-  "bytes": 1600150515
+  "bytes": 1600154611
  },
  "tools": [
   {
@@ -2664,8 +2664,8 @@
      "file": "YeCheXiang-v1.7.0.apk",
      "os": "android",
      "arch": "universal",
-     "size": 93808951,
-     "sha256": "a0ff746b022329d4bcf94c589c4f35cfedbc29c075963763acc24671f05593c3",
+     "size": 93813047,
+     "sha256": "9641c9adb82d530e582cf64c67dad87077ee862d84233aab95c99c38eab90e0c",
      "urls": [
       {
        "m": "ghproxy",
