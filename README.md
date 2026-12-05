@@ -67,7 +67,7 @@
 | 万能换算器 | QuickConvert | v2.0 | 离线单位换算 · 12 类 |
 | 密码生成器 | QuickPass | v1.0 | 强密码生成 · 本地离线 |
 | 文本对比 | TextDiff | v2.0 | 文本差异对比 · 逐行高亮 |
-| 卷帙 | DeShelf | v1.5.9 | 本地 TXT 整理 · 编码识别 · 广告清洗 · 智能分章 · EPUB 导出 · 简繁去重 · 段落修复（标点独占一行 / 句中断行） · 中英双语 |
+| 卷帙 | DeShelf | v1.6.0 | 本地 TXT 整理 · 编码识别 · 广告清洗 · 智能分章 · EPUB 导出 · 简繁去重 · 段落修复 · NAS / 网盘直连（SMB / WebDAV） · 导出按书名作者命名 · 中英双语 |
 | 全文检索 | TxtSeeker | v1.4.0 | TXT 全文搜索定位 · 关键词高亮 · 定位文件夹 · 批量另存 · 搜索历史 / 检索方案 / CSV / 深浅主题 · 中英双语 · 纯本地 |
 | 墨吟 | MoYin Reader | v1.14.42 | 全离线中文 EPUB / TXT / PDF 文字层阅读器 · 排版细节可调（标点挤压 / 孤行控制 / 页脚页码 / 章首字数）· 朗读逐词跟随高亮 · 187 个离线声线按人物换声 · 可导入自己的字体 · 纯本地不上传 · MIT 开源免费（Win / 安卓 / 网页 / 信创 Linux / macOS） |
 | 批量重命名 | BatchRename | v1.0 | 文件批量重命名 |
@@ -188,7 +188,7 @@
 | QuickConvert | 万能换算器 | v2.0 | Universal offline unit converter |
 | QuickPass | 密码生成器 | v1.0 | Offline strong password generator |
 | TextDiff | 文本对比 | v2.0 | Text diff with line highlighting |
-| DeShelf | 卷帙 | v1.5.9 | Local TXT organizer — encoding detect, ad cleanup, smart chapter split, EPUB export, script dedupe, paragraph repair, bilingual |
+| DeShelf | 卷帙 | v1.6.0 | Local TXT organizer — encoding detect, ad cleanup, smart chapter split, EPUB export, script dedupe, paragraph repair, NAS / WebDAV sources, filename templates, bilingual |
 | TxtSeeker | 全文检索 | v1.4.0 | TXT full-text search & locate — keyword highlight, reveal folder, batch save, search history, schemes, CSV, themes, bilingual, fully local |
 | MoYin Reader | 墨吟 | v1.14.42 | Offline Chinese EPUB / TXT / PDF-text-layer reader — typographic fine-tuning (punctuation spacing, widow control, page & chapter footer), word-by-word highlight while listening, import your own typefaces, 187 on-device voices cast per character, paged or scrolling mode, traditional/simplified, highlights, notes & export, fully local; MIT, free (Windows / Android / web / Linux / macOS) |
 | BatchRename | 批量重命名 | v1.0 | Batch file renamer |

@@ -1,6 +1,6 @@
 {
  "schema": 1,
- "updated": "2026-12-05T19:05:25+08:00",
+ "updated": "2026-12-05T22:14:22+08:00",
  "hub": "https://podcatcher962.github.io/versions.json",
  "doc": "客户端按 builds[].urls 顺序尝试，第一个成功的即用；sha256 用于校验完整性。",
  "mirrors": {
@@ -13,7 +13,7 @@
  "stats": {
   "tools": 41,
   "builds": 92,
-  "bytes": 1600187322
+  "bytes": 1600263631
  },
  "tools": [
   {
@@ -724,58 +724,58 @@
    "group": "reading",
    "blurb": "TXT 书库整理、清洗、分章",
    "featured": true,
-   "version": "1.5.9",
-   "tag": "v1.5.9",
-   "released": "2026-11-27",
+   "version": "1.6.0",
+   "tag": "v1.6.0",
+   "released": "2026-12-05",
    "hub": "https://podcatcher962.github.io/DeShelf/",
    "builds": [
     {
-     "file": "DeShelf-v1.5.9.exe",
+     "file": "DeShelf-v1.6.0.exe",
      "os": "windows",
      "arch": "x64",
-     "size": 15587516,
-     "sha256": "37bf4705e16f3a7aa991da57725e7562fb5c444fef7f68451651f1713fbc0852",
+     "size": 15639700,
+     "sha256": "fe366564954211e8d5cf6fddf9cce3cf40e5a6346527e35e2c00ab71454daf31",
      "urls": [
       {
        "m": "ghproxy",
-       "u": "https://gh-proxy.com/https://github.com/podcatcher962/DeShelf/releases/download/v1.5.9/DeShelf-v1.5.9.exe"
+       "u": "https://gh-proxy.com/https://github.com/podcatcher962/DeShelf/releases/download/v1.6.0/DeShelf-v1.6.0.exe"
       },
       {
        "m": "ghfast",
-       "u": "https://ghfast.top/https://github.com/podcatcher962/DeShelf/releases/download/v1.5.9/DeShelf-v1.5.9.exe"
+       "u": "https://ghfast.top/https://github.com/podcatcher962/DeShelf/releases/download/v1.6.0/DeShelf-v1.6.0.exe"
       },
       {
        "m": "ghnet",
-       "u": "https://ghproxy.net/https://github.com/podcatcher962/DeShelf/releases/download/v1.5.9/DeShelf-v1.5.9.exe"
+       "u": "https://ghproxy.net/https://github.com/podcatcher962/DeShelf/releases/download/v1.6.0/DeShelf-v1.6.0.exe"
       },
       {
        "m": "release",
-       "u": "https://github.com/podcatcher962/DeShelf/releases/download/v1.5.9/DeShelf-v1.5.9.exe"
+       "u": "https://github.com/podcatcher962/DeShelf/releases/download/v1.6.0/DeShelf-v1.6.0.exe"
       }
      ]
     },
     {
-     "file": "DeShelf-v1.5.9.html",
+     "file": "DeShelf-v1.6.0.html",
      "os": "web",
      "arch": null,
-     "size": 174581,
-     "sha256": "ac13812b935687e1e686b6c30727919fe29f4ccdd26cdce07f1e39de19419c55",
+     "size": 198706,
+     "sha256": "24e29828b298e2401b7e2e01e1a25401a08e981f24562a663956aa123cfdc2a4",
      "urls": [
       {
        "m": "ghproxy",
-       "u": "https://gh-proxy.com/https://github.com/podcatcher962/DeShelf/releases/download/v1.5.9/DeShelf-v1.5.9.html"
+       "u": "https://gh-proxy.com/https://github.com/podcatcher962/DeShelf/releases/download/v1.6.0/DeShelf-v1.6.0.html"
       },
       {
        "m": "ghfast",
-       "u": "https://ghfast.top/https://github.com/podcatcher962/DeShelf/releases/download/v1.5.9/DeShelf-v1.5.9.html"
+       "u": "https://ghfast.top/https://github.com/podcatcher962/DeShelf/releases/download/v1.6.0/DeShelf-v1.6.0.html"
       },
       {
        "m": "ghnet",
-       "u": "https://ghproxy.net/https://github.com/podcatcher962/DeShelf/releases/download/v1.5.9/DeShelf-v1.5.9.html"
+       "u": "https://ghproxy.net/https://github.com/podcatcher962/DeShelf/releases/download/v1.6.0/DeShelf-v1.6.0.html"
       },
       {
        "m": "release",
-       "u": "https://github.com/podcatcher962/DeShelf/releases/download/v1.5.9/DeShelf-v1.5.9.html"
+       "u": "https://github.com/podcatcher962/DeShelf/releases/download/v1.6.0/DeShelf-v1.6.0.html"
       }
      ]
     }
