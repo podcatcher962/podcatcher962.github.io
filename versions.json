@@ -1,6 +1,6 @@
 {
  "schema": 1,
- "updated": "2026-12-05T22:14:22+08:00",
+ "updated": "2026-12-07T21:16:42+08:00",
  "hub": "https://podcatcher962.github.io/versions.json",
  "doc": "客户端按 builds[].urls 顺序尝试，第一个成功的即用；sha256 用于校验完整性。",
  "mirrors": {
@@ -13,7 +13,7 @@
  "stats": {
   "tools": 41,
   "builds": 92,
-  "bytes": 1600263631
+  "bytes": 1600624079
  },
  "tools": [
   {
@@ -2655,33 +2655,33 @@
    "group": "tool",
    "blurb": "长录音播放器 · 20 分钟环境声，循环到天亮",
    "featured": false,
-   "version": "1.9.1",
-   "tag": "v1.9.1",
-   "released": "2026-12-05",
+   "version": "1.10.0",
+   "tag": "v1.10.0",
+   "released": "2026-12-07",
    "hub": "https://podcatcher962.github.io/nightcarriage/",
    "builds": [
     {
-     "file": "YeCheXiang-v1.9.1.apk",
+     "file": "YeCheXiang-v1.10.0.apk",
      "os": "android",
      "arch": "universal",
-     "size": 93829431,
-     "sha256": "5b2687a8fa3b9b6706869147c04ed77d5dfb37e2307558ac6890d4b428bde657",
+     "size": 94189879,
+     "sha256": "4c9e0e2ab1131bc84db966b901a92376e75db7e45d61c77cdd40cf73a25e2979",
      "urls": [
       {
        "m": "ghproxy",
-       "u": "https://gh-proxy.com/https://github.com/podcatcher962/NightCarriage/releases/download/v1.9.1/YeCheXiang-v1.9.1.apk"
+       "u": "https://gh-proxy.com/https://github.com/podcatcher962/NightCarriage/releases/download/v1.10.0/YeCheXiang-v1.10.0.apk"
       },
       {
        "m": "ghfast",
-       "u": "https://ghfast.top/https://github.com/podcatcher962/NightCarriage/releases/download/v1.9.1/YeCheXiang-v1.9.1.apk"
+       "u": "https://ghfast.top/https://github.com/podcatcher962/NightCarriage/releases/download/v1.10.0/YeCheXiang-v1.10.0.apk"
       },
       {
        "m": "ghnet",
-       "u": "https://ghproxy.net/https://github.com/podcatcher962/NightCarriage/releases/download/v1.9.1/YeCheXiang-v1.9.1.apk"
+       "u": "https://ghproxy.net/https://github.com/podcatcher962/NightCarriage/releases/download/v1.10.0/YeCheXiang-v1.10.0.apk"
       },
       {
        "m": "release",
-       "u": "https://github.com/podcatcher962/NightCarriage/releases/download/v1.9.1/YeCheXiang-v1.9.1.apk"
+       "u": "https://github.com/podcatcher962/NightCarriage/releases/download/v1.10.0/YeCheXiang-v1.10.0.apk"
       }
      ]
     }
