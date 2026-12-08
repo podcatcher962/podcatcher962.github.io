@@ -1,6 +1,6 @@
 {
  "schema": 1,
- "updated": "2026-12-07T21:16:42+08:00",
+ "updated": "2026-12-08T08:04:53+08:00",
  "hub": "https://podcatcher962.github.io/versions.json",
  "doc": "客户端按 builds[].urls 顺序尝试，第一个成功的即用；sha256 用于校验完整性。",
  "mirrors": {
@@ -11,9 +11,9 @@
   "release": "GitHub Release（官方原始）"
  },
  "stats": {
-  "tools": 41,
-  "builds": 92,
-  "bytes": 1600624079
+  "tools": 42,
+  "builds": 93,
+  "bytes": 1601456432
  },
  "tools": [
   {
@@ -1594,6 +1594,45 @@
       }
      ],
      "reused": true
+    }
+   ]
+  },
+  {
+   "id": "sextant",
+   "name": "Sextant 文件管理器",
+   "repo": "podcatcher962/Sextant",
+   "group": "tool",
+   "blurb": "安卓文件管理器 · 不到 1 MB · 多标签 / 存储分析 / 重复文件 / 回收站",
+   "featured": false,
+   "version": "1.4.3",
+   "tag": "v1.4.3",
+   "released": "2026-12-08",
+   "hub": null,
+   "builds": [
+    {
+     "file": "Sextant-v1.4.3.apk",
+     "os": "android",
+     "arch": "universal",
+     "size": 832353,
+     "sha256": "51ba6f10313e011f8a83ebd76b21cdb9c3aef50f4f91def80de7954b7767121e",
+     "urls": [
+      {
+       "m": "ghproxy",
+       "u": "https://gh-proxy.com/https://github.com/podcatcher962/Sextant/releases/download/v1.4.3/Sextant-v1.4.3.apk"
+      },
+      {
+       "m": "ghfast",
+       "u": "https://ghfast.top/https://github.com/podcatcher962/Sextant/releases/download/v1.4.3/Sextant-v1.4.3.apk"
+      },
+      {
+       "m": "ghnet",
+       "u": "https://ghproxy.net/https://github.com/podcatcher962/Sextant/releases/download/v1.4.3/Sextant-v1.4.3.apk"
+      },
+      {
+       "m": "release",
+       "u": "https://github.com/podcatcher962/Sextant/releases/download/v1.4.3/Sextant-v1.4.3.apk"
+      }
+     ]
     }
    ]
   },
