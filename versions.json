@@ -1604,33 +1604,33 @@
    "group": "tool",
    "blurb": "安卓文件管理器 · 不到 1 MB · 多标签 / 存储分析 / 重复文件 / 回收站",
    "featured": false,
-   "version": "1.6.0",
-   "tag": "v1.6.0",
+   "version": "1.6.1",
+   "tag": "v1.6.1",
    "released": "2026-12-08",
    "hub": null,
    "builds": [
     {
-     "file": "Sextant-v1.6.0.apk",
+     "file": "Sextant-v1.6.1.apk",
      "os": "android",
      "arch": "universal",
      "size": 856929,
-     "sha256": "b63eca8a16517a5fb9281a9a8ba722385e9aae7cc99b59b135651dc2444a8cf3",
+     "sha256": "481f3e2f51e2f5ff8a7691183715501ccd50d30aed09c19cce22eb86840bee38",
      "urls": [
       {
        "m": "ghproxy",
-       "u": "https://gh-proxy.com/https://github.com/podcatcher962/Sextant/releases/download/v1.6.0/Sextant-v1.6.0.apk"
+       "u": "https://gh-proxy.com/https://github.com/podcatcher962/Sextant/releases/download/v1.6.1/Sextant-v1.6.1.apk"
       },
       {
        "m": "ghfast",
-       "u": "https://ghfast.top/https://github.com/podcatcher962/Sextant/releases/download/v1.6.0/Sextant-v1.6.0.apk"
+       "u": "https://ghfast.top/https://github.com/podcatcher962/Sextant/releases/download/v1.6.1/Sextant-v1.6.1.apk"
       },
       {
        "m": "ghnet",
-       "u": "https://ghproxy.net/https://github.com/podcatcher962/Sextant/releases/download/v1.6.0/Sextant-v1.6.0.apk"
+       "u": "https://ghproxy.net/https://github.com/podcatcher962/Sextant/releases/download/v1.6.1/Sextant-v1.6.1.apk"
       },
       {
        "m": "release",
-       "u": "https://github.com/podcatcher962/Sextant/releases/download/v1.6.0/Sextant-v1.6.0.apk"
+       "u": "https://github.com/podcatcher962/Sextant/releases/download/v1.6.1/Sextant-v1.6.1.apk"
       }
      ]
     }
