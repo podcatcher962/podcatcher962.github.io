@@ -1,6 +1,6 @@
 {
  "schema": 1,
- "updated": "2026-12-08T19:50:44+08:00",
+ "updated": "2026-12-08T20:36:40+08:00",
  "hub": "https://podcatcher962.github.io/versions.json",
  "doc": "客户端按 builds[].urls 顺序尝试，第一个成功的即用；sha256 用于校验完整性。",
  "mirrors": {
@@ -13,7 +13,7 @@
  "stats": {
   "tools": 42,
   "builds": 93,
-  "bytes": 1601460528
+  "bytes": 1601481008
  },
  "tools": [
   {
@@ -1604,33 +1604,33 @@
    "group": "tool",
    "blurb": "安卓文件管理器 · 不到 1 MB · 多标签 / 存储分析 / 重复文件 / 回收站",
    "featured": false,
-   "version": "1.5.0",
-   "tag": "v1.5.0",
+   "version": "1.6.0",
+   "tag": "v1.6.0",
    "released": "2026-12-08",
    "hub": null,
    "builds": [
     {
-     "file": "Sextant-v1.5.0.apk",
+     "file": "Sextant-v1.6.0.apk",
      "os": "android",
      "arch": "universal",
-     "size": 836449,
-     "sha256": "cdf8acd2aed57d7ccdf3b8d5ce95cd1da38c32ca088ca4feabcb98303198261b",
+     "size": 856929,
+     "sha256": "b63eca8a16517a5fb9281a9a8ba722385e9aae7cc99b59b135651dc2444a8cf3",
      "urls": [
       {
        "m": "ghproxy",
-       "u": "https://gh-proxy.com/https://github.com/podcatcher962/Sextant/releases/download/v1.5.0/Sextant-v1.5.0.apk"
+       "u": "https://gh-proxy.com/https://github.com/podcatcher962/Sextant/releases/download/v1.6.0/Sextant-v1.6.0.apk"
       },
       {
        "m": "ghfast",
-       "u": "https://ghfast.top/https://github.com/podcatcher962/Sextant/releases/download/v1.5.0/Sextant-v1.5.0.apk"
+       "u": "https://ghfast.top/https://github.com/podcatcher962/Sextant/releases/download/v1.6.0/Sextant-v1.6.0.apk"
       },
       {
        "m": "ghnet",
-       "u": "https://ghproxy.net/https://github.com/podcatcher962/Sextant/releases/download/v1.5.0/Sextant-v1.5.0.apk"
+       "u": "https://ghproxy.net/https://github.com/podcatcher962/Sextant/releases/download/v1.6.0/Sextant-v1.6.0.apk"
       },
       {
        "m": "release",
-       "u": "https://github.com/podcatcher962/Sextant/releases/download/v1.5.0/Sextant-v1.5.0.apk"
+       "u": "https://github.com/podcatcher962/Sextant/releases/download/v1.6.0/Sextant-v1.6.0.apk"
       }
      ]
     }
