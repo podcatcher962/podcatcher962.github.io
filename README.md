@@ -86,8 +86,8 @@
 
 | 软件 | 英文名 | 版本 | 用途 |
 |---|---|---|---|
-| 播客批量下载器 | PodcastBatch-Downloader | v1.0 | 播客节目批量下载 · 增量更新 |
-| 播客RSS下载器 | PodcastRSS-Downloader | v1.0 | 播客 RSS 增量下载 · 批量订阅 |
+| 播客批量下载器 | PodcastBatch-Downloader | v1.2 | 小宇宙批量下载 · 增量更新 · exe 双击即用 |
+| 播客RSS下载器 | PodcastRSS-Downloader | v2.2 | 喜马拉雅 RSS 增量下载 · 免登录 · exe 双击即用 |
 
 #### 🏡 个人站点（2）
 
@@ -208,8 +208,8 @@
 
 | App | Name | Ver | Description |
 |---|---|---|---|
-| PodcastBatch-Downloader | 播客批量下载器 | v1.0 | Podcast batch downloader |
-| PodcastRSS-Downloader | 播客RSS下载器 | v1.0 | Podcast RSS incremental downloader |
+| PodcastBatch-Downloader | 播客批量下载器 | v1.2 | Xiaoyuzhou batch downloader, one-click exe |
+| PodcastRSS-Downloader | 播客RSS下载器 | v2.2 | Ximalaya RSS incremental downloader, one-click exe |
 
 #### 🏡 Personal (2)
 
