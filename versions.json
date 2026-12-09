@@ -1,6 +1,6 @@
 {
  "schema": 1,
- "updated": "2026-12-08T20:36:40+08:00",
+ "updated": "2026-12-09T20:40:05+08:00",
  "hub": "https://podcatcher962.github.io/versions.json",
  "doc": "客户端按 builds[].urls 顺序尝试，第一个成功的即用；sha256 用于校验完整性。",
  "mirrors": {
@@ -13,7 +13,7 @@
  "stats": {
   "tools": 42,
   "builds": 93,
-  "bytes": 1601481008
+  "bytes": 1633832965
  },
  "tools": [
   {
@@ -262,38 +262,39 @@
    "group": "podcast",
    "blurb": "订阅专辑监听 + 增量下载",
    "featured": true,
-   "version": "1.0",
-   "tag": "v1.0",
-   "released": "2026-08-05",
+   "version": "2.2",
+   "tag": "v2.2",
+   "released": "2026-12-09",
    "hub": null,
    "builds": [
     {
      "file": "XimalayaWatcher.exe",
      "os": "windows",
      "arch": "x64",
-     "size": 50752487,
-     "sha256": "96b2c37fa6d22530d9f34e9d7244d29f976bae8228f0a62922d2b294d2575c87",
+     "size": 43304671,
+     "sha256": "11dbca060cdd7142cd849174272ee97ccef6689717c67be925f51a398cb5e6ff",
      "urls": [
       {
        "m": "ghproxy",
-       "u": "https://gh-proxy.com/https://github.com/podcatcher962/PodcastRSS-Downloader/releases/download/v1.0/XimalayaWatcher.exe"
+       "u": "https://gh-proxy.com/https://github.com/podcatcher962/PodcastRSS-Downloader/releases/download/v2.2/XimalayaWatcher.exe"
       },
       {
        "m": "ghfast",
-       "u": "https://ghfast.top/https://github.com/podcatcher962/PodcastRSS-Downloader/releases/download/v1.0/XimalayaWatcher.exe"
+       "u": "https://ghfast.top/https://github.com/podcatcher962/PodcastRSS-Downloader/releases/download/v2.2/XimalayaWatcher.exe"
       },
       {
        "m": "ghnet",
-       "u": "https://ghproxy.net/https://github.com/podcatcher962/PodcastRSS-Downloader/releases/download/v1.0/XimalayaWatcher.exe"
+       "u": "https://ghproxy.net/https://github.com/podcatcher962/PodcastRSS-Downloader/releases/download/v2.2/XimalayaWatcher.exe"
       },
       {
        "m": "release",
-       "u": "https://github.com/podcatcher962/PodcastRSS-Downloader/releases/download/v1.0/XimalayaWatcher.exe"
+       "u": "https://github.com/podcatcher962/PodcastRSS-Downloader/releases/download/v2.2/XimalayaWatcher.exe"
       }
      ],
-     "reused": true
+     "reused": false
     }
-   ]
+   ],
+   "reused": false
   },
   {
    "id": "podcastbatch-downloader",
@@ -302,38 +303,39 @@
    "group": "podcast",
    "blurb": "小宇宙单集批量下载",
    "featured": true,
-   "version": "1.0",
-   "tag": "v1.0",
-   "released": "2026-08-05",
+   "version": "1.2",
+   "tag": "v1.2",
+   "released": "2026-12-09",
    "hub": null,
    "builds": [
     {
      "file": "XiaoYuZhou-DL.exe",
      "os": "windows",
      "arch": "x64",
-     "size": 12668138,
-     "sha256": "aafa56c573faa75e9ffa17281f9bcc0d2027e1158d6ad0ee5d50ecd900724807",
+     "size": 52463815,
+     "sha256": "6ccfc1386320341fb91109ac54ef504d9d2856744fca8e12f157e2c0ee2fdf47",
      "urls": [
       {
        "m": "ghproxy",
-       "u": "https://gh-proxy.com/https://github.com/podcatcher962/PodcastBatch-Downloader/releases/download/v1.0/XiaoYuZhou-DL.exe"
+       "u": "https://gh-proxy.com/https://github.com/podcatcher962/PodcastBatch-Downloader/releases/download/v1.2/XiaoYuZhou-DL.exe"
       },
       {
        "m": "ghfast",
-       "u": "https://ghfast.top/https://github.com/podcatcher962/PodcastBatch-Downloader/releases/download/v1.0/XiaoYuZhou-DL.exe"
+       "u": "https://ghfast.top/https://github.com/podcatcher962/PodcastBatch-Downloader/releases/download/v1.2/XiaoYuZhou-DL.exe"
       },
       {
        "m": "ghnet",
-       "u": "https://ghproxy.net/https://github.com/podcatcher962/PodcastBatch-Downloader/releases/download/v1.0/XiaoYuZhou-DL.exe"
+       "u": "https://ghproxy.net/https://github.com/podcatcher962/PodcastBatch-Downloader/releases/download/v1.2/XiaoYuZhou-DL.exe"
       },
       {
        "m": "release",
-       "u": "https://github.com/podcatcher962/PodcastBatch-Downloader/releases/download/v1.0/XiaoYuZhou-DL.exe"
+       "u": "https://github.com/podcatcher962/PodcastBatch-Downloader/releases/download/v1.2/XiaoYuZhou-DL.exe"
       }
      ],
-     "reused": true
+     "reused": false
     }
-   ]
+   ],
+   "reused": false
   },
   {
    "id": "quickconvert",
