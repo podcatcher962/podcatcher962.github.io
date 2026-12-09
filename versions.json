@@ -1,6 +1,6 @@
 {
  "schema": 1,
- "updated": "2026-12-09T20:40:05+08:00",
+ "updated": "2026-12-09T21:15:27+08:00",
  "hub": "https://podcatcher962.github.io/versions.json",
  "doc": "客户端按 builds[].urls 顺序尝试，第一个成功的即用；sha256 用于校验完整性。",
  "mirrors": {
@@ -13,7 +13,7 @@
  "stats": {
   "tools": 42,
   "builds": 93,
-  "bytes": 1633832965
+  "bytes": 1633806807
  },
  "tools": [
   {
@@ -271,8 +271,8 @@
      "file": "XimalayaWatcher.exe",
      "os": "windows",
      "arch": "x64",
-     "size": 43304671,
-     "sha256": "11dbca060cdd7142cd849174272ee97ccef6689717c67be925f51a398cb5e6ff",
+     "size": 43289342,
+     "sha256": "3f281918b7a06eaeb85f5193c000b4fbe77c3401dd86d716ebb3a3bd83269a60",
      "urls": [
       {
        "m": "ghproxy",
@@ -312,8 +312,8 @@
      "file": "XiaoYuZhou-DL.exe",
      "os": "windows",
      "arch": "x64",
-     "size": 52463815,
-     "sha256": "6ccfc1386320341fb91109ac54ef504d9d2856744fca8e12f157e2c0ee2fdf47",
+     "size": 52452986,
+     "sha256": "4bacfcd3cb001dd4aadbc910d099723dd6a8a6c5b5531df4e8bed867a1acff88",
      "urls": [
       {
        "m": "ghproxy",
