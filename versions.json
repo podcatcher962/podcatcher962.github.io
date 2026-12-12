@@ -1,6 +1,6 @@
 {
  "schema": 1,
- "updated": "2026-12-10T21:48:44+08:00",
+ "updated": "2026-12-12T22:29:04+08:00",
  "hub": "https://podcatcher962.github.io/versions.json",
  "doc": "客户端按 builds[].urls 顺序尝试，第一个成功的即用；sha256 用于校验完整性。",
  "mirrors": {
@@ -11,9 +11,9 @@
   "release": "GitHub Release（官方原始）"
  },
  "stats": {
-  "tools": 42,
-  "builds": 93,
-  "bytes": 1633806807
+  "tools": 43,
+  "builds": 94,
+  "bytes": 1646137322
  },
  "tools": [
   {
@@ -2998,6 +2998,47 @@
      ]
     }
    ]
+  },
+  {
+   "id": "heronry",
+   "name": "Heronry",
+   "repo": "lalan-journal/Heronry",
+   "group": "tool",
+   "blurb": "账号主页公开作品归档，单文件免安装",
+   "featured": false,
+   "version": "2.0.0",
+   "tag": "v2.0.0",
+   "released": "2026-12-12",
+   "hub": "https://lalan-journal.github.io/",
+   "builds": [
+    {
+     "file": "Heronry-2.0.0.exe",
+     "os": "windows",
+     "arch": "x64",
+     "size": 12322323,
+     "sha256": "a5f1b12579c2dea36daf7b69d5f7f56316e35f7035f276e935bd18d96a8145bc",
+     "urls": [
+      {
+       "m": "ghproxy",
+       "u": "https://gh-proxy.com/https://github.com/lalan-journal/Heronry/releases/download/v2.0.0/Heronry-2.0.0.exe"
+      },
+      {
+       "m": "ghfast",
+       "u": "https://ghfast.top/https://github.com/lalan-journal/Heronry/releases/download/v2.0.0/Heronry-2.0.0.exe"
+      },
+      {
+       "m": "ghnet",
+       "u": "https://ghproxy.net/https://github.com/lalan-journal/Heronry/releases/download/v2.0.0/Heronry-2.0.0.exe"
+      },
+      {
+       "m": "release",
+       "u": "https://github.com/lalan-journal/Heronry/releases/download/v2.0.0/Heronry-2.0.0.exe"
+      }
+     ],
+     "reused": false
+    }
+   ],
+   "reused": false
   }
  ]
 }
