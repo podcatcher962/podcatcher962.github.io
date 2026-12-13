@@ -3006,34 +3006,34 @@
    "group": "tool",
    "blurb": "抖音、B站与喜马拉雅三用的归档工具，单文件免安装",
    "featured": false,
-   "version": "2.4.2",
-   "tag": "v2.4.2",
+   "version": "2.4.3",
+   "tag": "v2.4.3",
    "released": "2026-12-13",
    "hub": "https://lalan-journal.github.io/",
    "builds": [
       {
-         "file": "Heronry-2.4.2.exe",
+         "file": "Heronry-2.4.3.exe",
          "os": "windows",
          "arch": "x64",
-         "size": 12959934,
-         "sha256": "6915bda2debbafb5d20a774af9a82bb5c8643d198ccf0a90b32675ea1a50c291",
+         "size": 12965930,
+         "sha256": "44d459e3482f31230c0cbe29d2e3e2bea0cb103bcae14e1f5d331c38bf148e2d",
          "urls": [
 
          {
             "m": "ghproxy",
-            "u": "https://gh-proxy.com/https://github.com/lalan-journal/Heronry/releases/download/v2.4.2/Heronry-2.4.2.exe"
+            "u": "https://gh-proxy.com/https://github.com/lalan-journal/Heronry/releases/download/v2.4.3/Heronry-2.4.3.exe"
          },
          {
             "m": "ghfast",
-            "u": "https://ghfast.top/https://github.com/lalan-journal/Heronry/releases/download/v2.4.2/Heronry-2.4.2.exe"
+            "u": "https://ghfast.top/https://github.com/lalan-journal/Heronry/releases/download/v2.4.3/Heronry-2.4.3.exe"
          },
          {
             "m": "ghnet",
-            "u": "https://ghproxy.net/https://github.com/lalan-journal/Heronry/releases/download/v2.4.2/Heronry-2.4.2.exe"
+            "u": "https://ghproxy.net/https://github.com/lalan-journal/Heronry/releases/download/v2.4.3/Heronry-2.4.3.exe"
          },
          {
             "m": "release",
-            "u": "https://github.com/lalan-journal/Heronry/releases/download/v2.4.2/Heronry-2.4.2.exe"
+            "u": "https://github.com/lalan-journal/Heronry/releases/download/v2.4.3/Heronry-2.4.3.exe"
          }
          ],
          "reused": false
