@@ -3015,8 +3015,8 @@
      "file": "Heronry-2.8.0.exe",
      "os": "windows",
      "arch": "x64",
-     "size": 51971846,
-     "sha256": "721180902cfe57913af3e1947ee80a1bebe6022811275f8c2932612cb7cfa251",
+     "size": 51974199,
+     "sha256": "588eddef3f32b142057c19a5aac4303fd8064c88d4392175578e2b19d783255b",
      "urls": [
       {
        "m": "ghproxy",
