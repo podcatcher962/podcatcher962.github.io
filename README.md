@@ -9,7 +9,7 @@
 
 > 藏兰兰全部软件于兰斋 · 捡拾软件世界里的微光，写给愿意慢下来的人
 
-「兰斋丛编」是永远的兰兰的个人软件汇总页——收录作者全部 **43 个软件作品**，含版本号、在线版、EXE 下载与文件大小。收藏此页，即可实时获取所有软件的最新更新。
+「兰斋丛编」是永远的兰兰的个人软件汇总页——收录作者全部 **46 个软件作品**，含版本号、在线版、EXE 下载与文件大小。收藏此页，即可实时获取所有软件的最新更新。
 
 ### 📖 在线链接
 
@@ -19,13 +19,13 @@
 
 | 页面 | 地址 | 内容 |
 |---|---|---|
-| 首页 | `/` | 精选入口、最近更新、全部 44 个工具的卡片与搜索 |
+| 首页 | `/` | 精选入口、最近更新、全部 46 个工具的卡片与搜索 |
 | 关于 | `/about/` | 作者是谁、为什么做、怎么联系、常见问题 |
 | 免责与隐私 | `/disclaimer/` | 使用范围、第三方内容、访问统计、责任限制 |
 | 更新记录 | `/changelog/` | 每个版本改了什么（只记有感知的改动） |
 | 404 | `/404.html` | 品牌化错误页，回首页 / 更新 / 关于 |
 
-### 🗂 收录软件（45 个 · 5 类）
+### 🗂 收录软件（46 个 · 5 类）
 
 #### 🏮 传统文化（13）
 
@@ -51,7 +51,7 @@
 |---|---|---|---|
 | 拾闲 | XianIdle | v0.7 | 下班后的解压盒 · 25 个没有计时器也没有失败的小玩法 · 371 题细说 · 真电台直播猜台 · 故事秘境十种结局 · 中英双语（在线版另有 `/xianidle/?lang=en` 英文入口） |
 
-#### 🧰 效率工具（27）
+#### 🧰 效率工具（28）
 
 | 软件 | 英文名 | 版本 | 用途 |
 |---|---|---|---|
@@ -70,6 +70,7 @@
 | 卷帙 | DeShelf | v1.6.0 | 本地 TXT 整理 · 编码识别 · 广告清洗 · 智能分章 · EPUB 导出 · 简繁去重 · 段落修复 · NAS / 网盘直连（SMB / WebDAV） · 导出按书名作者命名 · 中英双语 |
 | 全文检索 | TxtSeeker | v1.4.0 | TXT 全文搜索定位 · 关键词高亮 · 定位文件夹 · 批量另存 · 搜索历史 / 检索方案 / CSV / 深浅主题 · 中英双语 · 纯本地 |
 | 墨吟 | MoYin Reader | v1.14.42 | 全离线中文 EPUB / TXT / PDF 文字层阅读器 · 排版细节可调（标点挤压 / 孤行控制 / 页脚页码 / 章首字数）· 朗读逐词跟随高亮 · 187 个离线声线按人物换声 · 可导入自己的字体 · 纯本地不上传 · MIT 开源免费（Win / 安卓 / 网页 / 信创 Linux / macOS） |
+| Emendleaf 阅读器 | Emendleaf | v0.3.0 | 轻量辅助阅读器 · 排版舒适（翻页 / 滚动、单双栏、字号行距字体纸张宽度、8 套护眼主题、中英双语） · 人物卡（出现次数 / 别名 / 首见章节 / 出场章节热力格 / 关系原文依据） · 关系图四种布局，实线＝原文明确关系（可点回原句）、虚线＝同场推测 · 故事脉络按章列人物、关系线索与关键句，可导出 Markdown · 正文双击就地改错字、查找替换、人名全书统一、误识别人物合并、自动留原始备份可还原 · 导出 TXT / 修订版 EPUB / 人物关系 MD / 故事脉络 MD · 导入 TXT / EPUB · 单文件 EXE 11.9 MB / 单文件 HTML 187 KB · 本版不发起任何网络请求 · MIT（保留署名） |
 | 批量重命名 | BatchRename | v1.0 | 文件批量重命名 |
 | 瘦音 | SlimTone | v1.0 | MP3 / M4A 批量转 64kbps · 整文件夹或单文件 · 纯离线 |
 | 设备诊断修复 | DeviceLens | v0.2.2 | 接在电脑上的任何设备 · 设备 / 磁盘 / 卷 / 盘符四层逐层判因 · CPU / 内存 / 显卡 / 温度读数 · 两件安全修复先留底、可撤销 · 中英双语 · 纯本地 |
@@ -148,7 +149,7 @@
 
 **https://podcatcher962.github.io/**
 
-### 🗂 Apps Indexed (45 · 5 categories)
+### 🗂 Apps Indexed (46 · 5 categories)
 
 #### 🏮 Traditional Culture (13)
 
@@ -174,7 +175,7 @@
 |---|---|---|---|
 | XianIdle | 拾闲 | v0.7 | A decompression box — 25 little games with no timer and no way to lose, 371 three-paragraph Deep Reads, live radio guessing, a 34-node story with 10 endings, bilingual (English entry: `/xianidle/?lang=en`) |
 
-#### 🧰 Productivity Tools (27)
+#### 🧰 Productivity Tools (28)
 
 | App | Name | Ver | Description |
 |---|---|---|---|
@@ -193,6 +194,7 @@
 | DeShelf | 卷帙 | v1.6.0 | Local TXT organizer — encoding detect, ad cleanup, smart chapter split, EPUB export, script dedupe, paragraph repair, NAS / WebDAV sources, filename templates, bilingual |
 | TxtSeeker | 全文检索 | v1.4.0 | TXT full-text search & locate — keyword highlight, reveal folder, batch save, search history, schemes, CSV, themes, bilingual, fully local |
 | MoYin Reader | 墨吟 | v1.14.42 | Offline Chinese EPUB / TXT / PDF-text-layer reader — typographic fine-tuning (punctuation spacing, widow control, page & chapter footer), word-by-word highlight while listening, import your own typefaces, 187 on-device voices cast per character, paged or scrolling mode, traditional/simplified, highlights, notes & export, fully local; MIT, free (Windows / Android / web / Linux / macOS) |
+| Emendleaf | Emendleaf 阅读器 | v0.3.0 | Lightweight reading companion — comfortable typesetting (paged or scrolling, one or two columns, size, line-height, font, paper width; 8 eye-care themes; Chinese/English UI and docs) · character cards (appearances, aliases, first chapter, chapter heat grid, source-backed relations) · four relation-map layouts, solid lines are explicit relations that link back to the sentence, dotted lines are same-scene guesses · chapter-by-chapter story outline with cast, relation clues and key lines, exportable as Markdown · double-click a paragraph to fix typos in place, find & replace, unify a name across the book, merge a misread character, automatic backup of the original you can restore · export TXT / revised EPUB / character-map MD / story-outline MD · imports TXT / EPUB · single EXE 11.9 MB / single HTML 187 KB · no network requests · MIT (keep attribution) |
 | BatchRename | 批量重命名 | v1.0 | Batch file renamer |
 | SlimTone | 瘦音 | v1.0 | Batch-convert MP3 & M4A to 64 kbps — folder or file, fully offline |
 | DeviceLens | 设备诊断修复 | v0.2.2 | Any device on the PC — traces device → disk → volume → drive letter to name the broken layer, plus hardware readouts; two safe repairs, logged and reversible; bilingual, fully local |
