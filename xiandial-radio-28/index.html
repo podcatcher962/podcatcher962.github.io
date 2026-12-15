@@ -1,0 +1,107 @@
+<!DOCTYPE html>
+<html lang="zh-CN" data-theme="light" data-ui="zh">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>拾声 2.8″ 硬件版固件 · 语音控制桌面机｜兰斋丛编</title>
+<meta name="description" content="2.8 寸横屏 ESP32-S3 桌面电台固件 v2.8.0：13 栏目 42 地区网络电台、TF 卡本地音频续播、语音控制（Hi，喵喵）、睡眠定时与频谱。">
+<meta name="theme-color" content="#f2e6cd">
+<link rel="canonical" href="https://podcatcher962.github.io/xiandial-radio-28/">
+<meta property="og:type" content="website">
+<meta property="og:title" content="拾声 2.8″ 硬件版固件 · 语音控制桌面机">
+<meta property="og:description" content="ESP32-S3 + 2.8 英寸横屏 320×240；网络电台、TF 卡本地续播、语音控制。">
+<meta property="og:url" content="https://podcatcher962.github.io/xiandial-radio-28/">
+<link rel="apple-touch-icon" href="/icon-192.png">
+<link rel="stylesheet" href="/assets/site.css?v=20261122b">
+<script src="/assets/site.js?v=20261122b" defer></script>
+</head>
+<body>
+
+<div class="nav">
+  <a class="brand" href="/">兰斋丛编</a>
+  <a href="/">全部工具</a>
+  <a href="/changelog/">更新</a>
+  <a href="/about/">关于</a>
+  <span class="tools">
+    <button id="btnTheme" onclick="toggleTheme()" title="主题 / Theme">🌙</button>
+  </span>
+</div>
+
+<div class="wrap">
+<div class="doc">
+
+  <div class="kicker">XIANDIAL · 2.8″ HARDWARE BUILD</div>
+  <h1>案头那台 2.8 寸，会听话的电台</h1>
+  <div class="lead">2.8 英寸 IPS 横屏（320×240）的 ESP32-S3 桌面网络收音机固件：13 栏目 / 42 地区的网络电台直播 + TF 卡本地音频（带续播）+ 语音控制；收藏、历史、睡眠定时、实时频谱都在里面。与拾声集同源，同一套显示 / 触摸 / 字库 / 音频 / 电源服务层。</div>
+
+  <div class="actions">
+    <a class="btn solid" href="/dl/?u=https://github.com/podcatcher962/xiandial-radio-28/releases/download/v2.8.0/XianDial-Radio28-v2.8.0-merged.bin">下载固件 · 13.1 MB</a>
+    <a class="btn" href="https://github.com/podcatcher962/xiandial-radio-28" target="_blank" rel="noopener">源码与历史版本</a>
+  </div>
+  <p class="fn">合并镜像（<code>XianDial-Radio28-v2.8.0-merged.bin</code>），烧录地址 <b>0x0</b>。适配 LCDWiki ES3C28P（ESP32-S3 + 2.8 英寸 IPS 320×240 ILI9341V + FT6336G）。</p>
+
+  <div class="warn">
+    <b>刷固件会覆盖芯片原有程序。</b>分区表无 OTA（app 7 MB + 模型分区 6 MB），升级需重新烧录。刷之前先看 Release 里附带的 <code>FLASHING.md</code>。
+  </div>
+
+  <h2>能做什么</h2>
+  <ul class="tips">
+    <li><b>网络电台直播</b>：明文 HTTP、HTTPS 直连、HLS（<code>.m3u8</code>）三种源；按 13 栏目 / 42 地区筛选。</li>
+    <li><b>TF 卡本地音频</b>：mp3 播放，<b>带续播</b>（下次开机从上次听到的位置继续）。</li>
+    <li><b>语音控制</b>：唤醒词「<b>Hi，喵喵</b>」+ 36 条命令词——栏目点播、切台、音量、播放控制、关机。</li>
+    <li><b>收藏 / 历史</b>：收藏电台、最近播放，都可在界面上删。</li>
+    <li><b>播放模式</b>：连播 / 单曲 / 随机，三颗独立键；另有倍速。</li>
+    <li><b>手势</b>：播放页滑动切台、上下滑音量。</li>
+    <li><b>配网</b>：手机连设备热点 → 打开 <code>192.168.4.1</code> → 填 WiFi 密码。</li>
+    <li><b>其他</b>：实时频谱、睡眠定时（渐弱）、音量 / 亮度按键（步进 10）、电量显示、deep sleep 关机。</li>
+  </ul>
+
+  <h2>语音能做什么、不能做什么</h2>
+  <ul class="tips">
+    <li><b>能做</b>：播放新闻 / 交通 / 音乐 / 文艺 / 说书 / 戏曲 / 怀旧 / 教育 / 宗教 / 境外；下一台 / 上一台；声音大一点 / 小一点 / 静音；播放 / 暂停 / 停止 / 再听一次；收藏 / 取消收藏 / 关机。</li>
+    <li><b>不能做</b>：说具体台名。ESP-SR MultiNet 是<b>命令词识别</b>，不是通用语音识别——要听某个台，说它所属的<b>栏目</b>。</li>
+    <li><b>语音与播放互斥</b>：麦克风与喇叭共用一组 I2S，固件是「空闲才听」——不播放时自动开麦，一起播就让路，停播再恢复。</li>
+  </ul>
+
+  <h2>台源自己带</h2>
+  <ul class="tips">
+    <li>发布版内置台单 <b>0 条</b>——台单是索引，不随固件分发；你自己的电台由你推给自己的机器。</li>
+    <li>准备 <code>stations.tsv</code>：四列 TAB 分隔（台名 / 栏目 / 地区 / URL），UTF-8 无 BOM、LF 换行、最多 2000 行。</li>
+    <li>栏目必须落在 13 个标准名里：新闻综合、交通台、音乐、文艺、说书、戏曲、怀旧老歌、网络台、教育台、电视伴音、综合、宗教、境外新闻。</li>
+    <li>地区必须落在 42 个标准名里（31 个国内省级 + 中国台湾 / 中国香港 / 中国澳门 + 其他华语 / 北美 / 欧洲 / 日韩 / 新马 / 东南亚 / 大洋洲 / 海外中文），或填 <code>全国</code>。</li>
+    <li>放到 TF 卡根目录 <code>/sdcard/stations.tsv</code>，插卡开机即读；可用 <code>tools/_sd_push.py</code> 串口推卡，或直接读卡器拷贝；串口 <code>st_reload</code> 热重载。</li>
+  </ul>
+
+  <h2>硬件规格</h2>
+  <ul class="tips">
+    <li><b>板子</b>：LCDWiki ES3C28P（ESP32-S3，512 KB SRAM / 8 MB PSRAM / 16 MB flash）。</li>
+    <li><b>屏</b>：2.8 英寸 IPS TFT，320×240，ILI9341V，4-line SPI；触摸 FT6336G（I²C）。</li>
+    <li><b>音频</b>：ES8311 codec → FM8002E 功放；电池电压 ADC 取样在 <b>IO9</b>（不是 IO8，别照抄 3.5 寸板）。</li>
+    <li><b>存储</b>：板载 TF 卡座（SDIO 四线）；框架 ESP-IDF 6.1 + LVGL 9。</li>
+  </ul>
+
+  <h2>常被问到的事</h2>
+  <ul class="tips">
+    <li><b>2.8 寸的固件能刷到 3.5 寸板上吗？</b>不能。两块板的引脚含义、分辨率都不同，不能跨板照抄。</li>
+    <li><b>烧录文件有哪些？</b>Release 里有合并镜像（推荐刷 <code>0x0</code>），也有 app / bootloader / 分区表 / model 分段文件与 <code>XianForge.html</code> 台源制作器。</li>
+    <li><b>台名显示成方块怎么办？</b>台名字库按实际用字烘制；自己台单里的生僻字需要重烘字库。</li>
+  </ul>
+
+  <h2>源码与历史版本</h2>
+  <p class="fn">
+    <a href="https://github.com/podcatcher962/xiandial-radio-28" target="_blank" rel="noopener">github.com/podcatcher962/xiandial-radio-28</a>
+  </p>
+
+  <p class="fn" style="margin-top:30px">
+    不对？<a href="/">回首页</a> 看别的工具，或到 <a href="/about/">关于我</a> 里的联系方式说明情况。
+  </p>
+
+</div>
+</div>
+
+<div class="pfoot">
+  <a href="/">兰斋丛编</a> · <a href="/disclaimer/">免责与隐私</a> · <a href="/about/">关于我</a>
+</div>
+
+</body>
+</html>

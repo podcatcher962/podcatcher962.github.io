@@ -1,0 +1,118 @@
+<!DOCTYPE html>
+<html lang="zh-CN" data-theme="light" data-ui="zh">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>设备诊断修复 DeviceLens · 先判断在哪一层｜兰斋丛编</title>
+<meta name="description" content="U 盘、内存卡、移动硬盘、串口卡读不出时，按设备/磁盘/卷/盘符四层判因；只读体检，能修的只有分配盘符与启用设备两种、可撤销；单文件 exe，纯本地。">
+<meta name="theme-color" content="#f2e6cd">
+<link rel="canonical" href="https://podcatcher962.github.io/device-lens/">
+<meta property="og:type" content="website">
+<meta property="og:title" content="设备诊断修复 DeviceLens · 先判断在哪一层">
+<meta property="og:description" content="设备 / 磁盘 / 卷 / 盘符四层关联判因，只读体检；两种修复先留底、可撤销。">
+<meta property="og:url" content="https://podcatcher962.github.io/device-lens/">
+<link rel="apple-touch-icon" href="/icon-192.png">
+<link rel="stylesheet" href="/assets/site.css?v=20261122b">
+<script src="/assets/site.js?v=20261122b" defer></script>
+</head>
+<body>
+
+<div class="nav">
+  <a class="brand" href="/">兰斋丛编</a>
+  <a href="/">全部工具</a>
+  <a href="/changelog/">更新</a>
+  <a href="/about/">关于</a>
+  <span class="tools">
+    <button id="btnTheme" onclick="toggleTheme()" title="主题 / Theme">🌙</button>
+  </span>
+</div>
+
+<div class="wrap">
+<div class="doc">
+
+  <div class="kicker">DEVICELENS · WINDOWS</div>
+  <h1>先看清它断在哪一层，再决定动不动手</h1>
+  <div class="lead">U 盘、内存卡、移动硬盘、串口卡——任何接在电脑上的设备。按「设备 → 磁盘 → 分区 → 卷 → 盘符」逐层判因，每行给你一句人话结论：是什么问题、能不能修、现在最该做什么。体检全程只读；真能修的只有两种，动手前留底、可还原。</div>
+
+  <div class="actions">
+    <a class="btn solid" href="/dl/?u=https://github.com/podcatcher962/device-lens/releases/download/v0.2.2/DeviceLens.exe">下载 exe · 276 KB</a>
+    <a class="btn" href="https://github.com/podcatcher962/device-lens" target="_blank" rel="noopener">源码与历史版本</a>
+  </div>
+  <p class="fn">Windows 7 / 10 / 11，32 位与 64 位通用；便携免安装，不写系统、不联网、无遥测。</p>
+
+  <div class="warn">
+    <b>在微信 / QQ 里点下载没反应，是这两个 App 自己拦的。</b>
+    点右上角 <b>「···」→ 在浏览器打开</b>，再点下载。
+  </div>
+
+  <h2>它解决什么问题</h2>
+  <ul class="tips">
+    <li>绝大多数「我的盘坏了」，断的是中间那几环，不是设备真坏了：分区好好的只是<b>没分配盘符</b>、系统认出了硬件但<b>没有匹配驱动</b>、设备<b>被禁用</b>、枚举卡住。</li>
+    <li>这几种软件层零风险就能解决。真正坏了的（磁头、颗粒磨穿、主控掉固件），再怎么重装驱动也没用——那时候该做的是<b>别的决定</b>，而不是继续试。</li>
+    <li>本工具抢的，就是「送修、送数据恢复之前」那一段。</li>
+  </ul>
+
+  <h2>按层判定，不按功能罗列</h2>
+  <ul class="tips">
+    <li><b>E2 枚举</b>：Windows 完全看不到这台设备 → 重新扫描，多数能救。</li>
+    <li><b>E3 匹配</b>：设备看到了，但没有匹配的驱动（代码 28）→ 装对驱动就好，硬件是好的。</li>
+    <li><b>E4 加载</b>：驱动装上了但启动不了（10 / 12 / 31 / 52）→ 换驱动版本，通常能解。</li>
+    <li><b>E5 功能</b>：驱动正常，那就该怀疑设备本身了 → 软件到头了，去看线 / 口 / 供电。</li>
+    <li><b>L1 卷</b>：分区是好的，只是没有盘符 → 分配盘符，不动数据。</li>
+    <li><b>L2 分区表</b>：没有分区，系统让你「初始化磁盘」→ <b>先别初始化</b>，先备份。</li>
+    <li><b>L3 文件系统</b>：分区在，但读不出来（RAW）→ 备份后重建，绝不代你格式化。</li>
+    <li><b>HW 硬件读数</b>：CPU / 内存 / 显卡 / 主板 / 温度 → 只读，给出结论与建议。</li>
+  </ul>
+
+  <h2>能做什么（v0.2.2）</h2>
+  <ul class="tips">
+    <li><b>只读体检</b>：设备 / 磁盘 / 卷 / 盘符四层关联，一眼看出断在哪。</li>
+    <li><b>修复只做两种、都可撤销</b>：给丢了盘符的数据分区分配盘符；把被禁用的设备重新启用。动手前先把原样写进留底文件，菜单「撤销上一次修复」原样还原，修复记录在 <code>%APPDATA%\DeviceLens\fix\log.txt</code>。</li>
+    <li><b>四视图清单</b>：重点 / 全部设备 / 只看问题 / 硬件。</li>
+    <li><b>硬件读数</b>：CPU 频率 · 核心 · 负载、内存条与插槽、显卡驱动版本与出厂日期、主板与 BIOS、硬盘健康状态、温度区、风扇转速——并指出具体问题（CPU 被降频、内存没跑满频、显卡驱动多少年没更新、BIOS 多旧）。</li>
+    <li><b>分区身份判定</b>：EFI 启动分区 / MSR 保留分区 / 扩展分区容器本来就不该有盘符，不会误报。</li>
+    <li><b>22 个设备错误码翻译成人话</b>：代码 10 不是「坏了」，代码 28 不是「驱动丢了」，代码 52 先看系统时间。</li>
+    <li><b>盘符占用看板 A–Z</b>：一眼看出「为什么 D 盘用不了」。</li>
+    <li><b>历史设备清单</b>：以前插过、现在没插的设备记录。</li>
+    <li><b>重新识别</b>：等同于设备管理器的「扫描检测硬件改动」，零写入。</li>
+    <li><b>导出诊断报告</b>：六段式（含硬件读数），可直接发给别人求助。</li>
+    <li><b>中英双语</b>；快捷键 <code>F5</code> 全面体检、<code>F9</code> 重新识别。</li>
+  </ul>
+
+  <h2>它永远不会做的事</h2>
+  <ul class="tips">
+    <li>格式化磁盘；新建或删除分区 / 初始化磁盘；恢复数据；刷固件、用量产工具「修」U 盘；安装从下载站抓来的驱动。</li>
+    <li>前四件，是把「小毛病」变成「全没了」的四条路；最后一件，是把小毛病变成蓝屏的最快方式。</li>
+  </ul>
+
+  <h2>两个必须说清的事实</h2>
+  <ul class="tips">
+    <li><b>很多设备读不到 SMART</b>：U 盘、内存卡、廉价硬盘盒，绝大多数读不到健康数据——是 USB 桥接芯片不透传 ATA 命令。所以本工具不会给你编一个「健康度 87%」，读不到就说读不到。</li>
+    <li><b>判断是意见，不是判决</b>：专业人员上手检查的结果永远优先于本工具。</li>
+  </ul>
+
+  <h2>常被问到的事</h2>
+  <ul class="tips">
+    <li><b>要管理员权限吗？</b>体检不需要；只有「重新识别」和两种修复需要，界面会问，可一键提权重开。</li>
+    <li><b>和 USB / 串口一键修复什么关系？</b>是姊妹工具、彼此独立的程序，必须放在各自的文件夹里；COM 端口号的事请用那款。</li>
+    <li><b>要装什么运行库吗？</b>不装服务、不写系统；依赖系统自带的 PowerShell 与 .NET 4.x（较老的 Win7 若没有 .NET 4.x 需先装）。</li>
+  </ul>
+
+  <h2>源码与历史版本</h2>
+  <p class="fn">
+    <a href="https://github.com/podcatcher962/device-lens" target="_blank" rel="noopener">github.com/podcatcher962/device-lens</a>
+  </p>
+
+  <p class="fn" style="margin-top:30px">
+    不对？<a href="/">回首页</a> 看别的工具，或到 <a href="/about/">关于我</a> 里的联系方式说明情况。
+  </p>
+
+</div>
+</div>
+
+<div class="pfoot">
+  <a href="/">兰斋丛编</a> · <a href="/disclaimer/">免责与隐私</a> · <a href="/about/">关于我</a>
+</div>
+
+</body>
+</html>

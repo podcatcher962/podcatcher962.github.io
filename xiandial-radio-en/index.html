@@ -1,0 +1,102 @@
+<!DOCTYPE html>
+<html lang="zh-CN" data-theme="light" data-ui="zh">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>XianDial English Firmware · 英文版拾声固件｜兰斋丛编</title>
+<meta name="description" content="XianDial 网络收音机固件的英文界面版 v1.51：同一套播放引擎与 3.5 寸触摸屏硬件，English UI 与配网页面，内置台单 0 条。">
+<meta name="theme-color" content="#f2e6cd">
+<link rel="canonical" href="https://podcatcher962.github.io/xiandial-radio-en/">
+<meta property="og:type" content="website">
+<meta property="og:title" content="XianDial English Firmware · 英文界面拾声固件">
+<meta property="og:description" content="Same engine, English interface; zero built-in stations, you bring stations.tsv.">
+<meta property="og:url" content="https://podcatcher962.github.io/xiandial-radio-en/">
+<link rel="apple-touch-icon" href="/icon-192.png">
+<link rel="stylesheet" href="/assets/site.css?v=20261122b">
+<script src="/assets/site.js?v=20261122b" defer></script>
+</head>
+<body>
+
+<div class="nav">
+  <a class="brand" href="/">兰斋丛编</a>
+  <a href="/">全部工具</a>
+  <a href="/changelog/">更新</a>
+  <a href="/about/">关于</a>
+  <span class="tools">
+    <button id="btnTheme" onclick="toggleTheme()" title="主题 / Theme">🌙</button>
+  </span>
+</div>
+
+<div class="wrap">
+<div class="doc">
+
+  <div class="kicker">XIANDIAL · ENGLISH FIRMWARE BUILD</div>
+  <h1>The same radio, in English</h1>
+  <div class="lead">English-interface build of the XianDial ESP32-S3 internet radio firmware. Same playback engine, station import, SD-card handling, favourites, sleep timer and Wi-Fi setup as the Chinese build — only the interface language and its fonts differ. Hardware: 3.5″ IPS 480×320 touchscreen (ST77922 + FT5x06). <b>Zero built-in stations: you bring the stations.</b></div>
+
+  <div class="actions">
+    <a class="btn solid" href="/dl/?u=https://github.com/podcatcher962/xiandial-radio-en/releases/download/v1.51/XianDial-EN-v1.51-merged.bin">Download firmware · 2.8 MB</a>
+    <a class="btn" href="https://github.com/podcatcher962/xiandial-radio-en" target="_blank" rel="noopener">Source &amp; releases</a>
+  </div>
+  <p class="fn">Merged image (<code>XianDial-EN-v1.51-merged.bin</code>), flash at <b>0x0</b>. ESP32-S3 + 3.5″ IPS TFT (480×320, ST77922 + FT5x06) only.</p>
+
+  <div class="warn">
+    <b>Flashing overwrites the program on the chip.</b> There is no OTA partition — every upgrade is a reflash. Read <code>FLASHING.md</code> and <code>SHA256SUMS.md</code> in the release first.
+  </div>
+
+  <h2>What "English build" means here</h2>
+  <ul class="tips">
+    <li><b>English</b>: menus, buttons, labels, error messages, and the Wi-Fi setup web page.</li>
+    <li><b>Still Simplified Chinese</b>: the category / region tokens in <code>stations.tsv</code> — they are parsing keys matched with <code>strcmp</code>, not display text; a separate English display table sits beside them.</li>
+    <li><b>Consequence</b>: <code>XianForge.en.html</code> exports a <code>stations.tsv</code> that works on both the English and Chinese builds, byte for byte.</li>
+  </ul>
+
+  <h2>What it does</h2>
+  <ul class="tips">
+    <li><b>Live internet radio</b>: MP3 / AAC / FLAC / OGG direct streams plus HLS (<code>.m3u8</code>); filter by 13 categories / 42 regions.</li>
+    <li><b>Your own station list</b>: convert your M3U / TXT with <code>XianForge.en.html</code> into <code>stations.tsv</code>, drop it at <code>/sdcard/stations.tsv</code> on the TF card, power on — it loads automatically.</li>
+    <li><b>Favourites &amp; history</b>: save stations from the play page; the favourites bar is empty on first boot (expected).</li>
+    <li><b>Wi-Fi setup</b>: join the <code>XianDial-XXXX</code> hotspot, open <code>192.168.4.1</code>, enter SSID and password.</li>
+    <li><b>Hot reload</b>: send <code>st_reload</code> over serial to re-read the list without rebooting.</li>
+    <li>Chinese-interface build in a separate repo: <a href="/xiandial-radio/">xiandial-radio</a> (same engine, same hardware).</li>
+  </ul>
+
+  <h2>Fonts in this build</h2>
+  <ul class="tips">
+    <li>English UI chrome fonts (12 / 16 / 24 px, ASCII + symbols, 183 KB total).</li>
+    <li>Station-name fonts at 12 / 16 px covering GB2312 level-1 (3,755 chars) so Chinese station names from your <code>stations.tsv</code> render.</li>
+    <li><code>xs_font_cjk12.c</code> (GB2312 full set) as the SD-page and fallback font.</li>
+  </ul>
+
+  <h2>Flashing</h2>
+  <ul class="tips">
+    <li><b>Web</b>: ESP Web Tools → Connect → pick serial port → choose <code>XianDial-EN-v1.51-merged.bin</code> → ESP32-S3, address <code>0x0</code> → Start.</li>
+    <li><b>CLI</b>: <code>esptool.py --chip esp32s3 --port COM3 --baud 460800 write_flash 0x0 XianDial-EN-v1.51-merged.bin</code> (<code>erase_flash</code> first is recommended when switching versions).</li>
+    <li><b>Never flash <code>xiandial-radio-en.bin</code> alone at 0x0</b> — it is the app image and must go at <code>0x10000</code>; bootloader at <code>0x0</code>, partition table at <code>0x8000</code>.</li>
+  </ul>
+
+  <h2>FAQ</h2>
+  <ul class="tips">
+    <li><b>Why zero built-in stations?</b> A station list is an index, not content; the firmware gives the interface, the tool makes the list, the addresses are yours.</li>
+    <li><b>How many of my M3U entries will play?</b> It depends on format support × server reachability × https pass rate. <code>.m3u</code>/<code>.pls</code> nested lists, audiobooks, streams needing a Referer header, and authenticated streams are not supported.</li>
+    <li><b>Where to debug a stream that fails?</b> Use the serial layer test <code>st_net &lt;url&gt;</code> (self-compiled builds) — the log names the failing layer: DNS / TCP / TLS / HTTP / decode.</li>
+  </ul>
+
+  <h2>Source &amp; releases</h2>
+  <p class="fn">
+    <a href="https://github.com/podcatcher962/xiandial-radio-en" target="_blank" rel="noopener">github.com/podcatcher962/xiandial-radio-en</a>
+  </p>
+
+  <p class="fn" style="margin-top:30px">
+    不对？<a href="/">回首页</a> 看别的工具，或到 <a href="/about/">关于我</a> 里的联系方式说明情况。
+  </p>
+
+</div>
+</div>
+
+<div class="pfoot">
+  <a href="/">兰斋丛编</a> · <a href="/disclaimer/">免责与隐私</a> · <a href="/about/">关于我</a>
+</div>
+
+</body>
+</html>

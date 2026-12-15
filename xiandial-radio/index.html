@@ -1,0 +1,111 @@
+<!DOCTYPE html>
+<html lang="zh-CN" data-theme="light" data-ui="zh">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>拾声 XianDial 固件 · ESP32-S3 网络收音机｜兰斋丛编</title>
+<meta name="description" content="ESP32-S3 网络收音机固件 v1.51：3.5 寸触摸屏，支持 MP3/AAC/FLAC/OGG 与 HLS；台源从 TF 卡读入，内置 0 条，合并镜像刷 0x0。">
+<meta name="theme-color" content="#f2e6cd">
+<link rel="canonical" href="https://podcatcher962.github.io/xiandial-radio/">
+<meta property="og:type" content="website">
+<meta property="og:title" content="拾声 XianDial 固件 · ESP32-S3 网络收音机">
+<meta property="og:description" content="ESP32-S3 + 3.5 英寸触摸屏；台源自己带，内置台单 0 条。">
+<meta property="og:url" content="https://podcatcher962.github.io/xiandial-radio/">
+<link rel="apple-touch-icon" href="/icon-192.png">
+<link rel="stylesheet" href="/assets/site.css?v=20261122b">
+<script src="/assets/site.js?v=20261122b" defer></script>
+</head>
+<body>
+
+<div class="nav">
+  <a class="brand" href="/">兰斋丛编</a>
+  <a href="/">全部工具</a>
+  <a href="/changelog/">更新</a>
+  <a href="/about/">关于</a>
+  <span class="tools">
+    <button id="btnTheme" onclick="toggleTheme()" title="主题 / Theme">🌙</button>
+  </span>
+</div>
+
+<div class="wrap">
+<div class="doc">
+
+  <div class="kicker">XIANDIAL · ESP32-S3 FIRMWARE</div>
+  <h1>一台不塞台源的网络收音机</h1>
+  <div class="lead">给 ESP32-S3 + 3.5 英寸 IPS 触摸屏（480×320）用的网络收音机固件：开机、选台、出声——没有账号、没有推荐算法、没有开屏广告。台源由你自己带进来：从 TF 卡读你的 <code>stations.tsv</code>，内置台单 0 条。</div>
+
+  <div class="actions">
+    <a class="btn solid" href="/dl/?u=https://github.com/podcatcher962/xiandial-radio/releases/download/v1.51/XianDial-v1.51-merged.bin">下载固件 · 3.1 MB</a>
+    <a class="btn" href="https://github.com/podcatcher962/xiandial-radio" target="_blank" rel="noopener">源码与历史版本</a>
+  </div>
+  <p class="fn">合并镜像（<code>XianDial-v1.51-merged.bin</code>），烧录地址 <b>0x0</b>。只适配 ESP32-S3 + 3.5 英寸 IPS TFT（ST77922 + FT5x06）。</p>
+
+  <div class="warn">
+    <b>刷固件会覆盖芯片原有程序。</b>分区表里没有 OTA，升级要重新刷一次。刷之前先看 Release 里附带的 <code>FLASHING.md</code> 与 <code>SHA256SUMS.md</code>。
+  </div>
+
+  <h2>硬件要求</h2>
+  <ul class="tips">
+    <li><b>主控</b>：ESP32-S3（512 KB SRAM / 8 MB PSRAM / 16 MB flash）。</li>
+    <li><b>屏幕</b>：3.5 英寸 IPS TFT，480×320，ST77922，SPI。</li>
+    <li><b>触摸</b>：FT5x06 电容触摸（I²C，5 点）。</li>
+    <li><b>音频</b>：I2S DAC → 功放，单声道喇叭 4Ω 3W；网络 2.4 GHz WiFi。</li>
+    <li><b>存储</b>：板载 TF 卡座（SDIO）。</li>
+    <li><b>注意</b>：这份固件只在作者这套硬件上验证过，换屏 / 换触摸 / 换音频通路都要改代码；板载 Type-C 被 Serial-JTAG 占用，当不了 USB 主机。</li>
+  </ul>
+
+  <h2>能做什么</h2>
+  <ul class="tips">
+    <li><b>网络电台直播</b>：MP3 / AAC / FLAC / OGG 直连，以及 HLS（<code>.m3u8</code>）直播；按 13 栏目 / 42 地区筛选。</li>
+    <li><b>台源自己带</b>：用 <code>XianForge.html</code> 把你的 M3U / TXT 转成 <code>stations.tsv</code>，放到 TF 卡根目录（<code>/sdcard/stations.tsv</code>）；插卡开机自动读。</li>
+    <li><b>收藏 / 历史</b>：播放页按收藏键存台；收藏栏第一次开机是空的（台单是空的，预期如此）。</li>
+    <li><b>配网</b>：手机连设备热点 <code>XianDial-XXXX</code> → 浏览器打开 <code>192.168.4.1</code> → 填 WiFi 名称密码。</li>
+    <li><b>热重载</b>：卡插着也能改——串口发 <code>st_reload</code> 让它重读，不用重启。</li>
+    <li><b>中文界面</b>；英文界面固件在另一个仓库 <a href="/xiandial-radio-en/">xiandial-radio-en</a>（同引擎、同硬件）。</li>
+  </ul>
+
+  <h2>v1.51 修了什么</h2>
+  <ul class="tips">
+    <li><b>https 台修好了</b>：把 mbedTLS 单连接缓冲 16 KB → 4 KB 并开启动态分配，解决内部 RAM 最大连续块不够 TLS 用的问题；修后 https 通过率接近 100%。</li>
+    <li><b>v1.50 及更早</b>：https 台基本全挂，只能听 http 台——这一条已修，你拿到的是修好的版本。</li>
+  </ul>
+
+  <h2>怎么刷（合并镜像最省事）</h2>
+  <ul class="tips">
+    <li><b>网页烧录</b>：打开 ESP Web Tools → <code>Connect</code> → 选串口 → 选 <code>XianDial-v1.51-merged.bin</code> → 芯片选 <b>ESP32-S3</b>，地址 <code>0x0</code> → <code>Start</code>。</li>
+    <li><b>命令行</b>：<code>esptool.py --chip esp32s3 --port COM3 --baud 460800 write_flash 0x0 XianDial-v1.51-merged.bin</code>（换版本前建议先 <code>erase_flash</code>）。</li>
+    <li><b>别踩的坑</b>：不要把 <code>xiandial-radio.bin</code> 单独刷到 <code>0x0</code>——它只是应用本体，地址必须是 <code>0x10000</code>（引导程序 <code>0x0</code>、分区表 <code>0x8000</code>）。合并镜像才刷 <code>0x0</code>。</li>
+  </ul>
+
+  <h2>刷完之后</h2>
+  <ul class="tips">
+    <li>屏幕出现配网提示 → 手机连热点 → <code>192.168.4.1</code> 填 WiFi。</li>
+    <li>把 <code>stations.tsv</code>（UTF-8 无 BOM、LF 换行、TAB 四列：台名 / 栏目 / 地区 / URL，最多 2000 行）放 TF 卡根目录，插卡开机即读。</li>
+    <li>没有卡、卡读不出或格式不对都不会白屏，机器保持「0 台」并提示导入。</li>
+  </ul>
+
+  <h2>常被问到的事</h2>
+  <ul class="tips">
+    <li><b>为什么内置 0 条台？</b>台单不是内容，是一份索引；随固件分发等于替别人广播。所以固件给接口，工具造台源，地址归你。</li>
+    <li><b>我的 M3U 能播多少？</b>取决于格式支持率 × 服务器可达率 × https 通过率。不认 <code>.m3u</code>/<code>.pls</code> 列表、有声书、需要 Referer 头的、鉴权的、非标准封装的源。</li>
+    <li><b>播不了怎么定位？</b>用串口分层测（自编译版有 <code>st_net &lt;url&gt;</code>），日志会告诉卡在 DNS / TCP / TLS / HTTP / 解码哪一层。</li>
+  </ul>
+
+  <h2>源码与历史版本</h2>
+  <p class="fn">
+    <a href="https://github.com/podcatcher962/xiandial-radio" target="_blank" rel="noopener">github.com/podcatcher962/xiandial-radio</a>
+  </p>
+
+  <p class="fn" style="margin-top:30px">
+    不对？<a href="/">回首页</a> 看别的工具，或到 <a href="/about/">关于我</a> 里的联系方式说明情况。
+  </p>
+
+</div>
+</div>
+
+<div class="pfoot">
+  <a href="/">兰斋丛编</a> · <a href="/disclaimer/">免责与隐私</a> · <a href="/about/">关于我</a>
+</div>
+
+</body>
+</html>

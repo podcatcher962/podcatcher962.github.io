@@ -1,0 +1,99 @@
+<!DOCTYPE html>
+<html lang="zh-CN" data-theme="light" data-ui="zh">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>瘦音 SlimTone · MP3 / M4A 批量转 64k｜兰斋丛编</title>
+<meta name="description" content="把 MP3 / M4A 批量转成 64 kbps MP3（32~192k 可选）的桌面工具：拖入文件夹、保留标签封面、默认不动源文件，单文件 exe 纯离线。">
+<meta name="theme-color" content="#f2e6cd">
+<link rel="canonical" href="https://podcatcher962.github.io/slimtone/">
+<meta property="og:type" content="website">
+<meta property="og:title" content="瘦音 SlimTone · MP3 / M4A 批量转 64k">
+<meta property="og:description" content="批量压瘦音频：32~192 kbps 可选，保留标题、歌手、专辑与封面，默认不动源文件。">
+<meta property="og:url" content="https://podcatcher962.github.io/slimtone/">
+<link rel="apple-touch-icon" href="/icon-192.png">
+<link rel="stylesheet" href="/assets/site.css?v=20261122b">
+<script src="/assets/site.js?v=20261122b" defer></script>
+</head>
+<body>
+
+<div class="nav">
+  <a class="brand" href="/">兰斋丛编</a>
+  <a href="/">全部工具</a>
+  <a href="/changelog/">更新</a>
+  <a href="/about/">关于</a>
+  <span class="tools">
+    <button id="btnTheme" onclick="toggleTheme()" title="主题 / Theme">🌙</button>
+  </span>
+</div>
+
+<div class="wrap">
+<div class="doc">
+
+  <div class="kicker">SLIMTONE · WINDOWS</div>
+  <h1>一堆音频，统一压瘦</h1>
+  <div class="lead">把 MP3 / M4A 批量转成 64 kbps MP3（码率 32~192k 可选）：拖进文件或文件夹就排队，保留标题、歌手、专辑和封面，原文件默认一个都不动；纯离线，单文件 exe。</div>
+
+  <div class="actions">
+    <a class="btn solid" href="/dl/?u=https://github.com/podcatcher962/SlimTone/releases/download/v1.0/SlimTone.exe">下载 exe · 39.6 MB</a>
+    <a class="btn" href="https://github.com/podcatcher962/SlimTone" target="_blank" rel="noopener">源码与历史版本</a>
+  </div>
+  <p class="fn">Windows 单文件 exe，无需装 Python，也无需另装 ffmpeg。</p>
+
+  <div class="warn">
+    <b>在微信 / QQ 里点下载没反应，是这两个 App 自己拦的。</b>
+    点右上角 <b>「···」→ 在浏览器打开</b>，再点下载。
+  </div>
+
+  <h2>能做什么</h2>
+  <ul class="tips">
+    <li><b>加入方式</b>：加入文件（可多选）、加入文件夹（递归扫子目录）、把文件或文件夹<b>拖进列表</b>、双击行定位文件。</li>
+    <li><b>目标码率</b>：32 / 48 / <b>64</b> / 96 / 128 / 160 / 192 kbps（CBR，libmp3lame）。</li>
+    <li><b>音频处理</b>：声道保持原样 / 单声道 / 立体声；采样率保持原样 / 22050 / 32000 / 44100 / 48000。</li>
+    <li><b>输出位置</b>：与源文件同目录（默认）或自定义输出目录；可保留子目录结构。</li>
+    <li><b>同名策略</b>：自动改名（加 <code>_64k</code>，默认）／跳过已转换过的／覆盖（走临时文件，安全）。</li>
+    <li><b>保留标签</b>：标题 / 歌手 / 专辑 / 封面（MP3 的 ID3 直搬，M4A 的 iTunes 原子映射成 ID3）。</li>
+    <li><b>批量控制</b>：并发数 1~8、实时单行进度%、总进度条、可随时「停止」。</li>
+    <li><b>安全</b>：转换中先写 <code>.slimtone.part</code> 再原子替换，失败或取消不留残片；<b>源文件默认不删</b>。</li>
+    <li><b>可选危险项</b>：转换成功后把源文件移入回收站——默认关闭，开启需二次确认。</li>
+    <li>菜单栏齐全（文件 / 设置 / 帮助：使用说明、免责声明、关于）、日志区、设置自动记忆。</li>
+  </ul>
+
+  <h2>支持的格式</h2>
+  <ul class="tips">
+    <li>主用 <b>MP3 / M4A</b>。顺带能吃：M4B、AAC、MP4、M4V、MOV、WAV、FLAC、OGG、OGA、OPUS、WMA、AIF/AIFF、APE、MKA、AMR、3GP、WV。</li>
+    <li>输出统一为 <code>.mp3</code>；多声道源会自动下混成立体声。</li>
+  </ul>
+
+  <h2>体积与音质</h2>
+  <ul class="tips">
+    <li>输出体积 ≈ 原体积 × (目标码率 ÷ 原码率)。320k 的 MP3 降到 64k 约为 <b>1/5</b>。</li>
+    <li>重新编码是<b>有损</b>的：64k 对人声播客 / 有声书足够，音乐细节会有损失。重要原始文件请先备份。</li>
+  </ul>
+
+  <h2>常被问到的事</h2>
+  <ul class="tips">
+    <li><b>原文件会被改坏吗？</b>默认不删不改；唯一会动源文件的是手动勾选「删除源文件」并二次确认，而且进的是回收站。</li>
+    <li><b>要另装 ffmpeg 吗？</b>不用，解码 / 编码都打包在 exe 里（PyAV 自带 FFmpeg）。</li>
+    <li><b>能直接拖整个文件夹进去吗？</b>能，子目录也会扫。</li>
+    <li><b>断点 / 失败会留半截文件吗？</b>不会，先写 <code>.part</code> 再原子替换。</li>
+  </ul>
+
+  <h2>源码与历史版本</h2>
+  <p class="fn">
+    <a href="https://github.com/podcatcher962/SlimTone" target="_blank" rel="noopener">github.com/podcatcher962/SlimTone</a>
+  </p>
+
+  <p class="fn" style="margin-top:30px">
+    不对？<a href="/">回首页</a> 看别的工具，或到 <a href="/about/">关于我</a> 里的联系方式说明情况。
+  </p>
+
+</div>
+</div>
+
+<div class="pfoot">
+  <a href="/">兰斋丛编</a> · <a href="/disclaimer/">免责与隐私</a> · <a href="/about/">关于我</a>
+</div>
+
+</body>
+</html>

@@ -1,0 +1,110 @@
+<!DOCTYPE html>
+<html lang="zh-CN" data-theme="light" data-ui="zh">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>拾声集 XianDial Suite 固件 · 四合一桌面机｜兰斋丛编</title>
+<meta name="description" content="3.5 寸竖屏 ESP32-S3 固件 v1.55：网络电台、观音灵签 100 签、天气时钟、股票行情（涨红跌绿）四合一；台单 0 条，合并镜像刷 0x0。">
+<meta name="theme-color" content="#f2e6cd">
+<link rel="canonical" href="https://podcatcher962.github.io/xiandial-suite/">
+<meta property="og:type" content="website">
+<meta property="og:title" content="拾声集 XianDial Suite 固件 · 四合一桌面机">
+<meta property="og:description" content="网络电台、观音灵签、天气时钟、股票行情——一个 ESP32-S3 竖屏固件装四样。">
+<meta property="og:url" content="https://podcatcher962.github.io/xiandial-suite/">
+<link rel="apple-touch-icon" href="/icon-192.png">
+<link rel="stylesheet" href="/assets/site.css?v=20261122b">
+<script src="/assets/site.js?v=20261122b" defer></script>
+</head>
+<body>
+
+<div class="nav">
+  <a class="brand" href="/">兰斋丛编</a>
+  <a href="/">全部工具</a>
+  <a href="/changelog/">更新</a>
+  <a href="/about/">关于</a>
+  <span class="tools">
+    <button id="btnTheme" onclick="toggleTheme()" title="主题 / Theme">🌙</button>
+  </span>
+</div>
+
+<div class="wrap">
+<div class="doc">
+
+  <div class="kicker">XIANDIAL SUITE · ESP32-S3 FIRMWARE</div>
+  <h1>一个固件，四样摆案头</h1>
+  <div class="lead">3.5 英寸竖屏（320×480）的 ESP32-S3 桌面机固件：首页 2×2 宫格，一个固件里装着四样东西——拾声电台、观音灵签、天气时钟、股票行情。与拾声 XianDial 同源：同一套显示、触摸、字库、音频、电源，只换界面层与数据层。</div>
+
+  <div class="actions">
+    <a class="btn solid" href="/dl/?u=https://github.com/podcatcher962/xiandial-suite/releases/download/v1.55/XianDial-Suite-v1.55-merged.bin">下载固件 · 5.4 MB</a>
+    <a class="btn" href="https://github.com/podcatcher962/xiandial-suite" target="_blank" rel="noopener">源码与历史版本</a>
+  </div>
+  <p class="fn">合并镜像（<code>XianDial-Suite-v1.55-merged.bin</code>），烧录地址 <b>0x0</b>。适配 ESP32-S3 + 3.5 英寸 IPS 竖屏（320×480，ST77922，QSPI，FT6336G 触摸）。</p>
+
+  <div class="warn">
+    <b>刷固件会覆盖芯片原有程序。</b>分区表无 OTA（app 分区 7 MB），升级需重新烧录。刷之前先看 Release 里附带的 <code>FLASHING.md</code>。
+  </div>
+
+  <h2>四个产品</h2>
+  <ul class="tips">
+    <li><b>拾声电台</b>：网络电台直播（按 13 栏目 / 42 地区分类筛选）+ SD 卡本地音频播放，带实时频谱。</li>
+    <li><b>观音灵签</b>：传统观音灵签 100 签——默念《心经》→ 选所求之事 → 摇签 → 揭晓签诗（竖排）→ 五层解签；签诗可朗读。吉凶分布按古本：上签 22 / 中签 60 / 下签 18。</li>
+    <li><b>天气时钟</b>：实时天气 + 72 px 大时钟、日期、湿度 / 空气 / PM2.5、未来三天预报；可语音播报。</li>
+    <li><b>股票行情</b>：自选股实时涨跌（<b>涨红跌绿</b>，国内规矩）+ 当日分时 + 日 K 线（含 MA5/10/20）。</li>
+  </ul>
+
+  <h2>台源自己带</h2>
+  <ul class="tips">
+    <li>发布版内置台单 <b>0 条</b>——台单是索引，不随固件分发；你自己的电台由你推给自己的机器。</li>
+    <li>准备 <code>stations.tsv</code>：四列 TAB 分隔（台名 / 栏目 / 地区 / URL），UTF-8 无 BOM、LF 换行、最多 2000 行；栏目与地区落在 13 个栏目 / 42 个地区标准名里，或填 <code>全国</code>。</li>
+    <li>放到 SD 卡 <code>/sdcard/stations.tsv</code>，用 <code>tools/_sd_push.py</code> 串口推卡或读卡器拷贝；串口 <code>st_ls</code> / <code>st_reload</code> 就地验证与热重载。</li>
+    <li>台名里若有生僻字 / 繁体字，需要按你的台单重烘台名字库（仓库脚本 <code>gen_fonts_st.py</code>）。</li>
+  </ul>
+
+  <h2>语音文件（可选，放进 SD 卡）</h2>
+  <ul class="tips">
+    <li><code>/sdcard/lq001.mp3</code> … <code>lq100.mp3</code>：100 签的签诗朗读（单签约 26 秒）。</li>
+    <li><code>/sdcard/ommani.mp3</code>：封面背景音（六字大明咒，循环）。</li>
+    <li><code>/sdcard/va/*.mp3</code>：天气播报的语音原子。</li>
+    <li>没有这些文件不影响开机，只是对应位置不出声。</li>
+  </ul>
+
+  <h2>硬件规格</h2>
+  <ul class="tips">
+    <li><b>主控</b>：ESP32-S3（512 KB SRAM / 8 MB PSRAM / 16 MB flash）。</li>
+    <li><b>屏幕</b>：3.5 英寸 IPS TFT，320×480 竖屏，ST77922，QSPI；触摸 FT6336G（I²C）。</li>
+    <li><b>音频</b>：ES8311 codec → FM8002E 功放，单声道喇叭（PA_EN = IO1，低电平使能）。</li>
+    <li><b>存储 / 电源</b>：板载 TF 卡座（SDIO 四线）；3.7 V 锂电 + LDO，支持 deep sleep 关机（BOOT 键唤醒）。</li>
+  </ul>
+
+  <h2>联网吗？</h2>
+  <ul class="tips">
+    <li>四个产品里只有两个联网，固定出站地址写在源码里、可自行核对：天气 <code>t.weather.itboy.net</code>、股票行情 <code>qt.gtimg.cn</code> 与 <code>money.finance.sina.com.cn</code>（只 GET），以及校时 <code>ntp.aliyun.com</code>。</li>
+    <li>除此之外，唯一会连出去的就是你自己填的电台地址（发布版内置台单 0 条）。</li>
+    <li>本地只存 NVS 配置（音量、背光、静音、WiFi 凭据）与 SD 卡上的台单和音频；没有账号、没有遥测。</li>
+  </ul>
+
+  <h2>常被问到的事</h2>
+  <ul class="tips">
+    <li><b>一个固件能只开电台吗？</b>首页是 2×2 宫格，点哪张卡进哪个产品；每个产品返回后即销毁自己的界面，反复进出不累积内存。</li>
+    <li><b>灵签是网上仿作版吗？</b>不是，吉凶与宫位分布按古本（上签 22 / 中签 60 / 下签 18，十二宫不等长）。</li>
+    <li><b>和拾声 XianDial 固件能互刷吗？</b>不要混刷：两者是不同产品，各自带自己的界面层与分区，请按对应仓库的 <code>FLASHING.md</code> 烧录。</li>
+  </ul>
+
+  <h2>源码与历史版本</h2>
+  <p class="fn">
+    <a href="https://github.com/podcatcher962/xiandial-suite" target="_blank" rel="noopener">github.com/podcatcher962/xiandial-suite</a>
+  </p>
+
+  <p class="fn" style="margin-top:30px">
+    不对？<a href="/">回首页</a> 看别的工具，或到 <a href="/about/">关于我</a> 里的联系方式说明情况。
+  </p>
+
+</div>
+</div>
+
+<div class="pfoot">
+  <a href="/">兰斋丛编</a> · <a href="/disclaimer/">免责与隐私</a> · <a href="/about/">关于我</a>
+</div>
+
+</body>
+</html>
