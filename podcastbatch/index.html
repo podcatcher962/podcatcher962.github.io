@@ -1,0 +1,108 @@
+<!DOCTYPE html>
+<html lang="zh-CN" data-theme="light" data-ui="zh">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>播客批量下载器 · 小宇宙节目成批存本地｜兰斋丛编</title>
+<meta name="description" content="小宇宙播客批量下载器：批量播客、自动取节目列表、已下载自动跳过，内置 ffmpeg 转 MP3，下载队列实时进度；登录令牌只存本机。">
+<meta name="theme-color" content="#f2e6cd">
+<link rel="canonical" href="https://podcatcher962.github.io/podcastbatch/">
+<meta property="og:type" content="website">
+<meta property="og:title" content="播客批量下载器 · 小宇宙节目成批存本地">
+<meta property="og:description" content="批量添加小宇宙播客，自动取节目、只下新增，内置 ffmpeg，单文件 exe。">
+<meta property="og:url" content="https://podcatcher962.github.io/podcastbatch/">
+<link rel="apple-touch-icon" href="/icon-192.png">
+<link rel="stylesheet" href="/assets/site.css?v=20261122b">
+<script src="/assets/site.js?v=20261122b" defer></script>
+</head>
+<body>
+
+<div class="nav">
+  <a class="brand" href="/">兰斋丛编</a>
+  <a href="/">全部工具</a>
+  <a href="/changelog/">更新</a>
+  <a href="/about/">关于</a>
+  <span class="tools">
+    <button id="btnTheme" onclick="toggleTheme()" title="主题 / Theme">🌙</button>
+  </span>
+</div>
+
+<div class="wrap">
+<div class="doc">
+
+  <div class="kicker">PODCASTBATCH · 小宇宙批量下载</div>
+  <h1>小宇宙的节目，成批存下来</h1>
+  <div class="lead">小宇宙播客批量下载器。支持一次添加多个播客、只下新增的节目；exe 双击即用，ffmpeg 打在包里，选 MP3 直接转。需要你自己的登录令牌（小宇宙没有公开 API）。</div>
+
+  <div class="actions">
+    <a class="btn solid" href="/dl/?u=https://github.com/podcatcher962/PodcastBatch-Downloader/releases/download/v1.2/XiaoYuZhou-DL.exe">下载 exe · 50.0 MB</a>
+    <a class="btn" href="https://github.com/podcatcher962/PodcastBatch-Downloader" target="_blank" rel="noopener">源码与历史版本</a>
+  </div>
+  <p class="fn">Windows · 单文件免安装 · 首次运行在 exe 旁边生成 downloads/、settings.json 和记录库，删掉就是全新状态。</p>
+
+  <div class="warn">
+    <b>在微信 / QQ 里点下载没反应，是这两个 App 自己拦的。</b>
+    点右上角 <b>「···」→ 在浏览器打开</b>，再点下载。
+  </div>
+
+  <div class="warn">
+    <b>仅供个人备份与学习研究。</b>下载的音频版权归原平台与原作者；请只保存你有权保留的节目，或通过官方渠道订阅。详见 <a href="/disclaimer/">免责与隐私</a>。
+  </div>
+
+  <h2>能做什么</h2>
+  <ul class="tips">
+    <li><b>批量播客</b>：一次添加多个播客，自动获取节目列表。</li>
+    <li><b>增量检测</b>：只下新增的节目，已下载的自动跳过。</li>
+    <li><b>发现推荐页</b>：内置 47 个精选播客。</li>
+    <li><b>下载队列页</b>：实时百分比进度；多线程并发下载。</li>
+    <li><b>M4A → MP3</b>：ffmpeg 已内嵌在 exe 里，不用另外找 ffmpeg.exe。</li>
+  </ul>
+
+  <h2>先拿到自己的令牌</h2>
+  <ul class="tips">
+    <li>① 运行仓库里的 <code>token_helper.py</code>，尝试从本机已登录的浏览器会话里取令牌；</li>
+    <li>② 或手动：打开网页版 → 开发者工具 → Network → 任一 API 请求 → 复制 Authorization 请求头的值；</li>
+    <li>③ 粘到设置页的 Token 框，点「Token 登录」；</li>
+    <li>④ 左边播客列表添加播客 ID，点名称取节目，勾选 → 下载。</li>
+  </ul>
+
+  <h2>隐私</h2>
+  <ul class="tips">
+    <li><b>令牌只存本机</b> <code>settings.json</code>，不写日志、不上传到任何地方。</li>
+    <li>手机号只在用短信登录时存进本机配置，用来下次换令牌；不显示、不写日志、不发往第三方。</li>
+    <li>下载记录只写本机数据库，卸载或删掉即清空。</li>
+    <li>平时不联网；只有你点「检查更新」时向 GitHub 发一次请求，不带任何标识。没有统计、没有广告、没有第三方 SDK。</li>
+  </ul>
+
+  <h2>v1.2 改了什么</h2>
+  <ul class="tips">
+    <li>修掉双击 run.bat 一闪而过（自动挑带 tkinter 的解释器），并直接提供免安装 exe。</li>
+    <li>exe 内嵌 ffmpeg，选 MP3 不再需要另外放 ffmpeg.exe。</li>
+    <li>首次运行自动建下载目录并生成 settings.json；配置与 ID 清单移出仓库，只留示例模板。</li>
+  </ul>
+
+  <h2>常被问到的事</h2>
+  <ul class="tips">
+    <li><b>为什么还要令牌？</b>小宇宙没有公开 API，需要你登自己的账号拿到访问令牌，工具才能读到你订阅的节目。</li>
+    <li><b>令牌会被上传吗？</b>不会，只存在本机的设置文件里。</li>
+    <li><b>要装 Python 吗？</b>用 exe 不用；从源码跑需要 Python 3.8+。</li>
+  </ul>
+
+  <h2>源码与历史版本</h2>
+  <p class="fn">
+    <a href="https://github.com/podcatcher962/PodcastBatch-Downloader" target="_blank" rel="noopener">github.com/podcatcher962/PodcastBatch-Downloader</a>
+  </p>
+
+  <p class="fn" style="margin-top:30px">
+    不对？<a href="/">回首页</a> 看别的工具，或到 <a href="/about/">关于我</a> 里的联系方式说明情况。
+  </p>
+
+</div>
+</div>
+
+<div class="pfoot">
+  <a href="/">兰斋丛编</a> · <a href="/disclaimer/">免责与隐私</a> · <a href="/about/">关于我</a>
+</div>
+
+</body>
+</html>

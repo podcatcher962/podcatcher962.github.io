@@ -1,0 +1,98 @@
+<!DOCTYPE html>
+<html lang="zh-CN" data-theme="light" data-ui="zh">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Sextant 文件管理器 · 安卓本地文件管理｜兰斋丛编</title>
+<meta name="description" content="安卓本地文件管理器，APK 849 KB：多标签、存储分析、重复文件、回收站、压缩包、SMB/WebDAV/FTP/SFTP，本地功能不联网也能用。">
+<meta name="theme-color" content="#f2e6cd">
+<link rel="canonical" href="https://podcatcher962.github.io/sextant/">
+<meta property="og:type" content="website">
+<meta property="og:title" content="Sextant 文件管理器 · 安卓本地文件管理">
+<meta property="og:description" content="不到 1 MB 的安卓本地文件管理器：多标签、存储分析、重复文件、回收站、压缩包与网络存储。">
+<meta property="og:url" content="https://podcatcher962.github.io/sextant/">
+<link rel="apple-touch-icon" href="/icon-192.png">
+<link rel="stylesheet" href="/assets/site.css?v=20261122b">
+<script src="/assets/site.js?v=20261122b" defer></script>
+<style>
+table.cmp{width:100%;border-collapse:collapse;margin:16px 0 0;font-size:14.5px}
+table.cmp th,table.cmp td{text-align:left;padding:9px 10px;border-bottom:1px solid var(--bdr);vertical-align:top}
+table.cmp th{font-weight:600;opacity:.8;font-size:13px;letter-spacing:.04em}
+</style>
+</head>
+<body>
+
+<div class="nav">
+  <a class="brand" href="/">兰斋丛编</a>
+  <a href="/">全部工具</a>
+  <a href="/changelog/">更新</a>
+  <a href="/about/">关于</a>
+  <span class="tools">
+    <button id="btnTheme" onclick="toggleTheme()" title="主题 / Theme">🌙</button>
+  </span>
+</div>
+
+<div class="wrap">
+<div class="doc">
+
+  <div class="kicker">SEXTANT · ANDROID FILE MANAGER</div>
+  <h1>兜里的文件，理得清</h1>
+  <div class="lead">安卓本地文件管理器。APK 849 KB，多标签、存储分析、重复文件、回收站、压缩包、网络存储都在里面；不看电脑也能把手机里的文件收拾明白。</div>
+
+  <div class="actions">
+    <a class="btn solid" href="/dl/?u=https://github.com/podcatcher962/Sextant/releases/download/v1.7.0/Sextant-v1.7.0.apk">下载 APK · 849 KB</a>
+    <a class="btn" href="https://github.com/podcatcher962/Sextant" target="_blank" rel="noopener">源码与历史版本</a>
+  </div>
+
+  <div class="warn">
+    <b>在微信 / QQ 里点下载没反应，是这两个 App 自己拦的。</b>
+    点右上角 <b>「···」→ 在浏览器打开</b>，再点下载。
+  </div>
+
+  <h2>能做什么</h2>
+  <ul class="tips">
+    <li><b>多标签</b>：顶栏下面开多页，点一下就切换，长按「只留这一个」；开过的页面会记住。</li>
+    <li><b>存储分析</b>：哪个文件夹最占地方（前 12 名带比例条，点进去逐层看）、最大的 20 个文件，还有重复文件扫描 —— 大小、开头 64 KB、SHA-256 三重都比过才判重复。</li>
+    <li><b>回收站</b>：删除先进回收站，7 天内都能还原；也能彻底删除、清空。</li>
+    <li><b>压缩与解压</b>：ZIP / RAR / TAR，加密包也能开（密码不对会直接说）；多选打包带进度。</li>
+    <li><b>网络存储</b>：SMB / WebDAV / FTP / SFTP，四种都加得进来。</li>
+    <li><b>批量改名</b>：规则里写 <code>{name}</code> <code>{n}</code> <code>{ext}</code>，改之前先给前三个结果预览。</li>
+    <li><b>看图与改文本</b>：图片双指缩放、双击放大、左右滑看同一文件夹的下一张；文本自动认 UTF-8 / GBK，改完按原来的编码写回去。</li>
+    <li><b>缩略图</b>：照片和视频都在列表里显示画面，视频取第 1 秒的帧（第 0 帧常是黑的）。</li>
+    <li><b>送到电脑</b>：多选后点「发送到电脑」交给双机直传（LanSplice）；也能开「用浏览器看手机」，同一 Wi-Fi 下电脑扫码只读浏览和下载。</li>
+    <li><b>中英双语</b>，三种外观（跟随系统 / 浅色 / 深色），选过就记住。</li>
+  </ul>
+
+  <h2>联网吗？</h2>
+  <ul class="tips">
+    <li>浏览、搜索、改名、压缩这些本地功能<b>完全离线</b>。</li>
+    <li>只有两件事会发出去：你自己添加并打开的网络存储；以及你点「检查更新」时向 GitHub 发一次请求（8 秒超时，不带设备标识）。</li>
+    <li>没有统计、没有广告、没有崩溃上报。</li>
+  </ul>
+
+  <h2>常被问到的事</h2>
+  <ul class="tips">
+    <li><b>删掉的文件还能找回吗？</b>能，先进回收站，7 天内都在；清空回收站或「彻底删除」之后才找不回。</li>
+    <li><b>要 root 吗？</b>不要，装在手机上直接用。</li>
+    <li><b>怎么把手机里的文件送到电脑？</b>电脑和手机连同一个路由器，手机选好文件点「发送到电脑」，或者在 Sextant 里多选一批交过去；不想装软件就开「用浏览器看手机」，电脑浏览器扫码看。</li>
+    <li><b>加密压缩包支持吗？</b>支持，密码输错会提示，输对才解压。</li>
+  </ul>
+
+  <h2>源码与历史版本</h2>
+  <p class="fn">
+    <a href="https://github.com/podcatcher962/Sextant" target="_blank" rel="noopener">github.com/podcatcher962/Sextant</a>
+  </p>
+
+  <p class="fn" style="margin-top:30px">
+    不对？<a href="/">回首页</a> 看别的工具，或到 <a href="/about/">关于我</a> 里的联系方式说明情况。
+  </p>
+
+</div>
+</div>
+
+<div class="pfoot">
+  <a href="/">兰斋丛编</a> · <a href="/disclaimer/">免责与隐私</a> · <a href="/about/">关于我</a>
+</div>
+
+</body>
+</html>

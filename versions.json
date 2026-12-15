@@ -1,6 +1,6 @@
 {
  "schema": 1,
- "updated": "2026-12-13T12:57:20+08:00",
+ "updated": "2026-12-15T21:10:00+08:00",
  "hub": "https://podcatcher962.github.io/versions.json",
  "doc": "客户端按 builds[].urls 顺序尝试，第一个成功的即用；sha256 用于校验完整性。",
  "mirrors": {
@@ -265,7 +265,7 @@
    "version": "2.2",
    "tag": "v2.2",
    "released": "2026-12-09",
-   "hub": null,
+   "hub": "https://podcatcher962.github.io/podcastrss/",
    "builds": [
     {
      "file": "XimalayaWatcher.exe",
@@ -306,7 +306,7 @@
    "version": "1.2",
    "tag": "v1.2",
    "released": "2026-12-09",
-   "hub": null,
+   "hub": "https://podcatcher962.github.io/podcastbatch/",
    "builds": [
     {
      "file": "XiaoYuZhou-DL.exe",
@@ -1125,7 +1125,7 @@
    "version": "2.1.2",
    "tag": "v2.1.2",
    "released": "2026-12-02",
-   "hub": null,
+   "hub": "https://podcatcher962.github.io/lansplice/",
    "builds": [
     {
      "file": "LanSplice-1.10.5.apk",
@@ -1609,7 +1609,7 @@
    "version": "1.7.0",
    "tag": "v1.7.0",
    "released": "2026-12-10",
-   "hub": null,
+   "hub": "https://podcatcher962.github.io/sextant/",
    "builds": [
     {
      "file": "Sextant-v1.7.0.apk",
@@ -1992,7 +1992,7 @@
    "version": "3.7.0",
    "tag": "v3.7.0",
    "released": "2026-11-26",
-   "hub": null,
+   "hub": "https://podcatcher962.github.io/usb-com-fix/",
    "builds": [
     {
      "file": "usb-com-fix.exe",
@@ -2867,7 +2867,7 @@
    "version": "0.8.1",
    "tag": "v0.8.1",
    "released": "2026-12-05",
-   "hub": null,
+   "hub": "https://podcatcher962.github.io/yanzha/",
    "builds": [
     {
      "file": "YanZha-v0.8.1-win64.zip",
@@ -2906,7 +2906,7 @@
    "version": "0.6.4",
    "tag": "v0.6.4",
    "released": "2026-11-27",
-   "hub": null,
+   "hub": "https://podcatcher962.github.io/yanzha-android/",
    "builds": [
     {
      "file": "YanZha-0.6.4-arm64.apk",
@@ -3009,7 +3009,7 @@
    "version": "2.9.0",
    "tag": "v2.9.0",
    "released": "2026-12-14",
-   "hub": "https://lalan-journal.github.io/",
+   "hub": "https://podcatcher962.github.io/heronry/",
    "builds": [
     {
      "file": "Heronry-2.9.0.exe",

@@ -1,0 +1,103 @@
+<!DOCTYPE html>
+<html lang="zh-CN" data-theme="light" data-ui="zh">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>双机直传 LanSplice · 同路由多台电脑互传｜兰斋丛编</title>
+<meta name="description" content="同一路由器下多台电脑直接互传文件、文件夹和文字。不开 Windows 共享、不插 U 盘，AES-256 加密、断点续传；Windows 单文件 exe + 安卓 App。">
+<meta name="theme-color" content="#f2e6cd">
+<link rel="canonical" href="https://podcatcher962.github.io/lansplice/">
+<meta property="og:type" content="website">
+<meta property="og:title" content="双机直传 LanSplice · 局域网里直接互传">
+<meta property="og:description" content="同一个路由器下，多台电脑互传文件、文件夹和文字：不开共享、不插 U 盘、没有服务器在中间。">
+<meta property="og:url" content="https://podcatcher962.github.io/lansplice/">
+<link rel="apple-touch-icon" href="/icon-192.png">
+<link rel="stylesheet" href="/assets/site.css?v=20261122b">
+<script src="/assets/site.js?v=20261122b" defer></script>
+<style>
+.pick{margin:26px 0 0;display:grid;gap:14px;grid-template-columns:1fr 1fr}
+@media(max-width:760px){.pick{grid-template-columns:1fr}}
+table.cmp{width:100%;border-collapse:collapse;margin:16px 0 0;font-size:14.5px}
+table.cmp th,table.cmp td{text-align:left;padding:9px 10px;border-bottom:1px solid var(--bdr);vertical-align:top}
+table.cmp th{font-weight:600;opacity:.8;font-size:13px;letter-spacing:.04em}
+</style>
+</head>
+<body>
+
+<div class="nav">
+  <a class="brand" href="/">兰斋丛编</a>
+  <a href="/">全部工具</a>
+  <a href="/changelog/">更新</a>
+  <a href="/about/">关于</a>
+  <span class="tools">
+    <button id="btnTheme" onclick="toggleTheme()" title="主题 / Theme">🌙</button>
+  </span>
+</div>
+
+<div class="wrap">
+<div class="doc">
+
+  <div class="kicker">LANSPLICE · 局域网直传</div>
+  <h1>几台电脑之间，拖过去就到</h1>
+  <div class="lead">同一个路由器下，多台电脑直接互传文件、文件夹和文字。不开 Windows 共享、不插 U 盘，中间也没有服务器。Windows 一个 exe，手机装一个 69 KB 的 App 也能收发。</div>
+
+  <div class="actions">
+    <a class="btn solid" href="/dl/?u=https://github.com/podcatcher962/LanSplice/releases/download/v2.1.2/LanSplice-v2.1.2.exe">下载 Windows 版 · 13.8 MB</a>
+    <a class="btn" href="/dl/?u=https://github.com/podcatcher962/LanSplice/releases/download/v2.1.2/LanSplice-1.10.5.apk">下载安卓 App · 69 KB</a>
+    <a class="btn" href="https://github.com/podcatcher962/LanSplice" target="_blank" rel="noopener">源码与历史版本</a>
+  </div>
+  <p class="fn">Windows 11（64 位）、Windows 10（32 / 64 位）都支持；Windows 7 及更老不支持。统信 UOS / 麒麟 V10 / Deepin / Ubuntu 也有离线包，见仓库说明。</p>
+
+  <div class="warn">
+    <b>在微信 / QQ 里点下载没反应，是这两个 App 自己拦的。</b>
+    点右上角 <b>「···」→ 在浏览器打开</b>，再点下载。
+  </div>
+
+  <h2>它解决什么</h2>
+  <ul class="tips">
+    <li><b>不折腾共享</b>：不用开 Windows 文件共享、不碰 445 端口，也不用来回插 U 盘。</li>
+    <li><b>多台一起发</b>：设备列表能 Ctrl 点选几台，选中后一次发完。</li>
+    <li><b>断点续传，不覆盖</b>：传了一半断掉，下次接着传；对面已经有的同名文件不会盖掉。</li>
+    <li><b>手机也能收发</b>：安卓 App 一个小包；在 Sextant 文件管理器里多选文件可以直接送过来；手机端锁屏也不断。</li>
+    <li><b>文件夹镜像与自动同步</b>：建一份镜像，把改动同步到对面。</li>
+    <li><b>内置网络体检</b>：连不上时告诉你卡在哪一层，不用瞎猜。</li>
+    <li><b>加密与校验</b>：通道用 AES-256-GCM，每个方向独立密钥；配对码就是密码，泄露了可以在「安全 → 重新生成配对码」换掉。</li>
+    <li>可选的<b>快速模式</b>，中英双语界面。</li>
+  </ul>
+
+  <h2>第一次怎么连</h2>
+  <ul class="tips">
+    <li>① 两台电脑都打开程序；</li>
+    <li>② 在另一台的配对码框里，输入其中一台的配对码；</li>
+    <li>③ 点左边的「重新查找」，设备列表里就会出现对方；</li>
+    <li>④ 把文件或文件夹拖进虚线框；</li>
+    <li>⑤ 点左下角「① 发送到对端」。</li>
+  </ul>
+  <p class="fn">对方没出现？点右下角「防火墙放行」。它只加两条局域网内入站规则、只开两个端口，来源限定在私有网段——不会把电脑暴露到公网，日常上网也不受影响。</p>
+
+  <h2>几个常被问到的事</h2>
+  <ul class="tips">
+    <li><b>要连外网吗？</b>不用，只在同一个路由器（同一子网）里工作。</li>
+    <li><b>关掉窗口是不是就收不到了？</b>不会，关窗只是最小化到托盘，接收还在跑。</li>
+    <li><b>配对码能发群里吗？</b>别。配对码就是密码；只告诉要传文件的那台机器。</li>
+    <li><b>能传文件夹吗？</b>能，文件夹、文件和文字都行；目录镜像另有一套。</li>
+  </ul>
+
+  <h2>源码与历史版本</h2>
+  <p class="fn">
+    <a href="https://github.com/podcatcher962/LanSplice" target="_blank" rel="noopener">github.com/podcatcher962/LanSplice</a>
+  </p>
+
+  <p class="fn" style="margin-top:30px">
+    不对？<a href="/">回首页</a> 看别的工具，或到 <a href="/about/">关于我</a> 里的联系方式说明情况。
+  </p>
+
+</div>
+</div>
+
+<div class="pfoot">
+  <a href="/">兰斋丛编</a> · <a href="/disclaimer/">免责与隐私</a> · <a href="/about/">关于我</a>
+</div>
+
+</body>
+</html>

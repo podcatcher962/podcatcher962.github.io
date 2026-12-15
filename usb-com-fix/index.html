@@ -1,0 +1,112 @@
+<!DOCTYPE html>
+<html lang="zh-CN" data-theme="light" data-ui="zh">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>USB / 串口一键修复 · Windows 设备认不出｜兰斋丛编</title>
+<meta name="description" content="USB 设备插上认不出、串口 COM 号被占或乱跳。一键取证判因，修 Windows 软件层挡路项，全程留底可还原；单文件 exe，8.3 MB，需管理员。">
+<meta name="theme-color" content="#f2e6cd">
+<link rel="canonical" href="https://podcatcher962.github.io/usb-com-fix/">
+<meta property="og:type" content="website">
+<meta property="og:title" content="USB / 串口一键修复 · 插上没反应先别重装系统">
+<meta property="og:description" content="一键取证判因并修 Windows 软件层挡路项；只清离线记录，正在用的设备不动，全程留底可还原。">
+<meta property="og:url" content="https://podcatcher962.github.io/usb-com-fix/">
+<link rel="apple-touch-icon" href="/icon-192.png">
+<link rel="stylesheet" href="/assets/site.css?v=20261122b">
+<script src="/assets/site.js?v=20261122b" defer></script>
+</head>
+<body>
+
+<div class="nav">
+  <a class="brand" href="/">兰斋丛编</a>
+  <a href="/">全部工具</a>
+  <a href="/changelog/">更新</a>
+  <a href="/about/">关于</a>
+  <span class="tools">
+    <button id="btnTheme" onclick="toggleTheme()" title="主题 / Theme">🌙</button>
+  </span>
+</div>
+
+<div class="wrap">
+<div class="doc">
+
+  <div class="kicker">USB-COM-FIX · WINDOWS</div>
+  <h1>插上没反应，先别重装系统</h1>
+  <div class="lead">USB 设备插上认不出、串口 COM 号被占或乱跳。这个单文件 exe 点一次：先只读取证判因，判得出原因再动手修 Windows 软件层；正在用的设备一条不动，改之前先留底。</div>
+
+  <div class="actions">
+    <a class="btn solid" href="/dl/?u=https://github.com/podcatcher962/usb-com-fix/releases/download/v3.7.0/usb-com-fix.exe">下载 exe · 8.3 MB</a>
+    <a class="btn" href="https://github.com/podcatcher962/usb-com-fix" target="_blank" rel="noopener">源码与历史版本</a>
+  </div>
+  <p class="fn">Windows，32 / 64 位通用，单文件免安装；需要管理员权限（双击后 UAC 点「是」）。</p>
+
+  <div class="warn">
+    <b>在微信 / QQ 里点下载没反应，是这两个 App 自己拦的。</b>
+    点右上角 <b>「···」→ 在浏览器打开</b>，再点下载。
+  </div>
+
+  <h2>什么时候用得上</h2>
+  <ul class="tips">
+    <li>插上 USB 设备，<b>设备管理器里一条都不多</b>，连黄色感叹号都不给；</li>
+    <li>或者多出一个「未知设备」，属性里代码 10 / 43；</li>
+    <li>以前插过的设备还能用，<b>没插过的一概没反应</b>；</li>
+    <li>删掉设备、重启能认一次，再插又不认；重装系统好一阵，几周后又复发；</li>
+    <li>串口号跳来跳去（COM3 → COM7 → COM11），跟软件的配置对不上；</li>
+    <li>COM 号被占用，或者插上根本不给号。</li>
+  </ul>
+
+  <h2>点一次做哪七步</h2>
+  <ul class="tips">
+    <li>① <b>留底</b>：原始状态完整存一份，随时能还原；</li>
+    <li>② <b>修系统层拦路项</b>：设备安装策略禁止装新设备、Enum 权限被改坏、过滤驱动残留、驱动搜索被设成「从不安装」、安装日志过大时自动轮转等；</li>
+    <li>③ <b>清离线残留记录</b>：已经拔掉的设备记录还占着位置，新设备就进不来；</li>
+    <li>④ <b>清异常标记</b>：「安装失败 / 待重装」这类标记，新设备装不上常卡在这一条；</li>
+    <li>⑤ <b>修正 COM 号占用表</b>：总台账（COM Name Arbiter）和实际不符时，新设备分不到号；</li>
+    <li>⑥ <b>重新扫描硬件</b>，让系统再识别一遍；</li>
+    <li>⑦ <b>固定串口号</b>：把当前插着的设备固定到你选的号（默认 COM3）。</li>
+  </ul>
+
+  <h2>安全边界</h2>
+  <ul class="tips">
+    <li><b>只清「不在线」的记录</b>，正在用的设备一条都不动。</li>
+    <li>键鼠、声卡、摄像头、网卡、打印机、集线器、控制器一律受保护，不会被删。</li>
+    <li><b>判断不准就不删</b>：拿不到在线设备列表时整步跳过并报警；根集线器自检识别到异常也拒绝删除。</li>
+    <li><b>全程留底</b>：备份在 <code>C:\ProgramData\ComFix\backup\</code>，菜单「还原上次」可退回。</li>
+    <li>不自动删「按硬件 ID 封禁」（DenyDeviceIDs）——那多半是 IT 有意设的，只提示不动手。</li>
+    <li>修复范围四种可选：串口设备 / 厂商自定义设备 / 全部 USB 设备（默认，不含 HID）/ 全部 USB 设备（含 HID）。</li>
+  </ul>
+
+  <h2>怎么用</h2>
+  <ul class="tips">
+    <li>① 双击 exe（只有一个文件，不用解压）；首次打开有几秒准备画面，UAC 弹窗点「是」；</li>
+    <li>② <b>把那台认不出的设备先插上、保持插着</b>——取证里最关键的一项就是「系统到底有没有看到它」；</li>
+    <li>③ 点「一键诊断修复」：先只读取证，判出可修的原因就直接接着修；</li>
+    <li>④ 弹窗问是否重启 → 点「是」；</li>
+    <li>⑤ 重启后再插一台新设备，看认不认。</li>
+  </ul>
+
+  <h2>常被问到的事</h2>
+  <ul class="tips">
+    <li><b>什么都能修吗？</b>不是。如果报告判定「系统没枚举到」（没有任何未知设备，安装日志里也没这台设备的记录），工具只出报告、一个字都不改——问题在端口、线材或供电那一层。</li>
+    <li><b>它是不是又一个清理软件？</b>不是，清理只是手段，目的是让设备能被正常认出来、COM 号固定到你要的号。</li>
+    <li><b>要不要管理员权限？</b>要，改设备记录需要。</li>
+  </ul>
+
+  <h2>源码与历史版本</h2>
+  <p class="fn">
+    <a href="https://github.com/podcatcher962/usb-com-fix" target="_blank" rel="noopener">github.com/podcatcher962/usb-com-fix</a>
+  </p>
+
+  <p class="fn" style="margin-top:30px">
+    不对？<a href="/">回首页</a> 看别的工具，或到 <a href="/about/">关于我</a> 里的联系方式说明情况。
+  </p>
+
+</div>
+</div>
+
+<div class="pfoot">
+  <a href="/">兰斋丛编</a> · <a href="/disclaimer/">免责与隐私</a> · <a href="/about/">关于我</a>
+</div>
+
+</body>
+</html>
