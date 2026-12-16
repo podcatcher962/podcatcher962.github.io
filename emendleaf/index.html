@@ -3,13 +3,13 @@
 <head>
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
-<title>Emendleaf · 轻量辅助阅读器｜排版 · 人物关系 · 故事脉络 · 触屏翻页改字</title>
-<meta name="description" content="单文件免安装的轻量辅助阅读器：排版舒服，正文人物一键看人物卡与关系图，按章摘录故事脉络，错字长按就地改；点左半上一页、右半下一页。Windows EXE 11.9 MB、安卓 APK 129 KB、单文件 HTML 213 KB；平时不联网，只有手动点「检查更新」才读一次版本清单。">
+<title>Emendleaf · 轻量辅助阅读器｜排版 · 人物关系 · 故事脉络 · 触屏翻页改字 · 可选 AI 改稿</title>
+<meta name="description" content="单文件免安装的轻量辅助阅读器：排版舒服，正文人物一键看人物卡与关系图，按章摘录故事脉络，错字长按就地改；点左半上一页、右半下一页。Windows EXE 12.0 MB、安卓 APK 137 KB、单文件 HTML 238 KB；可选自备接口的 AI 局部改稿（默认关闭），平时不联网。">
 <meta name="theme-color" content="#f6f4ee">
 <link rel="canonical" href="https://podcatcher962.github.io/emendleaf/">
 <meta property="og:type" content="website">
 <meta property="og:title" content="Emendleaf · 轻量辅助阅读器">
-<meta property="og:description" content="排版、人物卡、关系图、故事脉络、就地改错字；EXE 11.9 MB / 安卓 APK 129 KB / 单文件 HTML 213 KB。不安装、不注册，MIT 开源。">
+<meta property="og:description" content="排版、人物卡、关系图、故事脉络、就地改错字，可选自备接口的 AI 局部改稿；EXE 12.0 MB / 安卓 APK 137 KB / 单文件 HTML 238 KB。不安装、不注册，MIT 开源。">
 <meta property="og:url" content="https://podcatcher962.github.io/emendleaf/">
 <link rel="apple-touch-icon" href="/icon-192.png">
 <link rel="stylesheet" href="/assets/site.css?v=20261216a">
@@ -30,16 +30,16 @@
 <div class="wrap">
 <div class="doc">
 
-  <div class="kicker">EMENDLEAF · 轻量辅助阅读器 v0.4.0</div>
+  <div class="kicker">EMENDLEAF · 轻量辅助阅读器 v0.5.0</div>
   <h1>读得舒服，也读得明白</h1>
-  <div class="lead">排版顺眼、人物关系到原文可查、故事脉络按章摘录、错字就地改。Windows 单文件 EXE 11.9 MB，安卓 APK 129 KB，另有一个 213 KB 的单文件 HTML。平时不联网、不注册、不收集；只有在「关于」里手动点「检查更新」时，才读一次版本清单。</div>
+  <div class="lead">排版顺眼、人物关系到原文可查、故事脉络按章摘录、错字就地改；想把一段改得更顺，也可以自己接一个大模型，只改正在看的这一段。Windows 单文件 EXE 12.0 MB，安卓 APK 137 KB，另有一个 238 KB 的单文件 HTML。平时不联网、不注册、不收集；只有你点「检查更新」，或配置后点「AI 改稿」时才联网。</div>
 
   <div class="actions">
-    <a class="btn solid" href="/dl/?u=https://github.com/podcatcher962/emendleaf/releases/download/v0.4.0/Emendleaf.exe">下载 Emendleaf.exe · 11.9 MB</a>
-    <a class="btn" href="/dl/?u=https://github.com/podcatcher962/emendleaf/releases/download/v0.4.0/Emendleaf.apk">下载安卓 APK · 129 KB</a>
-    <a class="btn" href="/dl/?u=https://github.com/podcatcher962/emendleaf/releases/download/v0.4.0/Emendleaf.html">下载单文件 HTML · 213 KB</a>
+    <a class="btn solid" href="/dl/?u=https://github.com/podcatcher962/emendleaf/releases/download/v0.5.0/Emendleaf.exe">下载 Emendleaf.exe · 12.0 MB</a>
+    <a class="btn" href="/dl/?u=https://github.com/podcatcher962/emendleaf/releases/download/v0.5.0/Emendleaf.apk">下载安卓 APK · 137 KB</a>
+    <a class="btn" href="/dl/?u=https://github.com/podcatcher962/emendleaf/releases/download/v0.5.0/Emendleaf.html">下载单文件 HTML · 238 KB</a>
   </div>
-  <p class="fn">Windows 10/11 x64 · Android 5.0+（仅联网一条权限）· 单文件 HTML 任意现代浏览器 · EXE 用系统自带 WebView2 渲染 · 安卓用系统 WebView · MIT 许可（保留署名即可自由使用）· <a href="https://github.com/podcatcher962/emendleaf" target="_blank" rel="noopener">源码与历史版本</a></p>
+  <p class="fn">Windows 10/11 x64 · Android 5.0+（仅联网一条权限）· 单文件 HTML 任意现代浏览器 · EXE 用系统自带 WebView2 渲染 · 安卓用系统 WebView · 可选 AI 改稿为自备接口、默认关闭 · MIT 许可（保留署名即可自由使用）· <a href="https://github.com/podcatcher962/emendleaf" target="_blank" rel="noopener">源码与历史版本</a></p>
 
   <div class="warn">
     <b>在微信 / QQ 里点下载没反应，是这两个 App 自己拦的。</b>
@@ -62,6 +62,7 @@
     <li><b>关系图</b>：全图 / 环形 / 星图 / 树四种布局；实线＝原文明确写出的关系（点线可跳回原句），虚线＝同场推测（并明说不等于真实关系）。标签自动避让，人再多也不糊成一团。</li>
     <li><b>故事脉络</b>：按章列出场人物与次数、本章首次出现的明确关系线索、最多 3 句关键句；顶部「人物出场」热力格按章看每个人在哪几章出现；点人物、线索、句子都能跳回原文。可导出 Markdown。</li>
     <li><b>导出带走</b>：当前文本 TXT、修订版 EPUB、人物关系 Markdown、故事脉络 Markdown、原始备份；书架、搜索、修改记录与进度都在本机。</li>
+    <li><b>AI 局部改稿（可选）</b>：默认关闭。自己在「更多 → AI 改稿设置」里填 OpenAI 兼容接口（DeepSeek / 通义千问 / Kimi / 硅基流动可一键填入，也能填本机模型）与密钥；改字时点「✦ AI 改稿」，只把<b>正在改的这一段</b>发过去，建议出来后你过目、可改字，再决定「采纳并保存」；采纳前自动留原始备份。</li>
     <li><b>装好以后好升级</b>：三种版本在「更多 → 关于 Emendleaf」里都有一个<b>「检查更新 · 升级最新版」</b>按钮，按你正在用的设备给出对应的安装包（安卓给 APK、Windows 给 EXE、网页版给 HTML），带大小、SHA-256、备用镜像和直连；旁边还有<b>「兰兰软件集」</b>和<b>「GitHub 仓库」</b>两个快捷按钮。</li>
   </ul>
 
@@ -74,19 +75,28 @@
     <li>只会打开上面这些官方地址；其它链接一律拦下，不会把你带去别处。</li>
   </ul>
 
+  <h2>AI 局部改稿：可选、自备接口、默认关闭</h2>
+  <ul class="tips">
+    <li><b>不是内置模型，也不绑定哪一家</b>：你填一个 OpenAI 兼容的 <code>chat/completions</code> 接口和密钥，软件只在你要改的那一段上帮你问一次。</li>
+    <li><b>只发这一段</b>：点「✦ AI 改稿」后先有确认框，写明接口、模型和要发的段落原文；请求里只有「校对指令 + 正在改的这一段」，不发全书、不发其它段落、不带设备标识。</li>
+    <li><b>看过再采纳</b>：建议弹窗同时显示原文与建议（建议框可以直接改字），点「采纳并保存」才写入本段，并像手动改字一样先留原始备份，可随时还原。</li>
+    <li><b>密钥只在本机</b>：保存在本机存储里，不写进导出文件、不进日志，只在请求你填的接口时放在请求头里；可一键清除。</li>
+    <li><b>如实说边界</b>：接口要允许网页直接调用（跨域 CORS）——DeepSeek / 通义千问 / Kimi / 硅基流动实测可直接用，OpenAI 官方、Gemini 等不允许浏览器直连的会失败并提示；费用由你所选接口的账户承担；模型可能改错或漏改，提示词已限定只动错别字、标点、明显语病与 OCR 形近字，但建议仍要你过目。不打包本地模型（动辄几百 MB，不符合轻量目标）；想用本机模型，可以把它跑成 OpenAI 兼容接口填进来。</li>
+  </ul>
+
   <h2>联网与隐私</h2>
   <ul class="tips">
     <li><b>平时不联网</b>：打开、阅读、改字、导出，一个网络请求都不发；断网完全能用。</li>
-    <li><b>只有你点「检查更新」</b>时才读一次版本清单（约 100 KB），不传书、不带设备标识；点「去下载」才由系统浏览器去官方发布页。</li>
+    <li><b>只在你主动做两件事时才联网</b>：点「检查更新」读一次版本清单（约 100 KB，不传书、不带设备标识）；或在「AI 改稿设置」里自己填了接口、又在改字时点「AI 改稿」并确认，只把正在改的那一段发给你填的接口。不配置、不点击就一个请求都没有。点「去下载」由系统浏览器打开官方发布页。</li>
     <li>不注册、不登录、不统计、没有广告、没有崩溃上报。</li>
   </ul>
 
   <h2>和别家阅读器比，我们的取舍</h2>
   <ul class="tips">
-    <li><b>体积小</b>：EXE 约 11.9 MB，APK 约 129 KB，HTML 约 213 KB。不打包语音模型、不内置浏览器内核、不接在线 AI，所以下载、安装、启动都轻。</li>
+    <li><b>体积小</b>：EXE 约 12.0 MB，APK 约 137 KB，HTML 约 238 KB。不打包语音模型、不内置浏览器内核、不接在线 AI，所以下载、安装、启动都轻。</li>
     <li><b>辅助阅读落到实处</b>：不止「标个人名」，而是人物卡 + 可回溯原文的关系图 + 按章故事脉络，读长篇小说时能随时看清谁是谁、这章发生了什么线索。</li>
     <li><b>改错字不伤原文件</b>：就地改字，第一次修改自动存原始文本备份；导出修订版是新文件，原文件不动。</li>
-    <li><b>隐私默认最好</b>：平时不发起任何请求；只有手动点检查更新才读版本清单。</li>
+    <li><b>隐私默认最好</b>：平时不发起任何请求；只有手动点检查更新，或你自己配上接口后点 AI 改稿，才联网。</li>
     <li><b>MIT 开源</b>：永久免费，可自由使用、修改、再发布（含商用），保留版权声明、许可全文与作者署名即可。</li>
   </ul>
 
@@ -97,6 +107,7 @@
     <li>③ 读到错字：手机<b>长按那一段</b>、电脑双击那一段，底部浮条里改，改完点「保存修改」；忘了原句就去「修改 → 还原为原始文本」。</li>
     <li>④ 正文里带虚线下划线的人名点一下，就是人物卡；顶部「人物」「关系」「脉络」分别在侧栏展开。</li>
     <li>⑤ 右上「更多」可导出 TXT / 修订版 EPUB / 人物关系 Markdown / 故事脉络 Markdown，也可切语言、看使用说明；「关于 Emendleaf」里有检查更新、兰兰软件集与 GitHub 仓库。</li>
+    <li>⑥ 想用 AI 改稿：在「更多 → AI 改稿设置」里填接口与密钥（默认关闭，不填不点就不联网）；改字时点改字条上的「✦ AI 改稿」。</li>
   </ul>
 
   <h2>常被问到的事</h2>
@@ -104,6 +115,7 @@
     <li><b>装好以后怎么升级？</b>打开「更多 → 关于 Emendleaf」，点「检查更新 · 升级最新版」。安卓会给你 APK，下载完直接覆盖安装，书架和进度都在；Windows 会给你 EXE，下载后替换旧的 <code>Emendleaf.exe</code> 即可，数据在 <code>%LOCALAPPDATA%\Emendleaf</code> 不会丢。</li>
     <li><b>要联网吗？要装 Python 吗？</b>都不用。EXE 自带壳，用 Windows 自带的 WebView2 渲染；APK 用系统 WebView；平时一个请求都不发。</li>
     <li><b>书和设置存在哪？</b>Windows 版在 <code>%LOCALAPPDATA%\Emendleaf</code>（升级 EXE 不丢书架）；安卓版存在应用自己的本地存储；浏览器打开 HTML 则存在当前浏览器的 IndexedDB / localStorage。换设备或卸载前请先导出备份。</li>
+    <li><b>AI 改稿收费吗？安全吗？</b>默认关闭，不填接口、不点按钮就不发任何 AI 请求。它是「自备接口」：密钥由你自己填、只存本机；接口方的费用也由你自己的账户承担。发出前会确认，只发正在改的那一段；模型给的是建议，采纳前由你过目。</li>
     <li><b>人物和关系准不准？</b>由离线规则抽取，常见姓氏 + 对话 / 动作提示词投票识别，关系必须有原文句式依据；只出现过一次且从不说话 / 动作的角色不会单列。仍可能错漏，请以原文为准。</li>
     <li><b>改错字会改坏原书吗？</b>不会。改动只作用在本机副本；第一次修改会把导入时的原始文本存为备份，可随时还原或下载备份；导出的修订版 EPUB 是新文件。</li>
     <li><b>想听书朗读用哪个？</b>这个是「辅助阅读 + 排版」的轻量工具；要离线声线朗读整本书，可以看 <a href="/moyin-reader/">墨吟</a>。</li>
