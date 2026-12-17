@@ -1,0 +1,87 @@
+<!DOCTYPE html>
+<html lang="zh-CN" data-theme="light" data-ui="zh">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Emendleaf v0.14 预告（计划中）· 离线伴读模型，软件里一键下载</title>
+<meta name="description" content="Emendleaf 下一版 v0.14 预告（计划中，尚未发布）：Windows 版自带运行组件，模型不进安装包；在设置里点一下就能下载离线伴读模型（主力档 Qwen2.5-1.5B-Instruct Q4_K_M 约 0.99 GB，小档 Qwen3-0.6B Q4_K_M 约 0.40 GB），下完自动接好，不用再自己装 Ollama 或 LM Studio。不下载也能正常阅读。目前最新稳定版仍是 v0.13.0。">
+<meta name="theme-color" content="#f6f4ee">
+<link rel="canonical" href="https://podcatcher962.github.io/emendleaf/next.html">
+<meta property="og:type" content="website">
+<meta property="og:title" content="Emendleaf v0.14 预告（计划中）· 离线伴读模型，软件里一键下载">
+<meta property="og:description" content="下一版把「自己装 Ollama / LM Studio」这一步收进软件：Windows 版自带运行组件，设置里点一下就能下载离线伴读模型，下完自动接好；模型不进安装包，不下载也能正常阅读。计划中，尚未发布。">
+<meta property="og:url" content="https://podcatcher962.github.io/emendleaf/next.html">
+<link rel="apple-touch-icon" href="/icon-192.png">
+<link rel="stylesheet" href="/assets/site.css?v=20261216a">
+<script src="/assets/site.js?v=20261216a" defer></script>
+</head>
+<body>
+
+<div class="nav">
+  <a class="brand" href="/">兰斋丛编</a>
+  <a href="/">全部工具</a>
+  <a href="/changelog/">更新</a>
+  <a href="/about/">关于</a>
+  <span class="tools">
+    <button id="btnTheme" onclick="toggleTheme()" title="主题 / Theme">🌙</button>
+  </span>
+</div>
+
+<div class="wrap">
+<div class="doc">
+
+  <div class="kicker">EMENDLEAF · 下一版预告 · v0.14（计划中）</div>
+  <h1>离线伴读，不用再自己装 Ollama</h1>
+  <div class="lead">0.13.0 里想用本机小模型，得自己装 Ollama 或 LM Studio，再来回填地址、点探测。下一版把这一段路收进软件里：Windows 版自带运行组件，在设置里点一下，模型就下到本机，下完自动接好。模型仍然不进安装包——不下载、不配置，读书功能一样不少。</div>
+
+  <div class="actions">
+    <a class="btn solid" href="/emendleaf/">回 Emendleaf 下载页 · 当前稳定版 v0.13.0</a>
+  </div>
+
+  <p class="fn"><b>这一页是计划，不是已经有的功能。</b>目前最新稳定版仍是 v0.13.0，0.14 还在做；下面写的做法、体积都是按目前方案估的，正式发布时可能调整，以发布说明为准。</p>
+
+  <h2>计划改什么</h2>
+  <ul class="tips">
+    <li><b>半内置 · 不用另装软件</b>：Windows EXE 自带 llama.cpp 运行组件（<code>llama-server.exe</code>，约 27 MB 的官方预编译包只取其中运行需要的文件），<b>模型不进安装包</b>。安装包从现在的 12.0 MB 预计涨到 25–35 MB，打包完以实测为准。安卓 APK 与单文件 HTML 这一版暂不做半内置。</li>
+    <li><b>软件里一键下载</b>：在「伴读与 AI · 接口设置」里点「下载离线伴读模型」，带进度条，下完就能用，不用敲命令。主力档：<b>Qwen2.5-1.5B-Instruct Q4_K_M</b>（约 0.99 GB）；小档：<b>Qwen3-0.6B Q4_K_M</b>（约 0.40 GB，只适合问词、短句这类短任务）。国内走镜像下载。</li>
+    <li><b>下完自动接好</b>：自动启动本机服务、填好接口地址与模型名，直接点伴读就能用，不填 key。不下载、不配置也行——阅读、书架、整夹导入、划线想法、离线词典、导出、人物脉络全都照常，伴读仍然默认关闭。</li>
+    <li><b>内容不出本机</b>：伴读连的是本机 127.0.0.1 的服务，书里的内容不发到别处；不上传、不注册、不统计。下载模型那一下需要联网，之后断网可用。</li>
+    <li><b>说法跟着改</b>：0.13 及以前写的是「不内置模型、不打包本地模型」；0.14 起改成「安装包不含模型，运行组件随软件，模型在软件里一键下载」，落地页、README、关于页与常问一起改。</li>
+  </ul>
+
+  <h2>小模型能做什么、不能做什么</h2>
+  <ul class="tips">
+    <li><b>适合</b>：问词、解释一句短话、人物一句话身份、给预读当个提纲。</li>
+    <li><b>别指望</b>：整章预读、多人物关系梳理只是勉强够用，容易漏信息或编错；遇到拿不准的，以原文为准。</li>
+    <li><b>速度</b>：普通 CPU 上每秒几个到十几个字，第一次回答要等模型加载进内存，预读一章可能要几十秒到一两分钟。</li>
+  </ul>
+
+  <h2>什么时候</h2>
+  <ul class="tips">
+    <li>做好了就发，不画具体日期。发布时首页、下载页与 GitHub Release 会一起更新，这页也会换成本版的更新说明。</li>
+    <li>现在想用离线小模型：0.13.0 已支持，在设置里一键填入 Ollama / LM Studio 地址并「探测本机模型」即可，详见 <a href="/emendleaf/">下载页</a>。</li>
+  </ul>
+
+  <p class="fn" style="margin-top:22px">
+    小模型生成的内容可能有错误、遗漏或误读，只作阅读线索，以原文为准。本页为计划说明，不构成发布承诺。
+  </p>
+  <p class="fn">
+    Emendleaf 以 <b>MIT License</b> 发布，版权与署名：<b>© 2026 永远的兰兰（Lanlan Eternal）</b>，永久免费。
+  </p>
+  <p class="fn">
+    <a href="https://github.com/podcatcher962/emendleaf" target="_blank" rel="noopener">github.com/podcatcher962/emendleaf</a>
+  </p>
+
+  <p class="fn" style="margin-top:30px">
+    不对？<a href="/">回首页</a> 看别的工具，或到 <a href="/about/">关于我</a> 里的联系方式说明情况。
+  </p>
+
+</div>
+</div>
+
+<div class="pfoot">
+  <a href="/">兰斋丛编</a> · <a href="/disclaimer/">免责与隐私</a> · <a href="/about/">关于我</a>
+</div>
+
+</body>
+</html>
