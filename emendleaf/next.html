@@ -3,17 +3,70 @@
 <head>
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
-<title>Emendleaf v0.14 预告（计划中）· 离线伴读模型，软件里一键下载</title>
-<meta name="description" content="Emendleaf 下一版 v0.14 预告（计划中，尚未发布）：Windows 版自带运行组件，模型不进安装包；在设置里点一下就能下载离线伴读模型（主力档 Qwen2.5-1.5B-Instruct Q4_K_M 约 0.99 GB，小档 Qwen3-0.6B Q4_K_M 约 0.40 GB），下完自动接好，不用再自己装 Ollama 或 LM Studio。不下载也能正常阅读。目前最新稳定版仍是 v0.13.0。">
+<title>Emendleaf v0.14 预告海报（计划中）· 离线伴读，点一下就能用</title>
+<meta name="description" content="Emendleaf 下一版 v0.14 预告海报（计划中，尚未发布）：Windows 版自带运行组件，不用再自己装 Ollama / LM Studio；设置里点一下下载离线伴读模型（主力档 Qwen2.5-1.5B-Instruct Q4_K_M 约 0.99 GB，小档 Qwen3-0.6B Q4_K_M 约 0.40 GB），下完自动接好，内容不出本机；不下载也照常用。目前最新稳定版仍是 v0.13.0。">
 <meta name="theme-color" content="#f6f4ee">
 <link rel="canonical" href="https://podcatcher962.github.io/emendleaf/next.html">
 <meta property="og:type" content="website">
-<meta property="og:title" content="Emendleaf v0.14 预告（计划中）· 离线伴读模型，软件里一键下载">
-<meta property="og:description" content="下一版把「自己装 Ollama / LM Studio」这一步收进软件：Windows 版自带运行组件，设置里点一下就能下载离线伴读模型，下完自动接好；模型不进安装包，不下载也能正常阅读。计划中，尚未发布。">
+<meta property="og:title" content="Emendleaf v0.14 预告海报（计划中）· 离线伴读，点一下就能用">
+<meta property="og:description" content="不用再自己装 Ollama：软件里点一下，离线伴读模型就下到本机，下完自动接好。模型不进安装包，不下载也照常用。计划中，尚未发布。">
+<meta property="og:image" content="https://podcatcher962.github.io/emendleaf/next-hero.jpg">
 <meta property="og:url" content="https://podcatcher962.github.io/emendleaf/next.html">
 <link rel="apple-touch-icon" href="/icon-192.png">
 <link rel="stylesheet" href="/assets/site.css?v=20261216a">
 <script src="/assets/site.js?v=20261216a" defer></script>
+<style>
+  /* ---- v0.14 预告海报页 ---- */
+  .pp{max-width:820px;margin:14px auto 0}
+  .poster{background:var(--card);border:1px solid var(--mutedBdr);border-radius:6px;overflow:hidden;
+          box-shadow:0 18px 48px rgba(0,0,0,.14)}
+  .poster .hero{position:relative;display:block;background:#10202b}
+  .poster .hero img{display:block;width:100%;height:auto}
+  .poster .hero .shade{position:absolute;inset:0;
+    background:
+      linear-gradient(180deg,rgba(7,16,24,.66) 0%,rgba(7,16,24,.30) 34%,rgba(7,16,24,0) 58%),
+      linear-gradient(90deg,rgba(7,16,24,.52) 0%,rgba(7,16,24,.06) 58%,rgba(7,16,24,0) 100%)}
+  .poster .htxt{position:absolute;left:34px;top:30px;right:30px;color:#fff9ec}
+  .poster .hk{font-size:12.5px;letter-spacing:3.5px;color:#f3d9a8;margin:0 0 10px}
+  .poster .hh{font-family:"Songti SC","Noto Serif SC","SimSun",serif;font-weight:700;
+    font-size:44px;line-height:1.25;letter-spacing:1px;margin:0;color:#fff9ec;
+    text-shadow:0 2px 14px rgba(0,0,0,.45)}
+  .poster .hs{margin:12px 0 0;font-size:15px;letter-spacing:1px;color:#f6ead2;text-shadow:0 1px 8px rgba(0,0,0,.4)}
+  .poster .body{padding:26px 34px 26px}
+  .poster .lead{font-size:18px;line-height:1.8;color:var(--text);margin:0 0 16px;letter-spacing:.4px}
+  .poster .badges{display:flex;flex-wrap:wrap;gap:8px;margin:0 0 18px}
+  .poster .bd{font-size:12.5px;padding:4px 12px;border-radius:999px;border:1px solid var(--mutedBdr);
+    color:var(--dim);background:var(--inp);letter-spacing:.5px}
+  .poster .bd.hot{border-color:#c98a3c;color:#9a5f1c;background:rgba(201,138,60,.10);font-weight:600}
+  html[data-theme="dark"] .poster .bd.hot{color:#f0b25a;border-color:#a8742e;background:rgba(240,178,90,.10)}
+  .poster .grid{display:grid;grid-template-columns:1fr 1fr;gap:12px;margin:0}
+  .poster .fit{display:flex;gap:12px;align-items:flex-start;background:var(--inp);
+    border:1px solid var(--mutedBdr);border-radius:5px;padding:13px 14px}
+  .poster .fy{flex:none;width:34px;height:34px;border-radius:50%;display:flex;align-items:center;justify-content:center;
+    font-family:"Songti SC","SimSun",serif;font-weight:700;font-size:17px;
+    background:#17313d;color:#f6e4bc;letter-spacing:0}
+  .poster .fit:nth-child(even) .fy{background:#8f5a1f;color:#fff4dd}
+  .poster .ft{font-size:14.5px;font-weight:700;color:var(--gold);line-height:1.55;margin:0 0 3px;letter-spacing:.5px}
+  .poster .fx{font-size:12.8px;line-height:1.75;color:var(--dim);margin:0}
+  .poster .fx b{color:var(--text);font-weight:600}
+  .poster .plan{margin:18px 0 0;padding:11px 14px;border-left:3px solid #c98a3c;border-radius:2px;
+    background:rgba(201,138,60,.09);font-size:12.8px;line-height:1.8;color:var(--dim)}
+  .poster .plan b{color:var(--text)}
+  .poster .pbtns{display:flex;flex-wrap:wrap;gap:10px;margin:18px 0 0}
+  .poster .sig{margin:20px 0 0;padding-top:14px;border-top:1px solid var(--mutedBdr);
+    display:flex;flex-wrap:wrap;gap:6px 18px;justify-content:space-between;font-size:12px;color:var(--foot);line-height:1.8}
+  .poster .sig a{color:var(--accent);text-decoration:none;border-bottom:1px solid var(--mark)}
+  html[data-theme="dark"] .poster .fit{background:rgba(255,255,255,.03)}
+  @media (max-width:640px){
+    .poster .htxt{left:18px;top:18px;right:16px}
+    .poster .hh{font-size:27px}
+    .poster .hs{font-size:12.5px;margin-top:8px}
+    .poster .hk{font-size:10.5px;letter-spacing:2.5px;margin-bottom:7px}
+    .poster .body{padding:18px 16px 20px}
+    .poster .lead{font-size:15.5px}
+    .poster .grid{grid-template-columns:1fr;gap:10px}
+  }
+</style>
 </head>
 <body>
 
@@ -27,54 +80,87 @@
   </span>
 </div>
 
-<div class="wrap">
-<div class="doc">
+<div class="pp">
+<div class="poster">
 
-  <div class="kicker">EMENDLEAF · 下一版预告 · v0.14（计划中）</div>
-  <h1>离线伴读，不用再自己装 Ollama</h1>
-  <div class="lead">0.13.0 里想用本机小模型，得自己装 Ollama 或 LM Studio，再来回填地址、点探测。下一版把这一段路收进软件里：Windows 版自带运行组件，在设置里点一下，模型就下到本机，下完自动接好。模型仍然不进安装包——不下载、不配置，读书功能一样不少。</div>
-
-  <div class="actions">
-    <a class="btn solid" href="/emendleaf/">回 Emendleaf 下载页 · 当前稳定版 v0.13.0</a>
+  <div class="hero">
+    <img src="/emendleaf/next-hero.jpg" alt="黄昏渡口与书桌台灯" width="1520" height="720">
+    <div class="shade"></div>
+    <div class="htxt">
+      <div class="hk">EMENDLEAF · 下一版预告 · v0.14 计划中</div>
+      <div class="hh">离线伴读，点一下就能用</div>
+      <div class="hs">不用再自己装 Ollama</div>
+    </div>
   </div>
 
-  <p class="fn"><b>这一页是计划，不是已经有的功能。</b>目前最新稳定版仍是 v0.13.0，0.14 还在做；下面写的做法、体积都是按目前方案估的，正式发布时可能调整，以发布说明为准。</p>
+  <div class="body">
+    <p class="lead">在设置里点一下，离线伴读模型就下到本机，下完自动接好。模型不进安装包；不下载、不配置，读书功能一样不少。</p>
 
-  <h2>计划改什么</h2>
-  <ul class="tips">
-    <li><b>半内置 · 不用另装软件</b>：Windows EXE 自带 llama.cpp 运行组件（<code>llama-server.exe</code>，约 27 MB 的官方预编译包只取其中运行需要的文件），<b>模型不进安装包</b>。安装包从现在的 12.0 MB 预计涨到 25–35 MB，打包完以实测为准。安卓 APK 与单文件 HTML 这一版暂不做半内置。</li>
-    <li><b>软件里一键下载</b>：在「伴读与 AI · 接口设置」里点「下载离线伴读模型」，带进度条，下完就能用，不用敲命令。主力档：<b>Qwen2.5-1.5B-Instruct Q4_K_M</b>（约 0.99 GB）；小档：<b>Qwen3-0.6B Q4_K_M</b>（约 0.40 GB，只适合问词、短句这类短任务）。国内走镜像下载。</li>
-    <li><b>下完自动接好</b>：自动启动本机服务、填好接口地址与模型名，直接点伴读就能用，不填 key。不下载、不配置也行——阅读、书架、整夹导入、划线想法、离线词典、导出、人物脉络全都照常，伴读仍然默认关闭。</li>
-    <li><b>内容不出本机</b>：伴读连的是本机 127.0.0.1 的服务，书里的内容不发到别处；不上传、不注册、不统计。下载模型那一下需要联网，之后断网可用。</li>
-    <li><b>说法跟着改</b>：0.13 及以前写的是「不内置模型、不打包本地模型」；0.14 起改成「安装包不含模型，运行组件随软件，模型在软件里一键下载」，落地页、README、关于页与常问一起改。</li>
-  </ul>
+    <div class="badges">
+      <span class="bd hot">计划中 · 尚未发布</span>
+      <span class="bd">当前稳定版 v0.13.0</span>
+      <span class="bd">半内置 · 模型不进安装包</span>
+    </div>
 
-  <h2>小模型能做什么、不能做什么</h2>
-  <ul class="tips">
-    <li><b>适合</b>：问词、解释一句短话、人物一句话身份、给预读当个提纲。</li>
-    <li><b>别指望</b>：整章预读、多人物关系梳理只是勉强够用，容易漏信息或编错；遇到拿不准的，以原文为准。</li>
-    <li><b>速度</b>：普通 CPU 上每秒几个到十几个字，第一次回答要等模型加载进内存，预读一章可能要几十秒到一两分钟。</li>
-  </ul>
+    <div class="grid">
+      <div class="fit">
+        <div class="fy">装</div>
+        <div>
+          <div class="ft">自带运行组件</div>
+          <div class="fx">Windows 版随软件带 llama.cpp 运行器，<b>不用另装 Ollama / LM Studio</b>。安装包预计从 12 MB 到 25–35 MB。</div>
+        </div>
+      </div>
+      <div class="fit">
+        <div class="fy">下</div>
+        <div>
+          <div class="ft">软件里一键下载</div>
+          <div class="fx">主力档 <b>Qwen2.5-1.5B-Instruct Q4_K_M</b> 约 0.99 GB；小档 <b>Qwen3-0.6B Q4_K_M</b> 约 0.40 GB（只够问词、短句）。</div>
+        </div>
+      </div>
+      <div class="fit">
+        <div class="fy">接</div>
+        <div>
+          <div class="ft">下完自动接好</div>
+          <div class="fx">自动启动本机服务、填好接口与模型名，<b>不填 key</b>，直接点伴读就能用。</div>
+        </div>
+      </div>
+      <div class="fit">
+        <div class="fy">私</div>
+        <div>
+          <div class="ft">内容不出本机</div>
+          <div class="fx">伴读连的是 <b>127.0.0.1</b>，书里的内容不发到别处；下载那一下需要联网，之后断网可用。</div>
+        </div>
+      </div>
+      <div class="fit">
+        <div class="fy">用</div>
+        <div>
+          <div class="ft">不下载也照常用</div>
+          <div class="fx">阅读、书架、整夹导入、划线、词典、导出、人物脉络都在；<b>伴读仍默认关闭</b>。</div>
+        </div>
+      </div>
+      <div class="fit">
+        <div class="fy">端</div>
+        <div>
+          <div class="ft">这一版只有桌面端</div>
+          <div class="fx">安卓 APK 与单文件 HTML <b>暂不做半内置</b>，继续用自备接口或手动配置。</div>
+        </div>
+      </div>
+    </div>
 
-  <h2>什么时候</h2>
-  <ul class="tips">
-    <li>做好了就发，不画具体日期。发布时首页、下载页与 GitHub Release 会一起更新，这页也会换成本版的更新说明。</li>
-    <li>现在想用离线小模型：0.13.0 已支持，在设置里一键填入 Ollama / LM Studio 地址并「探测本机模型」即可，详见 <a href="/emendleaf/">下载页</a>。</li>
-  </ul>
+    <div class="plan">
+      <b>这一页是计划，不是已有功能。</b>做法、体积、时间仍可能调整，以正式发布为准；当前最新稳定版仍是 v0.13.0。小模型能力有限，伴读内容可能有错误、遗漏或误读，只作阅读线索，以原文为准。
+    </div>
 
-  <p class="fn" style="margin-top:22px">
-    小模型生成的内容可能有错误、遗漏或误读，只作阅读线索，以原文为准。本页为计划说明，不构成发布承诺。
-  </p>
-  <p class="fn">
-    Emendleaf 以 <b>MIT License</b> 发布，版权与署名：<b>© 2026 永远的兰兰（Lanlan Eternal）</b>，永久免费。
-  </p>
-  <p class="fn">
-    <a href="https://github.com/podcatcher962/emendleaf" target="_blank" rel="noopener">github.com/podcatcher962/emendleaf</a>
-  </p>
+    <div class="pbtns">
+      <a class="btn solid" href="/emendleaf/">回下载页 · 当前 v0.13.0</a>
+      <a class="btn" href="https://github.com/podcatcher962/emendleaf" target="_blank" rel="noopener">GitHub 仓库</a>
+    </div>
 
-  <p class="fn" style="margin-top:30px">
-    不对？<a href="/">回首页</a> 看别的工具，或到 <a href="/about/">关于我</a> 里的联系方式说明情况。
-  </p>
+    <div class="sig">
+      <span>Emendleaf · MIT 开源 · © 2026 永远的兰兰（Lanlan Eternal）</span>
+      <span><a href="/">兰斋丛编</a> · <a href="/disclaimer/">免责与隐私</a></span>
+    </div>
+  </div>
 
 </div>
 </div>
