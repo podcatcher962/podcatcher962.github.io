@@ -1,6 +1,6 @@
 {
  "schema": 1,
- "updated": "2026-12-18T23:13:49+08:00",
+ "updated": "2026-12-18T23:14:46+08:00",
  "hub": "https://podcatcher962.github.io/versions.json",
  "doc": "客户端按 builds[].urls 顺序尝试，第一个成功的即用；sha256 用于校验完整性。",
  "mirrors": {
@@ -3045,7 +3045,7 @@
    "name": "Emendleaf 阅读器",
    "repo": "podcatcher962/emendleaf",
    "group": "reading",
-   "blurb": "轻量辅助阅读器：离线伴读新增更强档 Qwen3.5-2B（约 1.28 GB，默认不思考），共三档（更强档 Qwen3.5-2B Q4_K_M 1.28 GB / 主力档 Qwen2.5-1.5B-Instruct Q4_K_M 0.99 GB / 最小档 Qwen3-0.6B Q4_K_M 0.40 GB），Windows 版在设置里点「下载并使用」多路并发下载（最多 8 路同时下）、可续传、重启自动启动（安装包不含模型、自带 llama.cpp 运行组件，下完自动接好、不填 key）；顶栏直切主题 8 套 + 跟随系统 / 语言按钮只写切换目标 EN ↔ 中文 / 四角沉浸；系统语音离线朗读、自由选区划线；右键菜单与单键快捷键 B / F / T / M / R / I；整夹导入、书架封面 / 改名 / 批量 / 跨书搜索，TXT·MD·EPUB·PDF·MOBI·AZW3·DOCX·HTML，书签、自动阅读、划线想法、伴读预读。",
+   "blurb": "轻量辅助阅读器：离线伴读新增更强档 Qwen3.5-2B（约 1.28 GB，默认不思考），共三档（更强档 Qwen3.5-2B Q4_K_M 1.28 GB / 主力档 Qwen2.5-1.5B-Instruct Q4_K_M 0.99 GB / 最小档 Qwen3-0.6B Q4_K_M 0.40 GB）；Windows 版半内置离线伴读在设置里点「下载并使用」多路并发下载（最多 8 路同时下）、可续传、重启自动启动（安装包不含模型、自带 llama.cpp 运行组件，下完自动接好、不填 key）；顶栏直切主题 8 套 + 跟随系统 / 语言按钮只写切换目标 EN ↔ 中文 / 四角沉浸；系统语音离线朗读、自由选区划线；右键菜单与单键快捷键 B / F / T / M / R / I；整夹导入、书架封面 / 改名 / 批量 / 跨书搜索，TXT·MD·EPUB·PDF·MOBI·AZW3·DOCX·HTML，书签、自动阅读、划线想法、伴读预读。",
    "featured": false,
    "version": "0.16.0",
    "tag": "v0.16.0",
