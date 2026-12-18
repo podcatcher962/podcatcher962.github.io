@@ -1,6 +1,6 @@
 {
  "schema": 1,
- "updated": "2026-12-18T23:14:46+08:00",
+ "updated": "2026-12-18T23:54:04+08:00",
  "hub": "https://podcatcher962.github.io/versions.json",
  "doc": "客户端按 builds[].urls 顺序尝试，第一个成功的即用；sha256 用于校验完整性。",
  "mirrors": {
@@ -3057,7 +3057,7 @@
      "os": "android",
      "arch": "universal",
      "size": 271204,
-     "sha256": "8f741bf03aebea6313c05a7cdb83102e0ea92c021e0eea5b10dec13794676cb4",
+     "sha256": "2b6accee5e616d3a26bbfdb7edf9466512435e9d840ccdcb1e18dd2f40d79ad6",
      "urls": [
       {
        "m": "ghproxy",
@@ -3081,8 +3081,8 @@
      "file": "Emendleaf.exe",
      "os": "windows",
      "arch": "x64",
-     "size": 45244614,
-     "sha256": "4292962db37400b0681210c3358cae8d230826a2d55ae32ef8de5ba32f89b622",
+     "size": 45243558,
+     "sha256": "47db629be705086869eb024ca0c5ddb08caf419b497c7be13facea20783d5230",
      "urls": [
       {
        "m": "ghproxy",
@@ -3107,7 +3107,7 @@
      "os": "web",
      "arch": null,
      "size": 639005,
-     "sha256": "d1f0a3f2d7133a1c7439e8d84af4f243ff37676919bfe9174eb20405d775ab2c",
+     "sha256": "334de8a227d5c2d1295c52fcee251cb254a1bf9b53412586c7a2120a6c626494",
      "urls": [
       {
        "m": "ghproxy",
