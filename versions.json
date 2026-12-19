@@ -1,6 +1,6 @@
 {
  "schema": 1,
- "updated": "2026-12-19T11:49:07+08:00",
+ "updated": "2026-12-19T22:41:17+08:00",
  "hub": "https://podcatcher962.github.io/versions.json",
  "doc": "客户端按 builds[].urls 顺序尝试，第一个成功的即用；sha256 用于校验完整性。",
  "mirrors": {
@@ -12,7 +12,7 @@
  "stats": {
   "tools": 44,
   "builds": 97,
-  "bytes": 1723925457
+  "bytes": 1724349753
  },
  "tools": [
   {
@@ -2668,10 +2668,10 @@
    "name": "Emendleaf 阅读器",
    "repo": "podcatcher962/emendleaf",
    "group": "reading",
-   "blurb": "轻量辅助阅读器：Windows 版半内置「声线包」朗读——安装包带语音引擎 sherpa-onnx，在底栏「▶ 朗读」旁小齿轮「朗读设置」（更多 → 朗读设置 / 右键「朗读设置…」）里按需下载，四个包任选、都能中英混读（清朗 24 kHz 旁白 + 12 种角色声线 96.6 MB / 高保真 24 kHz 309.0 MB / 温润 44.1 kHz 单人女声 164.5 MB / 自然 16 kHz 单人女声最快 122.0 MB；合计约 692 MB；1 MB 分片最多 16 路并发、可续传、校验 SHA-256，不下载照常用系统语音）；人物卡底部「和 TA 对话」用伴读接口或离线小模型以人物口吻回你（AI 扮演，可能有错误、遗漏或误读）。另有半内置离线伴读三档（更强档 Qwen3.5-2B 1.28 GB / 主力档 Qwen2.5-1.5B-Instruct 0.99 GB / 最小档 Qwen3-0.6B 0.40 GB）；顶栏直切主题 8 套 / 语言 / 沉浸、自由选区划线、整夹导入与书架、TXT·MD·EPUB·PDF·MOBI·AZW3·DOCX·HTML、伴读预读与 AI 局部改稿。",
+   "blurb": "轻量辅助阅读器：1.0 用伴读接口或本机模型强化人物与关系——人物卡「✦ 人物小传」「✦ 问 TA 的事」、关系图实线「✦ 关系解读」、脉络每章「✦ 人物动向」（离线整理资料与原句、流式、可停、缓存本机、可存成想法；AI 推断，可能有错误、遗漏或误读），加上纯离线「今日回顾」、笔记按标签筛选、「整书学习卡 Markdown」与只汇总领读员归纳的「阅读笔记 Markdown」，并修好人物卡关系依据按人名匹配。此前 0.18–0.20 导师团——历史 / 文学 / 科学三位现代学科导师（可自定义，不是名人扮演），问导师（本机离线检索至多 12 句相关原句 + 流式作答、引用可点回原文）、导师圆桌（三位独立作答 → 可选互评 → 领读员归纳共识 / 分歧 / 值得回读的句子；不互评 4 次、互评 7 次 调用，可随时停止；选中一段点「⚖ 导师圆桌」立刻以这段开谈，领读员归纳可复制 / 导出 Markdown、全书归纳可汇总成「阅读笔记 Markdown」）、章节思考题、读后复盘、苏格拉底追问，结果按书存本机可回看、存带「导师」标签的想法或导出 Markdown；Windows 版半内置「声线包」朗读三包任选（高保真 24 kHz 309.0 MB / 温润 44.1 kHz 164.5 MB / 自然 16 kHz 122.0 MB，合计约 596 MB；清朗 24 kHz 已因底噪撤下；1 MB 分片最多 16 路并发、可续传、校验 SHA-256，不下载照常用系统语音）；人物卡底部「和 TA 对话」；半内置离线伴读三档（更强档 Qwen3.5-2B 1.28 GB / 主力档 Qwen2.5-1.5B-Instruct 0.99 GB / 最小档 Qwen3-0.6B 0.40 GB）；顶栏直切主题 / 语言 / 沉浸、自由选区划线、整夹导入与书架、TXT·MD·EPUB·PDF·MOBI·AZW3·DOCX·HTML、伴读预读与 AI 局部改稿。",
    "featured": false,
-   "version": "0.17.0",
-   "tag": "v0.17.0",
+   "version": "1.0.0",
+   "tag": "v1.0.0",
    "released": "2026-12-19",
    "hub": "https://podcatcher962.github.io/emendleaf/",
    "builds": [
@@ -2679,20 +2679,20 @@
      "file": "Emendleaf.apk",
      "os": "android",
      "arch": "universal",
-     "size": 291684,
-     "sha256": "ccc0ca89c1bba4a01981aae529dba531a860150afc37650f50831c7e3c0729fd",
+     "size": 365412,
+     "sha256": "fd5b90989e667887fa34fa2b04cb042ddfd74f20839f40b0832c7d567fc61810",
      "urls": [
       {
        "m": "ghproxy",
-       "u": "https://gh-proxy.com/https://github.com/podcatcher962/emendleaf/releases/download/v0.17.0/Emendleaf.apk"
+       "u": "https://gh-proxy.com/https://github.com/podcatcher962/emendleaf/releases/download/v1.0.0/Emendleaf.apk"
       },
       {
        "m": "ghnet",
-       "u": "https://ghproxy.net/https://github.com/podcatcher962/emendleaf/releases/download/v0.17.0/Emendleaf.apk"
+       "u": "https://ghproxy.net/https://github.com/podcatcher962/emendleaf/releases/download/v1.0.0/Emendleaf.apk"
       },
       {
        "m": "release",
-       "u": "https://github.com/podcatcher962/emendleaf/releases/download/v0.17.0/Emendleaf.apk"
+       "u": "https://github.com/podcatcher962/emendleaf/releases/download/v1.0.0/Emendleaf.apk"
       }
      ]
     },
@@ -2700,20 +2700,20 @@
      "file": "Emendleaf.exe",
      "os": "windows",
      "arch": "x64",
-     "size": 63802711,
-     "sha256": "17f641a4abf81393859047c84e65c5927f2e2d290125ae9a843590c2de9258bd",
+     "size": 63877071,
+     "sha256": "3c84c9b8a7e9f33b39a2a245af434a506df31a40c9765df72dc93edadfd8035b",
      "urls": [
       {
        "m": "ghproxy",
-       "u": "https://gh-proxy.com/https://github.com/podcatcher962/emendleaf/releases/download/v0.17.0/Emendleaf.exe"
+       "u": "https://gh-proxy.com/https://github.com/podcatcher962/emendleaf/releases/download/v1.0.0/Emendleaf.exe"
       },
       {
        "m": "ghnet",
-       "u": "https://ghproxy.net/https://github.com/podcatcher962/emendleaf/releases/download/v0.17.0/Emendleaf.exe"
+       "u": "https://ghproxy.net/https://github.com/podcatcher962/emendleaf/releases/download/v1.0.0/Emendleaf.exe"
       },
       {
        "m": "release",
-       "u": "https://github.com/podcatcher962/emendleaf/releases/download/v0.17.0/Emendleaf.exe"
+       "u": "https://github.com/podcatcher962/emendleaf/releases/download/v1.0.0/Emendleaf.exe"
       }
      ]
     },
@@ -2721,20 +2721,20 @@
      "file": "Emendleaf.html",
      "os": "web",
      "arch": null,
-     "size": 696504,
-     "sha256": "960cf61ad11a7d66e0f5aec17213e07b06e4b9344f8b676b7dd8f4ca0c068997",
+     "size": 972712,
+     "sha256": "f6953734d85319ff0054d6c5e67a32a23839bcf1d4a226c8c33fdb43caafa7eb",
      "urls": [
       {
        "m": "ghproxy",
-       "u": "https://gh-proxy.com/https://github.com/podcatcher962/emendleaf/releases/download/v0.17.0/Emendleaf.html"
+       "u": "https://gh-proxy.com/https://github.com/podcatcher962/emendleaf/releases/download/v1.0.0/Emendleaf.html"
       },
       {
        "m": "ghnet",
-       "u": "https://ghproxy.net/https://github.com/podcatcher962/emendleaf/releases/download/v0.17.0/Emendleaf.html"
+       "u": "https://ghproxy.net/https://github.com/podcatcher962/emendleaf/releases/download/v1.0.0/Emendleaf.html"
       },
       {
        "m": "release",
-       "u": "https://github.com/podcatcher962/emendleaf/releases/download/v0.17.0/Emendleaf.html"
+       "u": "https://github.com/podcatcher962/emendleaf/releases/download/v1.0.0/Emendleaf.html"
       }
      ]
     }
