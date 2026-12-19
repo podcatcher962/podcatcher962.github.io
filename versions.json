@@ -1,6 +1,6 @@
 {
  "schema": 1,
- "updated": "2026-12-18T23:54:04+08:00",
+ "updated": "2026-12-19T11:04:52+08:00",
  "hub": "https://podcatcher962.github.io/versions.json",
  "doc": "客户端按 builds[].urls 顺序尝试，第一个成功的即用；sha256 用于校验完整性。",
  "mirrors": {
@@ -1604,35 +1604,35 @@
    "name": "Sextant 文件管理器",
    "repo": "podcatcher962/Sextant",
    "group": "tool",
-   "blurb": "安卓文件管理器 · 不到 1 MB · 多标签 / 存储分析 / 重复文件 / 回收站",
+   "blurb": "安卓文件管理器 · 不到 1 MB · 多标签 / 存储分析（每行可删除、定位原文件夹）/ 重复文件 / 回收站 7 天可还原",
    "featured": false,
-   "version": "1.7.0",
-   "tag": "v1.7.0",
-   "released": "2026-12-10",
+   "version": "1.8.0",
+   "tag": "v1.8.0",
+   "released": "2026-12-19",
    "hub": "https://podcatcher962.github.io/sextant/",
    "builds": [
     {
-     "file": "Sextant-v1.7.0.apk",
+     "file": "Sextant-v1.8.0.apk",
      "os": "android",
      "arch": "universal",
-     "size": 869217,
-     "sha256": "0f2bdcecb7fd79cf0fb25b31d28b871fe7dbf69541a53bd0a8c946cd65b69492",
+     "size": 873313,
+     "sha256": "ab8bea9ccc69942c1d6a877ffe586988cb2110182e7dcb2bdb37ae1199e82561",
      "urls": [
       {
        "m": "ghproxy",
-       "u": "https://gh-proxy.com/https://github.com/podcatcher962/Sextant/releases/download/v1.7.0/Sextant-v1.7.0.apk"
+       "u": "https://gh-proxy.com/https://github.com/podcatcher962/Sextant/releases/download/v1.8.0/Sextant-v1.8.0.apk"
       },
       {
        "m": "ghfast",
-       "u": "https://ghfast.top/https://github.com/podcatcher962/Sextant/releases/download/v1.7.0/Sextant-v1.7.0.apk"
+       "u": "https://ghfast.top/https://github.com/podcatcher962/Sextant/releases/download/v1.8.0/Sextant-v1.8.0.apk"
       },
       {
        "m": "ghnet",
-       "u": "https://ghproxy.net/https://github.com/podcatcher962/Sextant/releases/download/v1.7.0/Sextant-v1.7.0.apk"
+       "u": "https://ghproxy.net/https://github.com/podcatcher962/Sextant/releases/download/v1.8.0/Sextant-v1.8.0.apk"
       },
       {
        "m": "release",
-       "u": "https://github.com/podcatcher962/Sextant/releases/download/v1.7.0/Sextant-v1.7.0.apk"
+       "u": "https://github.com/podcatcher962/Sextant/releases/download/v1.8.0/Sextant-v1.8.0.apk"
       }
      ]
     }
