@@ -1,12 +1,11 @@
 {
  "schema": 1,
- "updated": "2026-12-19T11:04:52+08:00",
+ "updated": "2026-12-19T11:49:07+08:00",
  "hub": "https://podcatcher962.github.io/versions.json",
  "doc": "客户端按 builds[].urls 顺序尝试，第一个成功的即用；sha256 用于校验完整性。",
  "mirrors": {
   "pages": "Pages 直链（官方，最稳）",
   "ghproxy": "镜像 · gh-proxy.com（实测最快）",
-  "ghfast": "镜像 · ghfast.top",
   "ghnet": "镜像 · ghproxy.net（慢，仅作备胎）",
   "release": "GitHub Release（官方原始）"
  },
@@ -40,10 +39,6 @@
        "u": "https://gh-proxy.com/https://github.com/podcatcher962/moyin-reader/releases/download/v1.14.42/moyin-reader_1.14.42_amd64.deb"
       },
       {
-       "m": "ghfast",
-       "u": "https://ghfast.top/https://github.com/podcatcher962/moyin-reader/releases/download/v1.14.42/moyin-reader_1.14.42_amd64.deb"
-      },
-      {
        "m": "ghnet",
        "u": "https://ghproxy.net/https://github.com/podcatcher962/moyin-reader/releases/download/v1.14.42/moyin-reader_1.14.42_amd64.deb"
       },
@@ -63,10 +58,6 @@
       {
        "m": "ghproxy",
        "u": "https://gh-proxy.com/https://github.com/podcatcher962/moyin-reader/releases/download/v1.14.42/MoYinReader-Linux-1.14.42.tar.gz"
-      },
-      {
-       "m": "ghfast",
-       "u": "https://ghfast.top/https://github.com/podcatcher962/moyin-reader/releases/download/v1.14.42/MoYinReader-Linux-1.14.42.tar.gz"
       },
       {
        "m": "ghnet",
@@ -90,10 +81,6 @@
        "u": "https://gh-proxy.com/https://github.com/podcatcher962/moyin-reader/releases/download/v1.14.42/MoYinReader-macOS-1.14.42.zip"
       },
       {
-       "m": "ghfast",
-       "u": "https://ghfast.top/https://github.com/podcatcher962/moyin-reader/releases/download/v1.14.42/MoYinReader-macOS-1.14.42.zip"
-      },
-      {
        "m": "ghnet",
        "u": "https://ghproxy.net/https://github.com/podcatcher962/moyin-reader/releases/download/v1.14.42/MoYinReader-macOS-1.14.42.zip"
       },
@@ -113,10 +100,6 @@
       {
        "m": "ghproxy",
        "u": "https://gh-proxy.com/https://github.com/podcatcher962/moyin-reader/releases/download/v1.14.42/MoYinReader-macOS-arm64-1.14.42.zip"
-      },
-      {
-       "m": "ghfast",
-       "u": "https://ghfast.top/https://github.com/podcatcher962/moyin-reader/releases/download/v1.14.42/MoYinReader-macOS-arm64-1.14.42.zip"
       },
       {
        "m": "ghnet",
@@ -140,10 +123,6 @@
        "u": "https://gh-proxy.com/https://github.com/podcatcher962/moyin-reader/releases/download/v1.14.42/MoYinReader-macOS-x86_64-1.14.42.zip"
       },
       {
-       "m": "ghfast",
-       "u": "https://ghfast.top/https://github.com/podcatcher962/moyin-reader/releases/download/v1.14.42/MoYinReader-macOS-x86_64-1.14.42.zip"
-      },
-      {
        "m": "ghnet",
        "u": "https://ghproxy.net/https://github.com/podcatcher962/moyin-reader/releases/download/v1.14.42/MoYinReader-macOS-x86_64-1.14.42.zip"
       },
@@ -163,10 +142,6 @@
       {
        "m": "ghproxy",
        "u": "https://gh-proxy.com/https://github.com/podcatcher962/moyin-reader/releases/download/v1.14.42/MoYinReader.apk"
-      },
-      {
-       "m": "ghfast",
-       "u": "https://ghfast.top/https://github.com/podcatcher962/moyin-reader/releases/download/v1.14.42/MoYinReader.apk"
       },
       {
        "m": "ghnet",
@@ -190,10 +165,6 @@
        "u": "https://gh-proxy.com/https://github.com/podcatcher962/moyin-reader/releases/download/v1.14.42/MoYinReader.exe"
       },
       {
-       "m": "ghfast",
-       "u": "https://ghfast.top/https://github.com/podcatcher962/moyin-reader/releases/download/v1.14.42/MoYinReader.exe"
-      },
-      {
        "m": "ghnet",
        "u": "https://ghproxy.net/https://github.com/podcatcher962/moyin-reader/releases/download/v1.14.42/MoYinReader.exe"
       },
@@ -215,10 +186,6 @@
        "u": "https://gh-proxy.com/https://github.com/podcatcher962/moyin-reader/releases/download/v1.14.42/MoYinReader.html"
       },
       {
-       "m": "ghfast",
-       "u": "https://ghfast.top/https://github.com/podcatcher962/moyin-reader/releases/download/v1.14.42/MoYinReader.html"
-      },
-      {
        "m": "ghnet",
        "u": "https://ghproxy.net/https://github.com/podcatcher962/moyin-reader/releases/download/v1.14.42/MoYinReader.html"
       },
@@ -238,10 +205,6 @@
       {
        "m": "ghproxy",
        "u": "https://gh-proxy.com/https://github.com/podcatcher962/moyin-reader/releases/download/v1.14.42/MoYinReader_Lite.exe"
-      },
-      {
-       "m": "ghfast",
-       "u": "https://ghfast.top/https://github.com/podcatcher962/moyin-reader/releases/download/v1.14.42/MoYinReader_Lite.exe"
       },
       {
        "m": "ghnet",
@@ -277,10 +240,6 @@
       {
        "m": "ghproxy",
        "u": "https://gh-proxy.com/https://github.com/podcatcher962/PodcastRSS-Downloader/releases/download/v2.2/XimalayaWatcher.exe"
-      },
-      {
-       "m": "ghfast",
-       "u": "https://ghfast.top/https://github.com/podcatcher962/PodcastRSS-Downloader/releases/download/v2.2/XimalayaWatcher.exe"
       },
       {
        "m": "ghnet",
@@ -320,10 +279,6 @@
        "u": "https://gh-proxy.com/https://github.com/podcatcher962/PodcastBatch-Downloader/releases/download/v1.2/XiaoYuZhou-DL.exe"
       },
       {
-       "m": "ghfast",
-       "u": "https://ghfast.top/https://github.com/podcatcher962/PodcastBatch-Downloader/releases/download/v1.2/XiaoYuZhou-DL.exe"
-      },
-      {
        "m": "ghnet",
        "u": "https://ghproxy.net/https://github.com/podcatcher962/PodcastBatch-Downloader/releases/download/v1.2/XiaoYuZhou-DL.exe"
       },
@@ -361,10 +316,6 @@
        "u": "https://gh-proxy.com/https://github.com/podcatcher962/QuickConvert/releases/download/v2.0/QuickConvert.apk"
       },
       {
-       "m": "ghfast",
-       "u": "https://ghfast.top/https://github.com/podcatcher962/QuickConvert/releases/download/v2.0/QuickConvert.apk"
-      },
-      {
        "m": "ghnet",
        "u": "https://ghproxy.net/https://github.com/podcatcher962/QuickConvert/releases/download/v2.0/QuickConvert.apk"
       },
@@ -387,10 +338,6 @@
        "u": "https://gh-proxy.com/https://github.com/podcatcher962/QuickConvert/releases/download/v2.0/QuickConvert.exe"
       },
       {
-       "m": "ghfast",
-       "u": "https://ghfast.top/https://github.com/podcatcher962/QuickConvert/releases/download/v2.0/QuickConvert.exe"
-      },
-      {
        "m": "ghnet",
        "u": "https://ghproxy.net/https://github.com/podcatcher962/QuickConvert/releases/download/v2.0/QuickConvert.exe"
       },
@@ -411,10 +358,6 @@
       {
        "m": "ghproxy",
        "u": "https://gh-proxy.com/https://github.com/podcatcher962/QuickConvert/releases/download/v2.0/quickconvert.html"
-      },
-      {
-       "m": "ghfast",
-       "u": "https://ghfast.top/https://github.com/podcatcher962/QuickConvert/releases/download/v2.0/quickconvert.html"
       },
       {
        "m": "ghnet",
@@ -453,10 +396,6 @@
        "u": "https://gh-proxy.com/https://github.com/podcatcher962/ClipVault/releases/download/v1.2/ClipVault.exe"
       },
       {
-       "m": "ghfast",
-       "u": "https://ghfast.top/https://github.com/podcatcher962/ClipVault/releases/download/v1.2/ClipVault.exe"
-      },
-      {
        "m": "ghnet",
        "u": "https://ghproxy.net/https://github.com/podcatcher962/ClipVault/releases/download/v1.2/ClipVault.exe"
       },
@@ -477,10 +416,6 @@
       {
        "m": "ghproxy",
        "u": "https://gh-proxy.com/https://github.com/podcatcher962/ClipVault/releases/download/v1.2/clipvault.html"
-      },
-      {
-       "m": "ghfast",
-       "u": "https://ghfast.top/https://github.com/podcatcher962/ClipVault/releases/download/v1.2/clipvault.html"
       },
       {
        "m": "ghnet",
@@ -519,10 +454,6 @@
        "u": "https://gh-proxy.com/https://github.com/podcatcher962/NoteFlow/releases/download/v2.0/NoteFlow.apk"
       },
       {
-       "m": "ghfast",
-       "u": "https://ghfast.top/https://github.com/podcatcher962/NoteFlow/releases/download/v2.0/NoteFlow.apk"
-      },
-      {
        "m": "ghnet",
        "u": "https://ghproxy.net/https://github.com/podcatcher962/NoteFlow/releases/download/v2.0/NoteFlow.apk"
       },
@@ -545,10 +476,6 @@
        "u": "https://gh-proxy.com/https://github.com/podcatcher962/NoteFlow/releases/download/v2.0/NoteFlow.exe"
       },
       {
-       "m": "ghfast",
-       "u": "https://ghfast.top/https://github.com/podcatcher962/NoteFlow/releases/download/v2.0/NoteFlow.exe"
-      },
-      {
        "m": "ghnet",
        "u": "https://ghproxy.net/https://github.com/podcatcher962/NoteFlow/releases/download/v2.0/NoteFlow.exe"
       },
@@ -569,10 +496,6 @@
       {
        "m": "ghproxy",
        "u": "https://gh-proxy.com/https://github.com/podcatcher962/NoteFlow/releases/download/v2.0/noteflow.html"
-      },
-      {
-       "m": "ghfast",
-       "u": "https://ghfast.top/https://github.com/podcatcher962/NoteFlow/releases/download/v2.0/noteflow.html"
       },
       {
        "m": "ghnet",
@@ -611,10 +534,6 @@
        "u": "https://gh-proxy.com/https://github.com/podcatcher962/DrillFeed/releases/download/v1.1/DrillFeed.apk"
       },
       {
-       "m": "ghfast",
-       "u": "https://ghfast.top/https://github.com/podcatcher962/DrillFeed/releases/download/v1.1/DrillFeed.apk"
-      },
-      {
        "m": "ghnet",
        "u": "https://ghproxy.net/https://github.com/podcatcher962/DrillFeed/releases/download/v1.1/DrillFeed.apk"
       },
@@ -637,10 +556,6 @@
        "u": "https://gh-proxy.com/https://github.com/podcatcher962/DrillFeed/releases/download/v1.1/DrillFeed.exe"
       },
       {
-       "m": "ghfast",
-       "u": "https://ghfast.top/https://github.com/podcatcher962/DrillFeed/releases/download/v1.1/DrillFeed.exe"
-      },
-      {
        "m": "ghnet",
        "u": "https://ghproxy.net/https://github.com/podcatcher962/DrillFeed/releases/download/v1.1/DrillFeed.exe"
       },
@@ -661,10 +576,6 @@
       {
        "m": "ghproxy",
        "u": "https://gh-proxy.com/https://github.com/podcatcher962/DrillFeed/releases/download/v1.1/drillfeed.html"
-      },
-      {
-       "m": "ghfast",
-       "u": "https://ghfast.top/https://github.com/podcatcher962/DrillFeed/releases/download/v1.1/drillfeed.html"
       },
       {
        "m": "ghnet",
@@ -703,10 +614,6 @@
        "u": "https://gh-proxy.com/https://github.com/podcatcher962/TxtSeeker/releases/download/v1.4.0/TxtSeeker_v1.4.0.exe"
       },
       {
-       "m": "ghfast",
-       "u": "https://ghfast.top/https://github.com/podcatcher962/TxtSeeker/releases/download/v1.4.0/TxtSeeker_v1.4.0.exe"
-      },
-      {
        "m": "ghnet",
        "u": "https://ghproxy.net/https://github.com/podcatcher962/TxtSeeker/releases/download/v1.4.0/TxtSeeker_v1.4.0.exe"
       },
@@ -743,10 +650,6 @@
        "u": "https://gh-proxy.com/https://github.com/podcatcher962/DeShelf/releases/download/v1.6.0/DeShelf-v1.6.0.exe"
       },
       {
-       "m": "ghfast",
-       "u": "https://ghfast.top/https://github.com/podcatcher962/DeShelf/releases/download/v1.6.0/DeShelf-v1.6.0.exe"
-      },
-      {
        "m": "ghnet",
        "u": "https://ghproxy.net/https://github.com/podcatcher962/DeShelf/releases/download/v1.6.0/DeShelf-v1.6.0.exe"
       },
@@ -766,10 +669,6 @@
       {
        "m": "ghproxy",
        "u": "https://gh-proxy.com/https://github.com/podcatcher962/DeShelf/releases/download/v1.6.0/DeShelf-v1.6.0.html"
-      },
-      {
-       "m": "ghfast",
-       "u": "https://ghfast.top/https://github.com/podcatcher962/DeShelf/releases/download/v1.6.0/DeShelf-v1.6.0.html"
       },
       {
        "m": "ghnet",
@@ -805,10 +704,6 @@
       {
        "m": "ghproxy",
        "u": "https://gh-proxy.com/https://github.com/podcatcher962/AvalokitaOracle/releases/download/v1.0/AvalokitaOracle.apk"
-      },
-      {
-       "m": "ghfast",
-       "u": "https://ghfast.top/https://github.com/podcatcher962/AvalokitaOracle/releases/download/v1.0/AvalokitaOracle.apk"
       },
       {
        "m": "ghnet",
@@ -847,10 +742,6 @@
        "u": "https://gh-proxy.com/https://github.com/podcatcher962/BatchRename/releases/download/v1.0/BatchRename.exe"
       },
       {
-       "m": "ghfast",
-       "u": "https://ghfast.top/https://github.com/podcatcher962/BatchRename/releases/download/v1.0/BatchRename.exe"
-      },
-      {
        "m": "ghnet",
        "u": "https://ghproxy.net/https://github.com/podcatcher962/BatchRename/releases/download/v1.0/BatchRename.exe"
       },
@@ -885,10 +776,6 @@
       {
        "m": "ghproxy",
        "u": "https://gh-proxy.com/https://github.com/podcatcher962/ChenMirror/releases/download/v1.0/ChenMirror.apk"
-      },
-      {
-       "m": "ghfast",
-       "u": "https://ghfast.top/https://github.com/podcatcher962/ChenMirror/releases/download/v1.0/ChenMirror.apk"
       },
       {
        "m": "ghnet",
@@ -927,10 +814,6 @@
        "u": "https://gh-proxy.com/https://github.com/podcatcher962/FlowTimer/releases/download/v1.0/FlowTimer.apk"
       },
       {
-       "m": "ghfast",
-       "u": "https://ghfast.top/https://github.com/podcatcher962/FlowTimer/releases/download/v1.0/FlowTimer.apk"
-      },
-      {
        "m": "ghnet",
        "u": "https://ghproxy.net/https://github.com/podcatcher962/FlowTimer/releases/download/v1.0/FlowTimer.apk"
       },
@@ -953,10 +836,6 @@
        "u": "https://gh-proxy.com/https://github.com/podcatcher962/FlowTimer/releases/download/v1.0/FlowTimer.exe"
       },
       {
-       "m": "ghfast",
-       "u": "https://ghfast.top/https://github.com/podcatcher962/FlowTimer/releases/download/v1.0/FlowTimer.exe"
-      },
-      {
        "m": "ghnet",
        "u": "https://ghproxy.net/https://github.com/podcatcher962/FlowTimer/releases/download/v1.0/FlowTimer.exe"
       },
@@ -977,10 +856,6 @@
       {
        "m": "ghproxy",
        "u": "https://gh-proxy.com/https://github.com/podcatcher962/FlowTimer/releases/download/v1.0/flowtimer.html"
-      },
-      {
-       "m": "ghfast",
-       "u": "https://ghfast.top/https://github.com/podcatcher962/FlowTimer/releases/download/v1.0/flowtimer.html"
       },
       {
        "m": "ghnet",
@@ -1019,10 +894,6 @@
        "u": "https://gh-proxy.com/https://github.com/podcatcher962/GentleJoy/releases/download/v1.0/GentleJoy.apk"
       },
       {
-       "m": "ghfast",
-       "u": "https://ghfast.top/https://github.com/podcatcher962/GentleJoy/releases/download/v1.0/GentleJoy.apk"
-      },
-      {
        "m": "ghnet",
        "u": "https://ghproxy.net/https://github.com/podcatcher962/GentleJoy/releases/download/v1.0/GentleJoy.apk"
       },
@@ -1057,10 +928,6 @@
       {
        "m": "ghproxy",
        "u": "https://gh-proxy.com/https://github.com/podcatcher962/IChing/releases/download/v1.0/IChing.apk"
-      },
-      {
-       "m": "ghfast",
-       "u": "https://ghfast.top/https://github.com/podcatcher962/IChing/releases/download/v1.0/IChing.apk"
       },
       {
        "m": "ghnet",
@@ -1099,10 +966,6 @@
        "u": "https://gh-proxy.com/https://github.com/podcatcher962/JianMirror/releases/download/v1.0/JianMirror.apk"
       },
       {
-       "m": "ghfast",
-       "u": "https://ghfast.top/https://github.com/podcatcher962/JianMirror/releases/download/v1.0/JianMirror.apk"
-      },
-      {
        "m": "ghnet",
        "u": "https://ghproxy.net/https://github.com/podcatcher962/JianMirror/releases/download/v1.0/JianMirror.apk"
       },
@@ -1139,10 +1002,6 @@
        "u": "https://gh-proxy.com/https://github.com/podcatcher962/LanSplice/releases/download/v2.1.2/LanSplice-1.10.5.apk"
       },
       {
-       "m": "ghfast",
-       "u": "https://ghfast.top/https://github.com/podcatcher962/LanSplice/releases/download/v2.1.2/LanSplice-1.10.5.apk"
-      },
-      {
        "m": "ghnet",
        "u": "https://ghproxy.net/https://github.com/podcatcher962/LanSplice/releases/download/v2.1.2/LanSplice-1.10.5.apk"
       },
@@ -1162,10 +1021,6 @@
       {
        "m": "ghproxy",
        "u": "https://gh-proxy.com/https://github.com/podcatcher962/LanSplice/releases/download/v2.1.2/LanSplice-v2.1.2.exe"
-      },
-      {
-       "m": "ghfast",
-       "u": "https://ghfast.top/https://github.com/podcatcher962/LanSplice/releases/download/v2.1.2/LanSplice-v2.1.2.exe"
       },
       {
        "m": "ghnet",
@@ -1203,10 +1058,6 @@
        "u": "https://gh-proxy.com/https://github.com/podcatcher962/MindMirror/releases/download/v1.2/MindMirror.apk"
       },
       {
-       "m": "ghfast",
-       "u": "https://ghfast.top/https://github.com/podcatcher962/MindMirror/releases/download/v1.2/MindMirror.apk"
-      },
-      {
        "m": "ghnet",
        "u": "https://ghproxy.net/https://github.com/podcatcher962/MindMirror/releases/download/v1.2/MindMirror.apk"
       },
@@ -1242,10 +1093,6 @@
        "u": "https://gh-proxy.com/https://github.com/podcatcher962/panewall/releases/download/v1.8/PaneWall.apk"
       },
       {
-       "m": "ghfast",
-       "u": "https://ghfast.top/https://github.com/podcatcher962/panewall/releases/download/v1.8/PaneWall.apk"
-      },
-      {
        "m": "ghnet",
        "u": "https://ghproxy.net/https://github.com/podcatcher962/panewall/releases/download/v1.8/PaneWall.apk"
       },
@@ -1268,10 +1115,6 @@
        "u": "https://gh-proxy.com/https://github.com/podcatcher962/panewall/releases/download/v1.8/PaneWall.exe"
       },
       {
-       "m": "ghfast",
-       "u": "https://ghfast.top/https://github.com/podcatcher962/panewall/releases/download/v1.8/PaneWall.exe"
-      },
-      {
        "m": "ghnet",
        "u": "https://ghproxy.net/https://github.com/podcatcher962/panewall/releases/download/v1.8/PaneWall.exe"
       },
@@ -1292,10 +1135,6 @@
       {
        "m": "ghproxy",
        "u": "https://gh-proxy.com/https://github.com/podcatcher962/panewall/releases/download/v1.8/PaneWall.html"
-      },
-      {
-       "m": "ghfast",
-       "u": "https://ghfast.top/https://github.com/podcatcher962/panewall/releases/download/v1.8/PaneWall.html"
       },
       {
        "m": "ghnet",
@@ -1334,10 +1173,6 @@
        "u": "https://gh-proxy.com/https://github.com/podcatcher962/PetalVerse/releases/download/v1.1.0/PetalVerse.apk"
       },
       {
-       "m": "ghfast",
-       "u": "https://ghfast.top/https://github.com/podcatcher962/PetalVerse/releases/download/v1.1.0/PetalVerse.apk"
-      },
-      {
        "m": "ghnet",
        "u": "https://ghproxy.net/https://github.com/podcatcher962/PetalVerse/releases/download/v1.1.0/PetalVerse.apk"
       },
@@ -1373,10 +1208,6 @@
        "u": "https://gh-proxy.com/https://github.com/podcatcher962/PixelBaZi/releases/download/v3.0/PixelBaZi.apk"
       },
       {
-       "m": "ghfast",
-       "u": "https://ghfast.top/https://github.com/podcatcher962/PixelBaZi/releases/download/v3.0/PixelBaZi.apk"
-      },
-      {
        "m": "ghnet",
        "u": "https://ghproxy.net/https://github.com/podcatcher962/PixelBaZi/releases/download/v3.0/PixelBaZi.apk"
       },
@@ -1397,10 +1228,6 @@
       {
        "m": "ghproxy",
        "u": "https://gh-proxy.com/https://github.com/podcatcher962/PixelBaZi/releases/download/v3.0/PixelBaZi.exe"
-      },
-      {
-       "m": "ghfast",
-       "u": "https://ghfast.top/https://github.com/podcatcher962/PixelBaZi/releases/download/v3.0/PixelBaZi.exe"
       },
       {
        "m": "ghnet",
@@ -1425,10 +1252,6 @@
        "u": "https://gh-proxy.com/https://github.com/podcatcher962/PixelBaZi/releases/download/v3.0/pixelbazi.html"
       },
       {
-       "m": "ghfast",
-       "u": "https://ghfast.top/https://github.com/podcatcher962/PixelBaZi/releases/download/v3.0/pixelbazi.html"
-      },
-      {
        "m": "ghnet",
        "u": "https://ghproxy.net/https://github.com/podcatcher962/PixelBaZi/releases/download/v3.0/pixelbazi.html"
       },
@@ -1449,10 +1272,6 @@
       {
        "m": "ghproxy",
        "u": "https://gh-proxy.com/https://github.com/podcatcher962/PixelBaZi/releases/download/v3.0/PixelBaZi_Desktop.exe"
-      },
-      {
-       "m": "ghfast",
-       "u": "https://ghfast.top/https://github.com/podcatcher962/PixelBaZi/releases/download/v3.0/PixelBaZi_Desktop.exe"
       },
       {
        "m": "ghnet",
@@ -1491,10 +1310,6 @@
        "u": "https://gh-proxy.com/https://github.com/podcatcher962/QiGlow/releases/download/v1.0/QiGlow.apk"
       },
       {
-       "m": "ghfast",
-       "u": "https://ghfast.top/https://github.com/podcatcher962/QiGlow/releases/download/v1.0/QiGlow.apk"
-      },
-      {
        "m": "ghnet",
        "u": "https://ghproxy.net/https://github.com/podcatcher962/QiGlow/releases/download/v1.0/QiGlow.apk"
       },
@@ -1531,10 +1346,6 @@
        "u": "https://gh-proxy.com/https://github.com/podcatcher962/QuickPass/releases/download/v1.0/QuickPass.apk"
       },
       {
-       "m": "ghfast",
-       "u": "https://ghfast.top/https://github.com/podcatcher962/QuickPass/releases/download/v1.0/QuickPass.apk"
-      },
-      {
        "m": "ghnet",
        "u": "https://ghproxy.net/https://github.com/podcatcher962/QuickPass/releases/download/v1.0/QuickPass.apk"
       },
@@ -1557,10 +1368,6 @@
        "u": "https://gh-proxy.com/https://github.com/podcatcher962/QuickPass/releases/download/v1.0/QuickPass.exe"
       },
       {
-       "m": "ghfast",
-       "u": "https://ghfast.top/https://github.com/podcatcher962/QuickPass/releases/download/v1.0/QuickPass.exe"
-      },
-      {
        "m": "ghnet",
        "u": "https://ghproxy.net/https://github.com/podcatcher962/QuickPass/releases/download/v1.0/QuickPass.exe"
       },
@@ -1581,10 +1388,6 @@
       {
        "m": "ghproxy",
        "u": "https://gh-proxy.com/https://github.com/podcatcher962/QuickPass/releases/download/v1.0/quickpass.html"
-      },
-      {
-       "m": "ghfast",
-       "u": "https://ghfast.top/https://github.com/podcatcher962/QuickPass/releases/download/v1.0/quickpass.html"
       },
       {
        "m": "ghnet",
@@ -1623,10 +1426,6 @@
        "u": "https://gh-proxy.com/https://github.com/podcatcher962/Sextant/releases/download/v1.8.0/Sextant-v1.8.0.apk"
       },
       {
-       "m": "ghfast",
-       "u": "https://ghfast.top/https://github.com/podcatcher962/Sextant/releases/download/v1.8.0/Sextant-v1.8.0.apk"
-      },
-      {
        "m": "ghnet",
        "u": "https://ghproxy.net/https://github.com/podcatcher962/Sextant/releases/download/v1.8.0/Sextant-v1.8.0.apk"
       },
@@ -1660,10 +1459,6 @@
       {
        "m": "ghproxy",
        "u": "https://gh-proxy.com/https://github.com/podcatcher962/SlimTone/releases/download/v1.0/SlimTone.exe"
-      },
-      {
-       "m": "ghfast",
-       "u": "https://ghfast.top/https://github.com/podcatcher962/SlimTone/releases/download/v1.0/SlimTone.exe"
       },
       {
        "m": "ghnet",
@@ -1702,10 +1497,6 @@
        "u": "https://gh-proxy.com/https://github.com/podcatcher962/TextDiff/releases/download/v2.0/TextDiff.apk"
       },
       {
-       "m": "ghfast",
-       "u": "https://ghfast.top/https://github.com/podcatcher962/TextDiff/releases/download/v2.0/TextDiff.apk"
-      },
-      {
        "m": "ghnet",
        "u": "https://ghproxy.net/https://github.com/podcatcher962/TextDiff/releases/download/v2.0/TextDiff.apk"
       },
@@ -1728,10 +1519,6 @@
        "u": "https://gh-proxy.com/https://github.com/podcatcher962/TextDiff/releases/download/v2.0/TextDiff.exe"
       },
       {
-       "m": "ghfast",
-       "u": "https://ghfast.top/https://github.com/podcatcher962/TextDiff/releases/download/v2.0/TextDiff.exe"
-      },
-      {
        "m": "ghnet",
        "u": "https://ghproxy.net/https://github.com/podcatcher962/TextDiff/releases/download/v2.0/TextDiff.exe"
       },
@@ -1752,10 +1539,6 @@
       {
        "m": "ghproxy",
        "u": "https://gh-proxy.com/https://github.com/podcatcher962/TextDiff/releases/download/v2.0/textdiff.html"
-      },
-      {
-       "m": "ghfast",
-       "u": "https://ghfast.top/https://github.com/podcatcher962/TextDiff/releases/download/v2.0/textdiff.html"
       },
       {
        "m": "ghnet",
@@ -1794,10 +1577,6 @@
        "u": "https://gh-proxy.com/https://github.com/podcatcher962/XianReverie/releases/download/v1.0/XianReverie.apk"
       },
       {
-       "m": "ghfast",
-       "u": "https://ghfast.top/https://github.com/podcatcher962/XianReverie/releases/download/v1.0/XianReverie.apk"
-      },
-      {
        "m": "ghnet",
        "u": "https://ghproxy.net/https://github.com/podcatcher962/XianReverie/releases/download/v1.0/XianReverie.apk"
       },
@@ -1832,10 +1611,6 @@
       {
        "m": "ghproxy",
        "u": "https://gh-proxy.com/https://github.com/podcatcher962/YuguTether/releases/download/v1.0/YuguTether.apk"
-      },
-      {
-       "m": "ghfast",
-       "u": "https://ghfast.top/https://github.com/podcatcher962/YuguTether/releases/download/v1.0/YuguTether.apk"
       },
       {
        "m": "ghnet",
@@ -1874,10 +1649,6 @@
        "u": "https://gh-proxy.com/https://github.com/podcatcher962/ZiOracle/releases/download/v1.0/ZiOracle.apk"
       },
       {
-       "m": "ghfast",
-       "u": "https://ghfast.top/https://github.com/podcatcher962/ZiOracle/releases/download/v1.0/ZiOracle.apk"
-      },
-      {
        "m": "ghnet",
        "u": "https://ghproxy.net/https://github.com/podcatcher962/ZiOracle/releases/download/v1.0/ZiOracle.apk"
       },
@@ -1914,10 +1685,6 @@
        "u": "https://gh-proxy.com/https://github.com/podcatcher962/device-lens/releases/download/v0.2.2/device-lens-v0.2.2.zip"
       },
       {
-       "m": "ghfast",
-       "u": "https://ghfast.top/https://github.com/podcatcher962/device-lens/releases/download/v0.2.2/device-lens-v0.2.2.zip"
-      },
-      {
        "m": "ghnet",
        "u": "https://ghproxy.net/https://github.com/podcatcher962/device-lens/releases/download/v0.2.2/device-lens-v0.2.2.zip"
       },
@@ -1940,10 +1707,6 @@
        "u": "https://gh-proxy.com/https://github.com/podcatcher962/device-lens/releases/download/v0.2.2/DeviceLens-v0.2.2.exe"
       },
       {
-       "m": "ghfast",
-       "u": "https://ghfast.top/https://github.com/podcatcher962/device-lens/releases/download/v0.2.2/DeviceLens-v0.2.2.exe"
-      },
-      {
        "m": "ghnet",
        "u": "https://ghproxy.net/https://github.com/podcatcher962/device-lens/releases/download/v0.2.2/DeviceLens-v0.2.2.exe"
       },
@@ -1964,10 +1727,6 @@
       {
        "m": "ghproxy",
        "u": "https://gh-proxy.com/https://github.com/podcatcher962/device-lens/releases/download/v0.2.2/DeviceLens.exe"
-      },
-      {
-       "m": "ghfast",
-       "u": "https://ghfast.top/https://github.com/podcatcher962/device-lens/releases/download/v0.2.2/DeviceLens.exe"
       },
       {
        "m": "ghnet",
@@ -2006,10 +1765,6 @@
        "u": "https://gh-proxy.com/https://github.com/podcatcher962/usb-com-fix/releases/download/v3.7.0/usb-com-fix.exe"
       },
       {
-       "m": "ghfast",
-       "u": "https://ghfast.top/https://github.com/podcatcher962/usb-com-fix/releases/download/v3.7.0/usb-com-fix.exe"
-      },
-      {
        "m": "ghnet",
        "u": "https://ghproxy.net/https://github.com/podcatcher962/usb-com-fix/releases/download/v3.7.0/usb-com-fix.exe"
       },
@@ -2045,10 +1800,6 @@
        "u": "https://gh-proxy.com/https://github.com/podcatcher962/xiandial/releases/download/v1.0/XianDial.apk"
       },
       {
-       "m": "ghfast",
-       "u": "https://ghfast.top/https://github.com/podcatcher962/xiandial/releases/download/v1.0/XianDial.apk"
-      },
-      {
        "m": "ghnet",
        "u": "https://ghproxy.net/https://github.com/podcatcher962/xiandial/releases/download/v1.0/XianDial.apk"
       },
@@ -2069,10 +1820,6 @@
       {
        "m": "ghproxy",
        "u": "https://gh-proxy.com/https://github.com/podcatcher962/xiandial/releases/download/v1.0/XianDial.exe"
-      },
-      {
-       "m": "ghfast",
-       "u": "https://ghfast.top/https://github.com/podcatcher962/xiandial/releases/download/v1.0/XianDial.exe"
       },
       {
        "m": "ghnet",
@@ -2111,10 +1858,6 @@
        "u": "https://gh-proxy.com/https://github.com/podcatcher962/xiandial-radio/releases/download/v1.51/bootloader.bin"
       },
       {
-       "m": "ghfast",
-       "u": "https://ghfast.top/https://github.com/podcatcher962/xiandial-radio/releases/download/v1.51/bootloader.bin"
-      },
-      {
        "m": "ghnet",
        "u": "https://ghproxy.net/https://github.com/podcatcher962/xiandial-radio/releases/download/v1.51/bootloader.bin"
       },
@@ -2135,10 +1878,6 @@
       {
        "m": "ghproxy",
        "u": "https://gh-proxy.com/https://github.com/podcatcher962/xiandial-radio/releases/download/v1.51/partition-table.bin"
-      },
-      {
-       "m": "ghfast",
-       "u": "https://ghfast.top/https://github.com/podcatcher962/xiandial-radio/releases/download/v1.51/partition-table.bin"
       },
       {
        "m": "ghnet",
@@ -2163,10 +1902,6 @@
        "u": "https://gh-proxy.com/https://github.com/podcatcher962/xiandial-radio/releases/download/v1.51/xiandial-radio.bin"
       },
       {
-       "m": "ghfast",
-       "u": "https://ghfast.top/https://github.com/podcatcher962/xiandial-radio/releases/download/v1.51/xiandial-radio.bin"
-      },
-      {
        "m": "ghnet",
        "u": "https://ghproxy.net/https://github.com/podcatcher962/xiandial-radio/releases/download/v1.51/xiandial-radio.bin"
       },
@@ -2187,10 +1922,6 @@
       {
        "m": "ghproxy",
        "u": "https://gh-proxy.com/https://github.com/podcatcher962/xiandial-radio/releases/download/v1.51/XianDial-v1.51-merged.bin"
-      },
-      {
-       "m": "ghfast",
-       "u": "https://ghfast.top/https://github.com/podcatcher962/xiandial-radio/releases/download/v1.51/XianDial-v1.51-merged.bin"
       },
       {
        "m": "ghnet",
@@ -2215,10 +1946,6 @@
        "u": "https://gh-proxy.com/https://github.com/podcatcher962/xiandial-radio/releases/download/v1.51/XianForge.en.html"
       },
       {
-       "m": "ghfast",
-       "u": "https://ghfast.top/https://github.com/podcatcher962/xiandial-radio/releases/download/v1.51/XianForge.en.html"
-      },
-      {
        "m": "ghnet",
        "u": "https://ghproxy.net/https://github.com/podcatcher962/xiandial-radio/releases/download/v1.51/XianForge.en.html"
       },
@@ -2239,10 +1966,6 @@
       {
        "m": "ghproxy",
        "u": "https://gh-proxy.com/https://github.com/podcatcher962/xiandial-radio/releases/download/v1.51/XianForge.html"
-      },
-      {
-       "m": "ghfast",
-       "u": "https://ghfast.top/https://github.com/podcatcher962/xiandial-radio/releases/download/v1.51/XianForge.html"
       },
       {
        "m": "ghnet",
@@ -2281,10 +2004,6 @@
        "u": "https://gh-proxy.com/https://github.com/podcatcher962/xiandial-radio-28/releases/download/v2.8.0/XianDial-Radio28-v2.8.0-app.bin"
       },
       {
-       "m": "ghfast",
-       "u": "https://ghfast.top/https://github.com/podcatcher962/xiandial-radio-28/releases/download/v2.8.0/XianDial-Radio28-v2.8.0-app.bin"
-      },
-      {
        "m": "ghnet",
        "u": "https://ghproxy.net/https://github.com/podcatcher962/xiandial-radio-28/releases/download/v2.8.0/XianDial-Radio28-v2.8.0-app.bin"
       },
@@ -2305,10 +2024,6 @@
       {
        "m": "ghproxy",
        "u": "https://gh-proxy.com/https://github.com/podcatcher962/xiandial-radio-28/releases/download/v2.8.0/XianDial-Radio28-v2.8.0-bootloader.bin"
-      },
-      {
-       "m": "ghfast",
-       "u": "https://ghfast.top/https://github.com/podcatcher962/xiandial-radio-28/releases/download/v2.8.0/XianDial-Radio28-v2.8.0-bootloader.bin"
       },
       {
        "m": "ghnet",
@@ -2333,10 +2048,6 @@
        "u": "https://gh-proxy.com/https://github.com/podcatcher962/xiandial-radio-28/releases/download/v2.8.0/XianDial-Radio28-v2.8.0-merged.bin"
       },
       {
-       "m": "ghfast",
-       "u": "https://ghfast.top/https://github.com/podcatcher962/xiandial-radio-28/releases/download/v2.8.0/XianDial-Radio28-v2.8.0-merged.bin"
-      },
-      {
        "m": "ghnet",
        "u": "https://ghproxy.net/https://github.com/podcatcher962/xiandial-radio-28/releases/download/v2.8.0/XianDial-Radio28-v2.8.0-merged.bin"
       },
@@ -2357,10 +2068,6 @@
       {
        "m": "ghproxy",
        "u": "https://gh-proxy.com/https://github.com/podcatcher962/xiandial-radio-28/releases/download/v2.8.0/XianDial-Radio28-v2.8.0-model.bin"
-      },
-      {
-       "m": "ghfast",
-       "u": "https://ghfast.top/https://github.com/podcatcher962/xiandial-radio-28/releases/download/v2.8.0/XianDial-Radio28-v2.8.0-model.bin"
       },
       {
        "m": "ghnet",
@@ -2385,10 +2092,6 @@
        "u": "https://gh-proxy.com/https://github.com/podcatcher962/xiandial-radio-28/releases/download/v2.8.0/XianDial-Radio28-v2.8.0-partition-table.bin"
       },
       {
-       "m": "ghfast",
-       "u": "https://ghfast.top/https://github.com/podcatcher962/xiandial-radio-28/releases/download/v2.8.0/XianDial-Radio28-v2.8.0-partition-table.bin"
-      },
-      {
        "m": "ghnet",
        "u": "https://ghproxy.net/https://github.com/podcatcher962/xiandial-radio-28/releases/download/v2.8.0/XianDial-Radio28-v2.8.0-partition-table.bin"
       },
@@ -2409,10 +2112,6 @@
       {
        "m": "ghproxy",
        "u": "https://gh-proxy.com/https://github.com/podcatcher962/xiandial-radio-28/releases/download/v2.8.0/XianForge.html"
-      },
-      {
-       "m": "ghfast",
-       "u": "https://ghfast.top/https://github.com/podcatcher962/xiandial-radio-28/releases/download/v2.8.0/XianForge.html"
       },
       {
        "m": "ghnet",
@@ -2451,10 +2150,6 @@
        "u": "https://gh-proxy.com/https://github.com/podcatcher962/xiandial-radio-en/releases/download/v1.51/bootloader.bin"
       },
       {
-       "m": "ghfast",
-       "u": "https://ghfast.top/https://github.com/podcatcher962/xiandial-radio-en/releases/download/v1.51/bootloader.bin"
-      },
-      {
        "m": "ghnet",
        "u": "https://ghproxy.net/https://github.com/podcatcher962/xiandial-radio-en/releases/download/v1.51/bootloader.bin"
       },
@@ -2475,10 +2170,6 @@
       {
        "m": "ghproxy",
        "u": "https://gh-proxy.com/https://github.com/podcatcher962/xiandial-radio-en/releases/download/v1.51/partition-table.bin"
-      },
-      {
-       "m": "ghfast",
-       "u": "https://ghfast.top/https://github.com/podcatcher962/xiandial-radio-en/releases/download/v1.51/partition-table.bin"
       },
       {
        "m": "ghnet",
@@ -2503,10 +2194,6 @@
        "u": "https://gh-proxy.com/https://github.com/podcatcher962/xiandial-radio-en/releases/download/v1.51/XianDial-EN-v1.51-merged.bin"
       },
       {
-       "m": "ghfast",
-       "u": "https://ghfast.top/https://github.com/podcatcher962/xiandial-radio-en/releases/download/v1.51/XianDial-EN-v1.51-merged.bin"
-      },
-      {
        "m": "ghnet",
        "u": "https://ghproxy.net/https://github.com/podcatcher962/xiandial-radio-en/releases/download/v1.51/XianDial-EN-v1.51-merged.bin"
       },
@@ -2529,10 +2216,6 @@
        "u": "https://gh-proxy.com/https://github.com/podcatcher962/xiandial-radio-en/releases/download/v1.51/xiandial-radio-en.bin"
       },
       {
-       "m": "ghfast",
-       "u": "https://ghfast.top/https://github.com/podcatcher962/xiandial-radio-en/releases/download/v1.51/xiandial-radio-en.bin"
-      },
-      {
        "m": "ghnet",
        "u": "https://ghproxy.net/https://github.com/podcatcher962/xiandial-radio-en/releases/download/v1.51/xiandial-radio-en.bin"
       },
@@ -2553,10 +2236,6 @@
       {
        "m": "ghproxy",
        "u": "https://gh-proxy.com/https://github.com/podcatcher962/xiandial-radio-en/releases/download/v1.51/XianForge.en.html"
-      },
-      {
-       "m": "ghfast",
-       "u": "https://ghfast.top/https://github.com/podcatcher962/xiandial-radio-en/releases/download/v1.51/XianForge.en.html"
       },
       {
        "m": "ghnet",
@@ -2595,10 +2274,6 @@
        "u": "https://gh-proxy.com/https://github.com/podcatcher962/xiandial-suite/releases/download/v1.55/XianDial-Suite-v1.55-app.bin"
       },
       {
-       "m": "ghfast",
-       "u": "https://ghfast.top/https://github.com/podcatcher962/xiandial-suite/releases/download/v1.55/XianDial-Suite-v1.55-app.bin"
-      },
-      {
        "m": "ghnet",
        "u": "https://ghproxy.net/https://github.com/podcatcher962/xiandial-suite/releases/download/v1.55/XianDial-Suite-v1.55-app.bin"
       },
@@ -2619,10 +2294,6 @@
       {
        "m": "ghproxy",
        "u": "https://gh-proxy.com/https://github.com/podcatcher962/xiandial-suite/releases/download/v1.55/XianDial-Suite-v1.55-bootloader.bin"
-      },
-      {
-       "m": "ghfast",
-       "u": "https://ghfast.top/https://github.com/podcatcher962/xiandial-suite/releases/download/v1.55/XianDial-Suite-v1.55-bootloader.bin"
       },
       {
        "m": "ghnet",
@@ -2647,10 +2318,6 @@
        "u": "https://gh-proxy.com/https://github.com/podcatcher962/xiandial-suite/releases/download/v1.55/XianDial-Suite-v1.55-merged.bin"
       },
       {
-       "m": "ghfast",
-       "u": "https://ghfast.top/https://github.com/podcatcher962/xiandial-suite/releases/download/v1.55/XianDial-Suite-v1.55-merged.bin"
-      },
-      {
        "m": "ghnet",
        "u": "https://ghproxy.net/https://github.com/podcatcher962/xiandial-suite/releases/download/v1.55/XianDial-Suite-v1.55-merged.bin"
       },
@@ -2671,10 +2338,6 @@
       {
        "m": "ghproxy",
        "u": "https://gh-proxy.com/https://github.com/podcatcher962/xiandial-suite/releases/download/v1.55/XianDial-Suite-v1.55-partition-table.bin"
-      },
-      {
-       "m": "ghfast",
-       "u": "https://ghfast.top/https://github.com/podcatcher962/xiandial-suite/releases/download/v1.55/XianDial-Suite-v1.55-partition-table.bin"
       },
       {
        "m": "ghnet",
@@ -2713,10 +2376,6 @@
        "u": "https://gh-proxy.com/https://github.com/podcatcher962/NightCarriage/releases/download/v1.10.1/YeCheXiang-v1.10.1.apk"
       },
       {
-       "m": "ghfast",
-       "u": "https://ghfast.top/https://github.com/podcatcher962/NightCarriage/releases/download/v1.10.1/YeCheXiang-v1.10.1.apk"
-      },
-      {
        "m": "ghnet",
        "u": "https://ghproxy.net/https://github.com/podcatcher962/NightCarriage/releases/download/v1.10.1/YeCheXiang-v1.10.1.apk"
       },
@@ -2750,10 +2409,6 @@
       {
        "m": "ghproxy",
        "u": "https://gh-proxy.com/https://github.com/podcatcher962/sheaf/releases/download/v1.0.0/Sheaf.exe"
-      },
-      {
-       "m": "ghfast",
-       "u": "https://ghfast.top/https://github.com/podcatcher962/sheaf/releases/download/v1.0.0/Sheaf.exe"
       },
       {
        "m": "ghnet",
@@ -2792,10 +2447,6 @@
        "u": "https://gh-proxy.com/https://github.com/podcatcher962/wenpu/releases/download/v3.3/Wenpu-3.3-linux.tar.gz"
       },
       {
-       "m": "ghfast",
-       "u": "https://ghfast.top/https://github.com/podcatcher962/wenpu/releases/download/v3.3/Wenpu-3.3-linux.tar.gz"
-      },
-      {
        "m": "ghnet",
        "u": "https://ghproxy.net/https://github.com/podcatcher962/wenpu/releases/download/v3.3/Wenpu-3.3-linux.tar.gz"
       },
@@ -2817,10 +2468,6 @@
        "u": "https://gh-proxy.com/https://github.com/podcatcher962/wenpu/releases/download/v3.3/Wenpu.apk"
       },
       {
-       "m": "ghfast",
-       "u": "https://ghfast.top/https://github.com/podcatcher962/wenpu/releases/download/v3.3/Wenpu.apk"
-      },
-      {
        "m": "ghnet",
        "u": "https://ghproxy.net/https://github.com/podcatcher962/wenpu/releases/download/v3.3/Wenpu.apk"
       },
@@ -2840,10 +2487,6 @@
       {
        "m": "ghproxy",
        "u": "https://gh-proxy.com/https://github.com/podcatcher962/wenpu/releases/download/v3.3/Wenpu.exe"
-      },
-      {
-       "m": "ghfast",
-       "u": "https://ghfast.top/https://github.com/podcatcher962/wenpu/releases/download/v3.3/Wenpu.exe"
       },
       {
        "m": "ghnet",
@@ -2881,10 +2524,6 @@
        "u": "https://gh-proxy.com/https://github.com/podcatcher962/YanZha/releases/download/v0.8.1/YanZha-v0.8.1-win64.zip"
       },
       {
-       "m": "ghfast",
-       "u": "https://ghfast.top/https://github.com/podcatcher962/YanZha/releases/download/v0.8.1/YanZha-v0.8.1-win64.zip"
-      },
-      {
        "m": "ghnet",
        "u": "https://ghproxy.net/https://github.com/podcatcher962/YanZha/releases/download/v0.8.1/YanZha-v0.8.1-win64.zip"
       },
@@ -2920,10 +2559,6 @@
        "u": "https://gh-proxy.com/https://github.com/podcatcher962/YanZha-Android/releases/download/v0.6.4/YanZha-0.6.4-arm64.apk"
       },
       {
-       "m": "ghfast",
-       "u": "https://ghfast.top/https://github.com/podcatcher962/YanZha-Android/releases/download/v0.6.4/YanZha-0.6.4-arm64.apk"
-      },
-      {
        "m": "ghnet",
        "u": "https://ghproxy.net/https://github.com/podcatcher962/YanZha-Android/releases/download/v0.6.4/YanZha-0.6.4-arm64.apk"
       },
@@ -2943,10 +2578,6 @@
       {
        "m": "ghproxy",
        "u": "https://gh-proxy.com/https://github.com/podcatcher962/YanZha-Android/releases/download/v0.6.4/YanZha-0.6.4-pro-arm64.apk"
-      },
-      {
-       "m": "ghfast",
-       "u": "https://ghfast.top/https://github.com/podcatcher962/YanZha-Android/releases/download/v0.6.4/YanZha-0.6.4-pro-arm64.apk"
       },
       {
        "m": "ghnet",
@@ -2984,10 +2615,6 @@
        "u": "https://gh-proxy.com/https://github.com/podcatcher962/tracewisp/releases/download/v1.25.6/TraceWisp-win32.exe"
       },
       {
-       "m": "ghfast",
-       "u": "https://ghfast.top/https://github.com/podcatcher962/tracewisp/releases/download/v1.25.6/TraceWisp-win32.exe"
-      },
-      {
        "m": "ghnet",
        "u": "https://ghproxy.net/https://github.com/podcatcher962/tracewisp/releases/download/v1.25.6/TraceWisp-win32.exe"
       },
@@ -3021,10 +2648,6 @@
       {
        "m": "ghproxy",
        "u": "https://gh-proxy.com/https://github.com/lalan-journal/Heronry/releases/download/v2.9.0/Heronry-2.9.0.exe"
-      },
-      {
-       "m": "ghfast",
-       "u": "https://ghfast.top/https://github.com/lalan-journal/Heronry/releases/download/v2.9.0/Heronry-2.9.0.exe"
       },
       {
        "m": "ghnet",
@@ -3064,10 +2687,6 @@
        "u": "https://gh-proxy.com/https://github.com/podcatcher962/emendleaf/releases/download/v0.16.0/Emendleaf.apk"
       },
       {
-       "m": "ghfast",
-       "u": "https://ghfast.top/https://github.com/podcatcher962/emendleaf/releases/download/v0.16.0/Emendleaf.apk"
-      },
-      {
        "m": "ghnet",
        "u": "https://ghproxy.net/https://github.com/podcatcher962/emendleaf/releases/download/v0.16.0/Emendleaf.apk"
       },
@@ -3089,10 +2708,6 @@
        "u": "https://gh-proxy.com/https://github.com/podcatcher962/emendleaf/releases/download/v0.16.0/Emendleaf.exe"
       },
       {
-       "m": "ghfast",
-       "u": "https://ghfast.top/https://github.com/podcatcher962/emendleaf/releases/download/v0.16.0/Emendleaf.exe"
-      },
-      {
        "m": "ghnet",
        "u": "https://ghproxy.net/https://github.com/podcatcher962/emendleaf/releases/download/v0.16.0/Emendleaf.exe"
       },
@@ -3112,10 +2727,6 @@
       {
        "m": "ghproxy",
        "u": "https://gh-proxy.com/https://github.com/podcatcher962/emendleaf/releases/download/v0.16.0/Emendleaf.html"
-      },
-      {
-       "m": "ghfast",
-       "u": "https://ghfast.top/https://github.com/podcatcher962/emendleaf/releases/download/v0.16.0/Emendleaf.html"
       },
       {
        "m": "ghnet",
