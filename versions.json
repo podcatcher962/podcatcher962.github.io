@@ -1,6 +1,6 @@
 {
  "schema": 1,
- "updated": "2026-12-26T22:42:48+08:00",
+ "updated": "2026-12-26T23:14:32+08:00",
  "hub": "https://podcatcher962.github.io/versions.json",
  "doc": "客户端按 builds[].urls 顺序尝试，第一个成功的即用；sha256 用于校验完整性。",
  "mirrors": {
@@ -12,7 +12,7 @@
  "stats": {
   "tools": 44,
   "builds": 97,
-  "bytes": 1789199084
+  "bytes": 1789198775
  },
  "tools": [
   {
@@ -2507,8 +2507,8 @@
    "group": "tool",
    "blurb": "Windows 蓝牙设备一键连接 · 调音量 · 新设备配对",
    "featured": false,
-   "version": "1.2.0",
-   "tag": "v1.2.0",
+   "version": "1.2.1",
+   "tag": "v1.2.1",
    "released": "2026-12-26",
    "hub": null,
    "builds": [
@@ -2516,47 +2516,47 @@
      "file": "TieBell.exe",
      "os": "windows",
      "arch": "x64",
-     "size": 18168012,
-     "sha256": "6dcc583c36f5ec76a005f1fc85585f19c228bc6cbd1e6403abc5b610fe786671",
+     "size": 18167703,
+     "sha256": "31cc1ce0d9e36995bdc8cab99be9fa6f3e8fcf16aadcd76ab38bd346b1faedd3",
      "urls": [
       {
-       "m": "ghproxy",
-       "u": "https://gh-proxy.com/https://github.com/podcatcher962/TieBell/releases/download/v1.2.0/TieBell.exe"
-      },
-      {
        "m": "ghnet",
-       "u": "https://ghproxy.net/https://github.com/podcatcher962/TieBell/releases/download/v1.2.0/TieBell.exe"
+       "u": "https://ghproxy.net/https://github.com/podcatcher962/TieBell/releases/download/v1.2.1/TieBell.exe"
       },
       {
        "m": "release",
-       "u": "https://github.com/podcatcher962/TieBell/releases/download/v1.2.0/TieBell.exe"
+       "u": "https://github.com/podcatcher962/TieBell/releases/download/v1.2.1/TieBell.exe"
+      },
+      {
+       "m": "ghproxy",
+       "u": "https://gh-proxy.com/https://github.com/podcatcher962/TieBell/releases/download/v1.2.1/TieBell.exe"
       }
      ],
      "probe": {
       "ghproxy": {
-       "status": "ok",
-       "kbps": 40,
-       "at": "2026-12-26T22:44:12+0800"
+       "status": "dead",
+       "kbps": 0,
+       "at": "2026-12-26T23:15:54+0800"
       },
       "ghnet": {
        "status": "ok",
-       "kbps": 12,
-       "at": "2026-12-26T22:44:12+0800"
+       "kbps": 10,
+       "at": "2026-12-26T23:15:54+0800"
       },
       "release": {
        "status": "ok",
-       "kbps": 8,
-       "at": "2026-12-26T22:44:12+0800"
+       "kbps": 3,
+       "at": "2026-12-26T23:15:54+0800"
       }
      },
      "mirror_score": {
-      "ghproxy": 40,
-      "ghnet": 12,
-      "release": 8
+      "ghnet": 10,
+      "release": 3,
+      "ghproxy": 0
      }
     }
    ],
-   "checked": "2026-12-26T22:44:12+0800"
+   "checked": "2026-12-26T23:15:54+0800"
   },
   {
    "id": "wenpu",
@@ -2762,5 +2762,5 @@
    ]
   }
  ],
- "checked": "2026-12-26T22:44:12+0800"
+ "checked": "2026-12-26T23:15:54+0800"
 }
