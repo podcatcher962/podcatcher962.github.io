@@ -1,6 +1,6 @@
 {
  "schema": 1,
- "updated": "2026-12-25T18:42:31+08:00",
+ "updated": "2026-12-26T22:42:48+08:00",
  "hub": "https://podcatcher962.github.io/versions.json",
  "doc": "客户端按 builds[].urls 顺序尝试，第一个成功的即用；sha256 用于校验完整性。",
  "mirrors": {
@@ -12,7 +12,7 @@
  "stats": {
   "tools": 44,
   "builds": 97,
-  "bytes": 1789435580
+  "bytes": 1789199084
  },
  "tools": [
   {
@@ -787,6 +787,83 @@
       }
      ],
      "reused": true
+    }
+   ]
+  },
+  {
+   "id": "emendleaf",
+   "name": "Emendleaf 伴读阅读器",
+   "repo": "podcatcher962/emendleaf",
+   "group": "reading",
+   "blurb": "伴读阅读器：1.8.2 让陪伴一路跟着读者——打开新书第 1 章顶上先给「读前导读」（这本书讲什么 / 怎么读 / 带着什么问题读；离线先显示章数、字数、预计读完时间、主要人物），隔 2 天以上再打开同一本书先给「欢迎回来」（上次读到哪、前面划了多少线写了多少想法、前几章可点回去，再给前情提要），「讲明白」讲完能在弹窗里接着追问（只带当前这一段、选中的句子和刚才的讲解，不发全书）；三位导师梁知远（历史）/ 苏清和（文学）/ 方以衡（科学）与领读员顾引舟有了名字。含 1.8.1 书友会共读划线变密（顾引舟 + 六位书友各划各的）、Windows 版 Qwen3.5-4B 离线大档（整章 1 万字一次读完）、离线模型 2B / 4B 两档、1.8.0 讲明白 / 章末小聚 / 读后记 / 启动停首页、人物关系图、三档声线包朗读、扫描版 PDF 本机 OCR、导师团。",
+   "featured": false,
+   "version": "1.8.2",
+   "tag": "v1.8.2",
+   "released": "2026-12-25",
+   "hub": "https://podcatcher962.github.io/emendleaf/",
+   "builds": [
+    {
+     "file": "Emendleaf.apk",
+     "os": "android",
+     "arch": "universal",
+     "size": 54840113,
+     "sha256": "65637c90b4de9be992e5184c9029f2e48d9eddc91ca588dc0e3d609ead34300b",
+     "urls": [
+      {
+       "m": "ghproxy",
+       "u": "https://gh-proxy.com/https://github.com/podcatcher962/emendleaf/releases/download/v1.8.2/Emendleaf.apk"
+      },
+      {
+       "m": "ghnet",
+       "u": "https://ghproxy.net/https://github.com/podcatcher962/emendleaf/releases/download/v1.8.2/Emendleaf.apk"
+      },
+      {
+       "m": "release",
+       "u": "https://github.com/podcatcher962/emendleaf/releases/download/v1.8.2/Emendleaf.apk"
+      }
+     ]
+    },
+    {
+     "file": "Emendleaf.exe",
+     "os": "windows",
+     "arch": "x64",
+     "size": 88999754,
+     "sha256": "bca261c6752ddb340eaa2e7ed8fb6297be778f8095f24b23ea17bf719ed12b4b",
+     "urls": [
+      {
+       "m": "ghproxy",
+       "u": "https://gh-proxy.com/https://github.com/podcatcher962/emendleaf/releases/download/v1.8.2/Emendleaf.exe"
+      },
+      {
+       "m": "ghnet",
+       "u": "https://ghproxy.net/https://github.com/podcatcher962/emendleaf/releases/download/v1.8.2/Emendleaf.exe"
+      },
+      {
+       "m": "release",
+       "u": "https://github.com/podcatcher962/emendleaf/releases/download/v1.8.2/Emendleaf.exe"
+      }
+     ]
+    },
+    {
+     "file": "Emendleaf.html",
+     "os": "web",
+     "arch": null,
+     "size": 1454526,
+     "sha256": "66ae0e439e9da7825dc845e16cb7d6b6d63b71cc65f45dc597e21da447eb31b7",
+     "urls": [
+      {
+       "m": "ghproxy",
+       "u": "https://gh-proxy.com/https://github.com/podcatcher962/emendleaf/releases/download/v1.8.2/Emendleaf.html"
+      },
+      {
+       "m": "ghnet",
+       "u": "https://ghproxy.net/https://github.com/podcatcher962/emendleaf/releases/download/v1.8.2/Emendleaf.html"
+      },
+      {
+       "m": "release",
+       "u": "https://github.com/podcatcher962/emendleaf/releases/download/v1.8.2/Emendleaf.html"
+      }
+     ]
     }
    ]
   },
@@ -2424,6 +2501,64 @@
    ]
   },
   {
+   "id": "tiebell",
+   "name": "系铃",
+   "repo": "podcatcher962/TieBell",
+   "group": "tool",
+   "blurb": "Windows 蓝牙设备一键连接 · 调音量 · 新设备配对",
+   "featured": false,
+   "version": "1.2.0",
+   "tag": "v1.2.0",
+   "released": "2026-12-26",
+   "hub": null,
+   "builds": [
+    {
+     "file": "TieBell.exe",
+     "os": "windows",
+     "arch": "x64",
+     "size": 18168012,
+     "sha256": "6dcc583c36f5ec76a005f1fc85585f19c228bc6cbd1e6403abc5b610fe786671",
+     "urls": [
+      {
+       "m": "ghproxy",
+       "u": "https://gh-proxy.com/https://github.com/podcatcher962/TieBell/releases/download/v1.2.0/TieBell.exe"
+      },
+      {
+       "m": "ghnet",
+       "u": "https://ghproxy.net/https://github.com/podcatcher962/TieBell/releases/download/v1.2.0/TieBell.exe"
+      },
+      {
+       "m": "release",
+       "u": "https://github.com/podcatcher962/TieBell/releases/download/v1.2.0/TieBell.exe"
+      }
+     ],
+     "probe": {
+      "ghproxy": {
+       "status": "ok",
+       "kbps": 40,
+       "at": "2026-12-26T22:44:12+0800"
+      },
+      "ghnet": {
+       "status": "ok",
+       "kbps": 12,
+       "at": "2026-12-26T22:44:12+0800"
+      },
+      "release": {
+       "status": "ok",
+       "kbps": 8,
+       "at": "2026-12-26T22:44:12+0800"
+      }
+     },
+     "mirror_score": {
+      "ghproxy": 40,
+      "ghnet": 12,
+      "release": 8
+     }
+    }
+   ],
+   "checked": "2026-12-26T22:44:12+0800"
+  },
+  {
    "id": "wenpu",
    "name": "纹谱",
    "repo": "podcatcher962/wenpu",
@@ -2625,120 +2760,7 @@
      ]
     }
    ]
-  },
-  {
-   "id": "heronry",
-   "name": "Heronry",
-   "repo": "lalan-journal/Heronry",
-   "group": "tool",
-   "blurb": "抖音、B站与喜马拉雅三用的归档工具，单文件免安装",
-   "featured": false,
-   "version": "2.9.0",
-   "tag": "v2.9.0",
-   "released": "2026-12-14",
-   "hub": "https://podcatcher962.github.io/heronry/",
-   "builds": [
-    {
-     "file": "Heronry-2.9.0.exe",
-     "os": "windows",
-     "arch": "x64",
-     "size": 52038051,
-     "sha256": "021dacb97e15f735d38ca984c630d3730ae9a4be210f4b013f9d2cbca626bad7",
-     "urls": [
-      {
-       "m": "ghproxy",
-       "u": "https://gh-proxy.com/https://github.com/lalan-journal/Heronry/releases/download/v2.9.0/Heronry-2.9.0.exe"
-      },
-      {
-       "m": "ghnet",
-       "u": "https://ghproxy.net/https://github.com/lalan-journal/Heronry/releases/download/v2.9.0/Heronry-2.9.0.exe"
-      },
-      {
-       "m": "release",
-       "u": "https://github.com/lalan-journal/Heronry/releases/download/v2.9.0/Heronry-2.9.0.exe"
-      }
-     ],
-     "reused": false
-    }
-   ],
-   "reused": false
-  },
-  {
-   "id": "emendleaf",
-   "name": "Emendleaf 伴读阅读器",
-   "repo": "podcatcher962/emendleaf",
-   "group": "reading",
-   "blurb": "伴读阅读器：1.8.2 让陪伴一路跟着读者——打开新书第 1 章顶上先给「读前导读」（这本书讲什么 / 怎么读 / 带着什么问题读；离线先显示章数、字数、预计读完时间、主要人物），隔 2 天以上再打开同一本书先给「欢迎回来」（上次读到哪、前面划了多少线写了多少想法、前几章可点回去，再给前情提要），「讲明白」讲完能在弹窗里接着追问（只带当前这一段、选中的句子和刚才的讲解，不发全书）；三位导师梁知远（历史）/ 苏清和（文学）/ 方以衡（科学）与领读员顾引舟有了名字。含 1.8.1 书友会共读划线变密（顾引舟 + 六位书友各划各的）、Windows 版 Qwen3.5-4B 离线大档（整章 1 万字一次读完）、离线模型 2B / 4B 两档、1.8.0 讲明白 / 章末小聚 / 读后记 / 启动停首页、人物关系图、三档声线包朗读、扫描版 PDF 本机 OCR、导师团。",
-   "featured": false,
-   "version": "1.8.2",
-   "tag": "v1.8.2",
-   "released": "2026-12-25",
-   "hub": "https://podcatcher962.github.io/emendleaf/",
-   "builds": [
-    {
-     "file": "Emendleaf.apk",
-     "os": "android",
-     "arch": "universal",
-     "size": 54840113,
-     "sha256": "65637c90b4de9be992e5184c9029f2e48d9eddc91ca588dc0e3d609ead34300b",
-     "urls": [
-      {
-       "m": "ghproxy",
-       "u": "https://gh-proxy.com/https://github.com/podcatcher962/emendleaf/releases/download/v1.8.2/Emendleaf.apk"
-      },
-      {
-       "m": "ghnet",
-       "u": "https://ghproxy.net/https://github.com/podcatcher962/emendleaf/releases/download/v1.8.2/Emendleaf.apk"
-      },
-      {
-       "m": "release",
-       "u": "https://github.com/podcatcher962/emendleaf/releases/download/v1.8.2/Emendleaf.apk"
-      }
-     ]
-    },
-    {
-     "file": "Emendleaf.exe",
-     "os": "windows",
-     "arch": "x64",
-     "size": 88999754,
-     "sha256": "bca261c6752ddb340eaa2e7ed8fb6297be778f8095f24b23ea17bf719ed12b4b",
-     "urls": [
-      {
-       "m": "ghproxy",
-       "u": "https://gh-proxy.com/https://github.com/podcatcher962/emendleaf/releases/download/v1.8.2/Emendleaf.exe"
-      },
-      {
-       "m": "ghnet",
-       "u": "https://ghproxy.net/https://github.com/podcatcher962/emendleaf/releases/download/v1.8.2/Emendleaf.exe"
-      },
-      {
-       "m": "release",
-       "u": "https://github.com/podcatcher962/emendleaf/releases/download/v1.8.2/Emendleaf.exe"
-      }
-     ]
-    },
-    {
-     "file": "Emendleaf.html",
-     "os": "web",
-     "arch": null,
-     "size": 1454526,
-     "sha256": "66ae0e439e9da7825dc845e16cb7d6b6d63b71cc65f45dc597e21da447eb31b7",
-     "urls": [
-      {
-       "m": "ghproxy",
-       "u": "https://gh-proxy.com/https://github.com/podcatcher962/emendleaf/releases/download/v1.8.2/Emendleaf.html"
-      },
-      {
-       "m": "ghnet",
-       "u": "https://ghproxy.net/https://github.com/podcatcher962/emendleaf/releases/download/v1.8.2/Emendleaf.html"
-      },
-      {
-       "m": "release",
-       "u": "https://github.com/podcatcher962/emendleaf/releases/download/v1.8.2/Emendleaf.html"
-      }
-     ]
-    }
-   ]
   }
- ]
+ ],
+ "checked": "2026-12-26T22:44:12+0800"
 }
