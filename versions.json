@@ -1,6 +1,6 @@
 {
  "schema": 1,
- "updated": "2026-12-30T19:26:02+08:00",
+ "updated": "2026-12-31T22:50:00+08:00",
  "hub": "https://podcatcher962.github.io/versions.json",
  "doc": "客户端按 builds[].urls 顺序尝试，第一个成功的即用；sha256 用于校验完整性。",
  "mirrors": {
@@ -10,9 +10,9 @@
   "release": "GitHub Release（官方原始）"
  },
  "stats": {
-  "tools": 44,
-  "builds": 97,
-  "bytes": 1789435580
+  "tools": 45,
+  "builds": 98,
+  "bytes": 1801655438
  },
  "tools": [
   {
@@ -2735,6 +2735,41 @@
       {
        "m": "release",
        "u": "https://github.com/podcatcher962/emendleaf/releases/download/v1.8.2/Emendleaf.html"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "prosequill",
+   "name": "稿羽 Prosequill",
+   "repo": "podcatcher962/Prosequill",
+   "group": "tool",
+   "blurb": "本地模型小说编辑器：小说设定向导、群像与下一章、自动章节摘要，中英双语",
+   "featured": false,
+   "version": "1.2.0",
+   "tag": "v1.2.0",
+   "released": "2026-12-31",
+   "hub": "https://github.com/podcatcher962/Prosequill",
+   "builds": [
+    {
+     "file": "Prosequill.exe",
+     "os": "windows",
+     "arch": "x64",
+     "size": 12219858,
+     "sha256": "a16701a0a64eb6b17be7bfcd775b5e1c5d23d4be03113c1930a838ecbac5ecf7",
+     "urls": [
+      {
+       "m": "ghproxy",
+       "u": "https://gh-proxy.com/https://github.com/podcatcher962/Prosequill/releases/download/v1.2.0/Prosequill.exe"
+      },
+      {
+       "m": "ghnet",
+       "u": "https://ghproxy.net/https://github.com/podcatcher962/Prosequill/releases/download/v1.2.0/Prosequill.exe"
+      },
+      {
+       "m": "release",
+       "u": "https://github.com/podcatcher962/Prosequill/releases/download/v1.2.0/Prosequill.exe"
       }
      ]
     }
