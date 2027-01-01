@@ -1,6 +1,6 @@
 {
  "schema": 1,
- "updated": "2027-01-01T13:33:26+08:00",
+ "updated": "2027-01-01T13:56:45+08:00",
  "hub": "https://podcatcher962.github.io/versions.json",
  "doc": "客户端按 builds[].urls 顺序尝试，第一个成功的即用；sha256 用于校验完整性。",
  "mirrors": {
@@ -12,7 +12,7 @@
  "stats": {
   "tools": 45,
   "builds": 98,
-  "bytes": 1868339233
+  "bytes": 1868339111
  },
  "tools": [
   {
@@ -2756,8 +2756,8 @@
      "file": "Prosequill.exe",
      "os": "windows",
      "arch": "x64",
-     "size": 45266014,
-     "sha256": "84dab32b55434cf2e71847ef541b52c814997a085689cad2b53f4fec37895699",
+     "size": 45265892,
+     "sha256": "bf3227517075c4e7bc963b49e16227872e898e9c2c24eb0cba45cf585c7cb655",
      "urls": [
       {
        "m": "ghproxy",
