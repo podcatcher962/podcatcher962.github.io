@@ -1,6 +1,6 @@
 {
  "schema": 1,
- "updated": "2027-01-01T13:56:45+08:00",
+ "updated": "2027-01-01T15:23:40+08:00",
  "hub": "https://podcatcher962.github.io/versions.json",
  "doc": "客户端按 builds[].urls 顺序尝试，第一个成功的即用；sha256 用于校验完整性。",
  "mirrors": {
@@ -12,7 +12,7 @@
  "stats": {
   "tools": 45,
   "builds": 98,
-  "bytes": 1868339111
+  "bytes": 1875914605
  },
  "tools": [
   {
@@ -2745,10 +2745,10 @@
    "name": "稿羽 Prosequill",
    "repo": "podcatcher962/Prosequill",
    "group": "tool",
-   "blurb": "本地模型小说编辑器：内置 llama.cpp 运行组件，软件内下载模型或导入 GGUF；顶栏一键换主题（浅色 / 深色 / 跟随系统）、Aa 排版与纸样、F11 专注模式、Ctrl+F 全书查找替换、版本快照与恢复、定稿红绿对照、三版对照、码字统计；十六种写作动作（含审校 / 去AI味 / 钩子 / 仿写 / 编辑团 / 作者团）；文风档案、设定助手、伏笔看板；离线校对、听稿、取名器、节拍板；章后小聚（写完一章本机模型打分 + 六位书友评论，可写想法让他们回应）；示例书架（六种题材示例书 + 逐条导读）；导出到任意文件夹（TXT / Markdown / Word / EPUB / HTML 六种格式，同名不覆盖）；中英双语",
+   "blurb": "本地模型小说编辑器：内置 llama.cpp 运行组件，软件内下载模型或导入 GGUF；顶栏一键换主题（浅色 / 深色 / 跟随系统）、Aa 排版与纸样、F11 专注模式、Ctrl+F 全书查找替换、版本快照与恢复、定稿红绿对照、三版对照、码字统计；十六种写作动作（含审校 / 去AI味 / 钩子 / 仿写 / 编辑团 / 作者团）；文风档案、设定助手、伏笔看板；离线校对、听稿、取名器、节拍板；章后小聚（写完一章本机模型打分 + 六位书友评论，可写想法让他们回应）；示例书架（六种题材示例书 + 逐条导读）；书页（题记 / 献词 / 推荐语 / 推荐序 / 前言 / 编者按 / 致谢 / 作者简介 + 分卷）；插图工坊（水墨 / 版画 / 剪影写意题图，纯本地绘制，可存为章首题图并嵌入导出）；章末作者话（前情回顾 / 作者的思考 / 谢谢你）；深度写作（写前计划 → 出稿 → 自审 → 修订）；全书体检；导出到任意文件夹（TXT / Markdown / Word / EPUB / HTML 六种格式，同名不覆盖），分「成书版 / 连载版」；中英双语",
    "featured": false,
-   "version": "3.1.0",
-   "tag": "v3.1.0",
+   "version": "3.2.0",
+   "tag": "v3.2.0",
    "released": "2027-01-01",
    "hub": "https://github.com/podcatcher962/Prosequill",
    "builds": [
@@ -2756,20 +2756,20 @@
      "file": "Prosequill.exe",
      "os": "windows",
      "arch": "x64",
-     "size": 45265892,
-     "sha256": "bf3227517075c4e7bc963b49e16227872e898e9c2c24eb0cba45cf585c7cb655",
+     "size": 52841386,
+     "sha256": "f7886013e912d81f79feda6f89c3cad24ce934d297ec1fe630ef042318af4ee1",
      "urls": [
       {
        "m": "ghproxy",
-       "u": "https://gh-proxy.com/https://github.com/podcatcher962/Prosequill/releases/download/v3.1.0/Prosequill.exe"
+       "u": "https://gh-proxy.com/https://github.com/podcatcher962/Prosequill/releases/download/v3.2.0/Prosequill.exe"
       },
       {
        "m": "ghnet",
-       "u": "https://ghproxy.net/https://github.com/podcatcher962/Prosequill/releases/download/v3.1.0/Prosequill.exe"
+       "u": "https://ghproxy.net/https://github.com/podcatcher962/Prosequill/releases/download/v3.2.0/Prosequill.exe"
       },
       {
        "m": "release",
-       "u": "https://github.com/podcatcher962/Prosequill/releases/download/v3.1.0/Prosequill.exe"
+       "u": "https://github.com/podcatcher962/Prosequill/releases/download/v3.2.0/Prosequill.exe"
       }
      ]
     }
