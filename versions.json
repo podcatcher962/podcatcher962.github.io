@@ -1,6 +1,6 @@
 {
  "schema": 1,
- "updated": "2027-01-01T00:17:39+08:00",
+ "updated": "2027-01-01T10:08:06+08:00",
  "hub": "https://podcatcher962.github.io/versions.json",
  "doc": "客户端按 builds[].urls 顺序尝试，第一个成功的即用；sha256 用于校验完整性。",
  "mirrors": {
@@ -12,7 +12,7 @@
  "stats": {
   "tools": 45,
   "builds": 98,
-  "bytes": 1868031974
+  "bytes": 1868061237
  },
  "tools": [
   {
@@ -2745,10 +2745,10 @@
    "name": "稿羽 Prosequill",
    "repo": "podcatcher962/Prosequill",
    "group": "tool",
-   "blurb": "本地模型小说编辑器：内置 llama.cpp 运行组件，软件内下载模型或导入 GGUF；小说设定向导、群像与下一章、自动章节摘要，中英双语",
+   "blurb": "本地模型小说编辑器：内置 llama.cpp 运行组件，软件内下载模型或导入 GGUF；浅色 / 深色 / 跟随系统主题，生成长度可选到 8000 / 12000 字（超 5000 自动分段接续）；故事预描述、核心矛盾、高潮、催泪点、升华、28 种人物关系、章节作用；编辑团（结构 / 文字 / 读者代表 → 主编定稿）与作者团（稳重派 / 冒险派 / 抒情派 → 主笔合并）可互评，中英双语",
    "featured": false,
-   "version": "1.3.0",
-   "tag": "v1.3.0",
+   "version": "2.0.0",
+   "tag": "v2.0.0",
    "released": "2027-01-01",
    "hub": "https://github.com/podcatcher962/Prosequill",
    "builds": [
@@ -2756,20 +2756,20 @@
      "file": "Prosequill.exe",
      "os": "windows",
      "arch": "x64",
-     "size": 44958755,
-     "sha256": "1fa380bfab06ae06a1aa8beefe8d10988cc4515a1be12303717a884f75df412f",
+     "size": 44988018,
+     "sha256": "2b7fa3742a70d8f5b26a644fda5eabfc1194f962397d3f7e0598156952b47d14",
      "urls": [
       {
        "m": "ghproxy",
-       "u": "https://gh-proxy.com/https://github.com/podcatcher962/Prosequill/releases/download/v1.3.0/Prosequill.exe"
+       "u": "https://gh-proxy.com/https://github.com/podcatcher962/Prosequill/releases/download/v2.0.0/Prosequill.exe"
       },
       {
        "m": "ghnet",
-       "u": "https://ghproxy.net/https://github.com/podcatcher962/Prosequill/releases/download/v1.3.0/Prosequill.exe"
+       "u": "https://ghproxy.net/https://github.com/podcatcher962/Prosequill/releases/download/v2.0.0/Prosequill.exe"
       },
       {
        "m": "release",
-       "u": "https://github.com/podcatcher962/Prosequill/releases/download/v1.3.0/Prosequill.exe"
+       "u": "https://github.com/podcatcher962/Prosequill/releases/download/v2.0.0/Prosequill.exe"
       }
      ]
     }
